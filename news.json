@@ -1,136 +1,144 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T06:30+01:00",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
-      "section": "España",
-      "title": "La derecha llega a su gran domingo segura del cambio: \"Sánchez ha movilizado pero se pondrá fin a su era\"",
-      "summary": "España celebra elecciones generales este domingo tras una campaña en la que el PSOE ha recuperado terreno, según la información disponible.",
-      "source": "El Mundo",
-      "publishedAt": "2026-11-28T22:44+01:00",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b0b09c4e4d4d8da3d8b4574.html"
+      "section": "Cádiz",
+      "title": "Una participación histórica lleva en volandas a la derecha en Cádiz - Diario de Cádiz",
+      "summary": "La participación en las elecciones generales alcanzó un nivel histórico en Cádiz, donde la derecha salió reforzada.",
+      "source": "Diario de Cádiz",
+      "publishedAt": "2026-11-30T01:01+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS1ZOQkN4S3pSYXJOM2c5TV9YdFNpX1RBcjZjVGJ2OEU1UmF5bVNxeVBWRVdTYm0xNEpfN3g1OE1TazZKMWFhZUhpWERzN0U1RXZSdE9iNmhxTjkyNjZOdzZqSEpnMGo5aUJSaDV3c19yc0VzYV9UT21idm9zcXRpRm9UbnZLNk9DSFFHZ09JWTRHeUF4V2JnU19zSEE0NENmcVZ3b2c2c1ljOFg0aThSWVNTRm5wc3d1bEE?oc=5"
+    },
+    {
+      "section": "Cádiz",
+      "title": "Así han votado los municipios de la provincia de Cádiz en las Elecciones Generales 2026 - Diario de Cádiz",
+      "summary": "Los resultados de las elecciones generales permiten consultar cómo votó cada municipio de la provincia de Cádiz.",
+      "source": "Diario de Cádiz",
+      "publishedAt": "2026-11-30T00:50+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVEVPbTI1ZS1UWVlWVG5iVHhBM2JDekoxV25Nc0k5aEZCNFluSGJJQUhVa0pJYThZZ09qTFhVNzZnMmFYaHh4N3M1dHIxSVBqZWRMNjVOSE52UkxpNC1USWxmRFhVX1o5NTA5LXg5RUV3YkszSjJuVFFkVDBEU2lRSnlhaVZTdVFGSWU4NERSSmZoVnVuUkswd3dpeFNTU25zUlY0ZF9PUTZOQmo1WDhVdGpQWjZWYzlEeFBrU1IyYWdVT2w5MnM5dWhNTEU4VlFHZEZiaXpR?oc=5"
     },
     {
       "section": "España",
-      "title": "Del \"infalible\" sistema eléctrico español a una red al límite y un 'milagro' renovable que no llega al recibo",
-      "summary": "La red eléctrica española afronta problemas de capacidad. El impulso renovable ha atraído inversión, pero su efecto en la factura de los consumidores ha sido limitado.",
+      "title": "España entierra el sanchismo y confía el cambio a Feijóo",
+      "summary": "PP, Vox y UPN suman 186 escaños y más de 13 millones de votos en las elecciones generales, diez diputados por encima de la mayoría absoluta.",
       "source": "El Mundo",
-      "publishedAt": "2026-11-28T22:44+01:00",
-      "url": "https://www.elmundo.es/economia/empresas/2026/11/28/6b087459e9cf4a3f3c8b457b.html"
+      "publishedAt": "2026-11-30T02:00+01:00",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c63c5fdddff89028b457f.html"
     },
     {
       "section": "España",
-      "title": "La vivienda, en el centro para el voto joven: \"No creo que nunca pueda comprarme una casa\" - El Mundo",
-      "summary": "El acceso a la vivienda ocupa un lugar central entre las preocupaciones del voto joven.",
+      "title": "Abascal decidirá el rumbo político de España",
+      "summary": "Vox supera los cuatro millones de votantes e iguala su mejor resultado en diputados. Su apoyo será decisivo para la gobernabilidad tras las elecciones.",
       "source": "El Mundo",
-      "publishedAt": "2026-11-29T01:36+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PQVgwS0pFTUI5VGtna3ZRVVhqYmpKU3pmTi1TRHJsZHN3N1FGRzlkcUVkd1hac0tBNjBWMzlMMHFocklQdW4yOGxHWlBiaXp4MFlNVGVGRUt5a2xtVTJ1V2l2TFFEUV83RlBRc015SHhwVkp2cVNGZ19B0gF6QVVfeXFMT2tndFdUUFNacXRzRXhXdl81TzhWOXVNWEkteGE0Y3BMQlRCZEdQVWFxZ2ZmUFFJdGtNZEhxNldIeFhZc3lHYkJCSkhsemF0WV85cllwaXRlZHJSRVJCTzRFeHNJc2VLUmpxZUdFN011VE9CbHNVc1FvdlE?oc=5"
+      "publishedAt": "2026-11-30T00:36+01:00",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c6596e9cf4a4b378b4570.html"
     },
     {
       "section": "España",
-      "title": "Un niño de 11 años, en estado crítico tras ser apuñalado en una pelea multitudinaria",
-      "summary": "Un niño de 11 años está en estado crítico tras ser apuñalado durante una pelea multitudinaria en Pacs del Penedès. Dos hombres han sido detenidos.",
+      "title": "La natalidad en España, encallada ante una crianza hasta un 30% más cara: \"Por ayuda económica no te planteas ser madre, son prácticamente inexistentes\"",
+      "summary": "Los nacimientos en España crecen por primera vez en tres años, pero la media de hijos se mantiene en 1,11 y la edad media de maternidad llega a 32,7 años. El coste de criar ha aumentado hasta un 30 %.",
       "source": "El Mundo",
-      "publishedAt": "2026-11-28T21:12+01:00",
-      "url": "https://www.elmundo.es/cataluna/2026/11/28/6b0b348d21efa022578b45a4.html"
+      "publishedAt": "2026-11-30T02:21+01:00",
+      "url": "https://www.elmundo.es/economia/2026/11/30/6b096462fdddff65498b45ba.html"
     },
     {
       "section": "España",
-      "title": "Torres lamenta los 14 fallecidos del cayuco de El Hierro: \"No suben a una patera por diversión, sino por desesperación\" - El Mundo",
-      "summary": "Un cayuco llegado a El Hierro dejó 14 fallecidos, según la cifra citada por el ministro Torres.",
+      "title": "Salvamento rescata a 50 inmigrantes magrebíes en una patera en Lanzarote",
+      "summary": "Salvamento rescató a 50 personas magrebíes de una patera localizada por la Guardia Civil a unos 17 kilómetros de Lanzarote.",
       "source": "El Mundo",
-      "publishedAt": "2026-11-28T13:12+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iRXVxdWJSQ1J2TkZNY2xKY1A3ajZuUm9IdGt0NjFlSGtOcUxDRy01QjZ5VGFmN0dBU3c1NkxfUFJwYzBXbWQzS2xGUlltbUxaUlgwc1ZTSkoxcFY2alJoV01uSmh5Tm1QS1p1ZTZBd2czd0pMUmI0OTNR0gF6QVVfeXFMTmJoZGJfNEdnNmZKU0JjbFMwTXktTGhFbTZGLVlPY2luYU9DSGlvSmszU3BjV3VxMW9sTkJfTTUyOEZ4RHNsY05nRFVkR2otejBzSVhCVktLUEl5bVc5LUxmelhGNU80U3Jrai1xZ2xOaVJpYUx0THJ2Nmc?oc=5"
+      "publishedAt": "2026-11-30T00:08+01:00",
+      "url": "https://www.elmundo.es/espana/2026/11/30/6b0caed3e9cf4a8d3a8b456e.html"
     },
     {
       "section": "España",
-      "title": "Evacuados 84 pasajeros de un tren detenido en Aldaba (Navarra) tras detectarse olor a humo en su interior - El Mundo",
-      "summary": "Evacuaron a 84 pasajeros de un tren detenido en Aldaba, Navarra, después de que se detectara olor a humo en su interior.",
+      "title": "Mueren una mujer y su hija en el incendio de una vivienda en Torrent (Valencia)",
+      "summary": "Una mujer y su hija murieron en el incendio de una vivienda en Torrent, Valencia. El fuego obligó a desalojar a los vecinos del edificio; sus causas no se han precisado.",
       "source": "El Mundo",
-      "publishedAt": "2026-11-28T15:01+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3Y2FBRVIxYUFnNURCZ1RWUWpYbXJGdmtkUjNRbi1GNHFTNHlkdzV4d0F3Q2Fpa3NGYlZRQzZLckJtM1hnWmlDY2ZtSDQwYmdybTl3MndEdHlnMUdhZE9PSmNCTk9KNFBrN3ppbzFhM01iMHhvUUN2UGZR0gF6QVVfeXFMTzNacU5ETzhpVmRNUkNhbzkyT0JCNlRGX0RrblhXYjRqSDdXOVozOHVrSy1jbnhWNER5ZHNhVkN4SE93WXdpUHRiQUw4MnFSTEpRVWFQM2VMLXlWckUtdDAyTHJUdnR4LTI1V3BnLTF1Ym41TFZSaWExNGc?oc=5"
+      "publishedAt": "2026-11-29T22:53+01:00",
+      "url": "https://www.elmundo.es/comunidad-valenciana/2026/11/29/6b0c9e68e9cf4a7c228b4575.html"
     },
     {
       "section": "España",
-      "title": "El Trineo de Viento, un vehículo cero emisiones aliado con la Ciencia en la Antártida",
-      "summary": "Una expedición científica recorrerá cerca de 3.400 kilómetros en la Antártida con un vehículo sin emisiones y recogerá muestras para dieciséis proyectos.",
+      "title": "Enterrados los 15 inmigrantes fallecidos en cayucos que han llegado a El Hierro - El Mundo",
+      "summary": "Han sido enterradas en El Hierro las 15 personas fallecidas que llegaron a la isla en cayucos.",
       "source": "El Mundo",
-      "publishedAt": "2026-11-28T14:39+01:00",
-      "url": "https://www.elmundo.es/ciencia/2026/11/28/6b0ad990fdddff4f258b45cc-video.html"
+      "publishedAt": "2026-11-29T23:10+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GeUhLSVVhOWlvWDNEb3BxODNzc0ZOeEJoSVNyQWZVLVRja0xQWGkwNnEySEU0TlJ2OVFfbjQ4cTVmc24yN2pCTVp6TlVSa251MlBTb1IyaXNZbndteHVLY1FXS2xqNWdubGVRQmR6ZHdvcXplVm5pdzFB0gF6QVVfeXFMTTZ6bGNwYnh5REtjMzlPWlY0S1RzZ28tazRFbHVDZERjNURTTFU0WmdqWVZXQ2swdEh0NHR1MHRxSHcwMlBwbHNNXzBqMVI3eEtSZGI3X2RlU2EyNE45bmwwUDFPMVRJN1I0ZlR0TXN3eUJJeDF0Sy1FVXc?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "El Gobierno de China advierte que \"reunificación\" con Taiwán es \"inevitable\" - DW.com",
-      "summary": "El Gobierno chino afirma que la reunificación con Taiwán es inevitable, en un contexto de presión militar sobre la isla y elecciones locales.",
-      "source": "DW.com",
-      "publishedAt": "2026-11-29T04:41+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUjBtN3c3QVZSbTVYM284X2ItTC1zdGxmdl9TbENjcHRrb096T0w4b0tGbm9taHdCTTNxSDRGNmVaVXh6cjMtUm52SjgtWHVOTGlEZUN5bndOSVhjN0Q0QUM3YzVHOFZpNWpKbXhtQWpYSWR5YzMyLWtOTU16VWstWkxLYndMVkVDOFJTVWsyV2JMeFN2b0J5d2VlODc4NW9hSktHTFUwMnVnNW8zMDV6UjBlaHdiWjRVeXZhY0VoVE9oWXhna2tfTjE2VzI1WnhpcU5NUEppU1PSAdgBQVVfeXFMTlROZDdIT3liOGpSeHN2LVUxbmxXQ181OTgtMTd0anBSdktxS28ydjZQRkUzTDRVSGJpVVM4clNqUXU4UVZpWHpzQmlJTXppQm1KNkNHcXJ2dnBWWDJSZ3U5LUtybVJzZ0hPclVjOWJhX1ptWmdneEl1aHhKQUFhWnRuQjdJaXlJQ0ZXaWF6MEVlRk9sY0JSVUh4TjdmQldkME02Um1fQlJvLWhIS2pvR3dTNVduaTdDQXpobzJ4Z19NTFczbl9MVFZUckVaMEUyTzJtUGt3RFI1?oc=5"
+      "title": "Gaza declara la alerta epidémica por un brote de meningitis que se multiplica por ocho entre los niños",
+      "summary": "Gaza ha declarado la alerta epidémica por un brote de meningitis que se ha multiplicado por ocho entre los niños. Las autoridades sanitarias alertan del riesgo asociado al hacinamiento, el agua contaminada y las lluvias.",
+      "source": "El Mundo",
+      "publishedAt": "2026-11-30T02:20+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/11/30/6b09b225e9cf4add798b4584.html"
     },
     {
       "section": "Mundo",
-      "title": "Libia confirma dos militares muertos en el ataque ucraniano contra buques rusos en Benghazi - Europa Press",
-      "summary": "Libia confirma la muerte de dos militares en un ataque ucraniano contra buques rusos en Benghazi.",
-      "source": "Europa Press",
-      "publishedAt": "2026-11-28T23:43+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZURNcU1VdmdHSTRNdGNhYU00STJoQ3dEU1VUTHR5OG5IcVJsT2dhM2JzeUVqd1NETS1MekdESlpvWTBvT09ROXVidWpRVVVpU0IxbHBDMjRvYVlycDh4NUJEdF96MUN5bkNUTGUzR1JSZlEzOFJldVBRTXAxME1XT016YjdRM0E0ano1a3Q4SjcybkdTVnQ5WEN5cXNERXNwYmladXoyUHh5aVVZS2V5NnhNUy1oWXB6bTFDa2k1bU9QQ3lZS250bU16NF9ac0dVdG5QTjlDd3pyZ29hejVrT1BKa0I4Zw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Dos migrantes mueren y más de 1.100 son rescatados frente a las costas de Grecia - DW.com",
-      "summary": "Dos migrantes murieron y más de 1.100 fueron rescatados frente a las costas de Grecia.",
-      "source": "DW.com",
-      "publishedAt": "2026-11-28T23:35+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeGJOWnFhMjAtbVJjNDRMeGNvdzhSbEVoNlRnaWZZcE1ZaTlfWlVBSkVlTE55eEh5THRFRTFjU040Z25LNEVQR0YxbzhqeENqbElQTk02SlUwclkxY1IwUWU5VTVsN3lmYXljaUZqMkRFQ0FZaWFFbTI1TWt6UTNIR3ZoUkxHVG0yaG44S2xxeldhZHplbVZ6TF9tOENMMW9qSk5wR9IBpAFBVV95cUxNNVlsZjg3V002OWFMZi1YY3Nhc2hQV1ZNaFVIWHNkYlJvcUpzZ0pqOHJGa1RNUkpDUXdOUTV0cEh0X1BaVEZwZF9NTFlxOXhWLUxDUWhBeVVvNUdYRjdiNTJJakYtb2dpOWQzcGlvczFjU2dsZTlvOTdnMFVNODA4NFNIM3RzbGk0X3c2UWhnTVNTLUdLV09QbmVaSl9zVnZOZTRDTQ?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "El Gobierno británico confirma un ataque informático contra el Ministerio de Trabajo y Pensiones - El Economista",
-      "summary": "El Gobierno británico confirmó un ciberataque contra el Ministerio de Trabajo y Pensiones. El incidente obligó a suspender servicios en línea.",
-      "source": "El Economista",
-      "publishedAt": "2026-11-28T19:31+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQWdDWmlNeGtRTG5FRl9HOFp6dS1rdkxmODZFemNYcG9WZWNJM0tHTjFwT2xuOTNQUHVLTWFORVVWVHJ2amlXX25HcTFHNjQ2eFBIdHdOTXlxZUxCNzJZa2otOWI1cFltM3dfRXBrM19LdDNOTTl4NDNSNjhxWjNyZ1pBZjEtTlFXZHBEaDBfMlFuaU5EVnVvcVYzMkFNVk50dWxvWlVTMXBOdWVYOHptRUtLNUYweVJWS1dWUFVzODQzelYwb1F2b3lQRVdtT0g2Smo5cURaRUhxb2RPTldqMTREUzhVOUtRMzZydUZMSjB6LWR6TU5V0gHiAUFVX3lxTFBuQnhlZEVITS1rUFRIY2pZNzgwS2tEbU9rS2t4eHVFQmNSdGZ6ektGczlzcDk1bElVcWNjekpCd0tUVFZRYUhobENMWGxVbHNXbXdRUzRYOVdMSVhfMmxVa0J3UTZlcE14bmNablJqR093MXRRbXIzTXVxYjVONDJCSEloX2Zqc1lJd2tRNkJmb0lXWmxNMXJhMjlpREdmOE50blhBMFdTSTdwRDd0c2x1WHItLUZSUDNwMGNFOXNFZFpGb1B0cnRNR1lfS0I2VTdYQ3RvMWlVT0Nrc3Z5VzVlT0E?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Médicos Sin Fronteras denuncia la muerte de dos trabajadores de la organización en un ataque israelí en Gaza - CNN en Español",
-      "summary": "Médicos Sin Fronteras denuncia que dos de sus trabajadores murieron en un ataque israelí en Gaza.",
-      "source": "CNN en Español",
-      "publishedAt": "2026-11-28T19:22+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGZ4RnZPeVVDYTlVeFF4MnkxTzVqRURWNkVoZG5ScDlmRDFzMnJMM0t2eVFvQXgxcnV5dVZaY1VIc1hRZ3lxUTRRbHlUMmNDYVVlTEE0NVBUSEFGTm9yWUk4eDZ4bjVRX0pTQUdadzQtX2I3bTNaS1gtNDI5dURQSy1PYVFTU3Nqb2Q5aU4wdWZXSV9oTTE0RWF0RGhfTXdUbnB4Tg?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Al menos siete estudiantes muertos y casi 100 heridos tras una explosión cerca de una escuela en Afganistán - RTVE.es",
-      "summary": "Una explosión cerca de una escuela en Afganistán causó la muerte de al menos siete estudiantes y dejó casi un centenar de heridos.",
+      "title": "Israel aprueba la entrada de la Fuerza Internacional de Estabilización en Gaza con la misión de \"desarmar a Hamás\" - RTVE.es",
+      "summary": "Israel ha aprobado la entrada en Gaza de una fuerza internacional de estabilización con la misión declarada de desarmar a Hamás.",
       "source": "RTVE.es",
-      "publishedAt": "2026-11-28T10:59+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNHIwTDcxX2d1eTBCZTIwYXBseEFfY3VtVU1aazctUUNWUjlhTUtyZjM3d3M0dlV6QmlKOE1XdEVOeVpnVE5DM1RfZy1tQTFhZlc5WjZhQ1hEYUVkMmxPQkFpOWtVVTY4U21DVkZTRXZwa3pFQWV3Vlp0SnpEZEM4VnpESDZ0X2lHSU5XZGIwcUFDTW45d0xVUGl0SThzeFNxb1pUU3JYbUtZX0JBd05vVFVyeVFrNU8zVmo5RmcwSDN5QS1RdGlVOUtlbV9vN0RBQ3VOT3JsOA?oc=5"
+      "publishedAt": "2026-11-29T22:11+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOXh0RUlXZ25CTVNBdXBJV0U4bDhjRVZWNzJlMmtWOWFmMWpRVkZqa1NfQ0x0XzdiSHBvcnNrVThqVlZHT2lYSS1OVXJ5RnM3d05hbjJ4WDVQa1ZheFRQUl9aMlBETzVsbTJWdjVoeUFVaElfbXpzYlMxMnlPdHdYQUF1U2xnQW0yOGJNVmtKZGZVMkN1X1dBekJPckxBUWR0RkJsQlF3RmltUVkwNGhRWl9nZElRTlRHbEFXX1B4LXFaaGJyNVRzYkNIbTBkS3N4OHk5SlUxaldTMXpu?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands - BBC",
-      "summary": "El Tribunal del Mar rechazó la petición argentina de frenar el proyecto petrolero británico Sea Lion en las islas Malvinas/Falklands.",
-      "source": "BBC",
-      "publishedAt": "2026-11-28T17:02+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tRTBMekJwOWV5elhZaFJGODdpUFIyelc5QnUtWkUtMUQ1LVo2d25Ddmw4d1pIVFY5LXEwSFdwTk9vY2VJa0k0a3B6NVM4SlBQTlp6ODNTVXFpSE9K0gFiQVVfeXFMUHJDVmozZHFubWlXVm1NMXoxU21nSWZKdm11NjRqMXpzUU9Uc3oxWWlVOG81NU1xcXFXQkxmV1otX3p3NDRZdDY5NUdDSlNYVWVCTXFDeWduTXctVHlwRWpmN0E?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Netanyahu ofrece a Eisenkot liderar la primera etapa de un Gobierno de rotación - La Voz de Galicia",
-      "summary": "Netanyahu ofreció a Eisenkot encabezar la primera etapa de un gobierno israelí de rotación.",
-      "source": "La Voz de Galicia",
-      "publishedAt": "2026-11-28T18:29+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNDd1MFNJWE54c21mQUFtQXJ1bWRzZGJ2Tk42YnpGREdlVnhEbDVVcGp4YUh4RjNDNnh6RUxaWldmcnZOdDRyT0RJSmRjTXdoMVQyaU1hVGdDMW54NE0xZUo2Uk00QnJoUU9wZnlpeHJfNDFHR1BqSjk2Y19TR1R0dmd3TW5fVjh6RHY5VXNRR0o3RW96akNiRlBjV1EwV0lldXEyc1NuR3NfMnFyb3J6bWFBNHp4V0k5dHpWYV9zb1FIZmxPeXZqU1JPYjFJemFjRG5YTURmUENqcWZpS05WMmpZdmcxS2pkRjB5N9IBiAJBVV95cUxPMF9PQkpNOHVkUkJ5WkxPN0JGX3dqNnZfQmdRenh3ZmItNVAxVHlwR0w4SVhTQ2xueU5ZclFzOEtzVHFJVFpqNHQxdDFHZi1tR29ZX3Z3U1NVd0MyX01tR1N6Tzg4VFFBUFAwZkxPYVhCM1V1aHZ6d245cHVseEhsZzZ1T3I5UU9VYWVvQjhrZFZ3dmZxOEpXenpEQ1F1ME9oajNBODdTTUtKeXdldW1MSGhnN0dKeHJkaGxZVFk5THZjTDFTNWxOblBjZzczOFd2OUFtYjJKSi02MVNVeVQ5ZHVyMkVYUGR6N1JGeUJTaW9maEVEZkREV21aWGotbnVRTi15WXNmek0?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Estallan enfrentamientos en Albania mientras los manifestantes exigen la dimisión del primer ministro - DW.com",
-      "summary": "Manifestantes que exigen la dimisión del primer ministro de Albania se enfrentaron con la policía durante nuevas protestas.",
+      "title": "Sismos estremecen zonas de Alaska e India pero no causan víctimas ni daños - DW.com",
+      "summary": "Se registraron terremotos en zonas de Alaska e India sin víctimas ni daños, según la información disponible. El sismo de las islas Aleutianas, en Alaska, alcanzó una magnitud de 7,4.",
       "source": "DW.com",
-      "publishedAt": "2026-11-28T19:29+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPblpncEpfTUVHcU50R3p1dm4xVk1rODVadHNMWThwMzBkX2dTMjRDaXVQeERvbjdpQmhUUGEtSEtRVlN1aVdWWC03MUJKS2p4b2FwQzcyUENCcjcxY0UyQ2F5MUZEVm9PR05yV29Ta3Fubkp3cjR6eUU3Q1JoY3VmaVY0NDhKWDJBUkhCUDV1cnE4UmtsYV9KbWZmV1RNYWplZmNPbEtIWmtFcUHSAasBQVVfeXFMUDBFWTFaeEx6X1UwMFRya2NobkJ2NGRfSXdQTHp5Vy1xN0JybmV0X3ZOZE0xNlJnUzgxUGgtUWZQR19DNnRlUHpuTFhZbDdiQjFENG1rLWI3ZzZrREVIcUs3NmlqQWkxSlNSVzdtek1NM0ZJMk90MFVKQ2hDMVhDdC1MWDhDT2pqeUdyTm5nbS0wSEx3ZWJ4R0lGTlZmdEJEa3NuLWp0QmE5Qlhv?oc=5"
+      "publishedAt": "2026-11-30T06:02+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGw5aVg3aXJsanJseVdjQU52UVdXSGs2QnRQbjhmS2UwampjZXlzZXlqTTdCVUZKTU9HRDZDWUk4cXBJV2hmQXNmR1dseFR3aG1qb3JSR0FrcFc0N3VGeGpTME0xdy1tNGswRXB1VUNkemxiTG5id1BzejFReEs2QVR6QjRYZEhpZEYtS1E5ZzB0d1Z0QjVTMVBEVmpSdjFWTEhJSDhKc09RMGJ1MXB3YkJNcW5GbUlO0gG4AUFVX3lxTE00emhfZWM0UW5Ubk5qdXBmT29hYlE4elE4T3c0dGRydDR5QWZDT210ZVFqOUUtVjNmYU9qQmZSdVRMeFlrdHJ5dERyUU9aUHJrdmlpRUxWT3Z0dXZvSG9yR0lRbjRPejdVRTNVMFdEMXRxczVrcEpiWHN5LW96ZEJWYnQyOFBtZG5STWNhbFBpdHRJN19NV0NzU2M5OWI5a2xOX0hkVXc2dEh1NXFqQUpmX3dva0Rqa2s?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Presidente norcoreano Kim Jong-un visitará China en pleno acercamiento bilateral - DW.com",
+      "summary": "Kim Jong-un visitará China por invitación de Xi Jinping, en un momento de acercamiento entre ambos países.",
+      "source": "DW.com",
+      "publishedAt": "2026-11-30T03:25+01:00",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFdpcEhxWnRnLVZXVlgtMXRRVHlsS1lXbDBqbjNPZ3BIUWhLbXdZalBSbWFnRGFacjNMYVdwNmlUaDhsaE9Vb2otTnI2Zm41VXdieS1QVGlyS240enJuZzkzN21nZHBrQXFHcTIycENXd3YwMHFXNVRtQmd4SXJPY3EtSkdkVlhIY3ZUWGZCYWJCVnNwNXpteWtpNGZpV3A4U2tzOERLYXNrUnNFOUwwVGVXT0JUeGREamhic3F4ejhPRUp4bHfSAcYBQVVfeXFMTTdIaW9yMGphdHljbTBRbXViWEtoVHY1Yk5jdjB2SmVSV0EtWG1sMnNuYmpnOWViWC1FSFpmUFdOUU9DSDdiSXJzWXdGQlo4STlNYkNieXFnOFRFN1ZpNzJmdjF2Vks1Ym12T0hKM3pxZHlsNnJGeEEyRHRxVzVZUFFydFItWGFyb2dlaFNpZmZXdW14d1IzcUJDRU16Q0U2Ri1YSjdONUlza2dJU1E1U2ZRT1hSWEVlY3QxSkFmNXVQM3VRcDB3?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "El centro cambia de chaqueta en Suecia y da el poder a la derecha",
+      "summary": "Ulf Kristersson seguirá como primer ministro de Suecia después de que un partido de centro apoyara a la derecha y la socialdemócrata Magdalena Andersson no lograra formar una coalición.",
+      "source": "El Mundo",
+      "publishedAt": "2026-11-30T02:20+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/11/30/6b0c33c421efa071478b4586.html"
+    },
+    {
+      "section": "Mundo",
+      "title": "Estalla la violencia en Albania en el segundo día de protestas antigubernamentales - DW.com",
+      "summary": "Las protestas contra el Gobierno de Albania derivaron en enfrentamientos violentos durante su segunda jornada. Manifestantes atacaron edificios gubernamentales.",
+      "source": "DW.com",
+      "publishedAt": "2026-11-29T22:50+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS01xcC13YWxoQXhYTWY1Q1BDdzQtZGFvY1R5Z3J1ZjhoSUNrUGxpU0MzV1FmZ2g2NjBhcHpUYXh5ODhlcVdjS0hKOG9GUkNXNVBTeG9oOVo0UTN5ZWRvejRyYWNFVlBGSGN2Tmx3QTVZcXl1bTdIV1Z4YnlvUERnbVF4azg2ZUFRcUcwQmpJVTJVaVd3QUpJSnYzMWdnUF84ZFJqaXFHMmtBTnNNd1E2V3JxY29KelBWdFFN0gG7AUFVX3lxTE5KMVRPejRRWEVXeXhqcnl1SnJpZi0wc2ZiV0c2WXdsaERRRVpRYmdHMlkxOUJ3amdHRXlENnFpQXJsTC13cF9yekprMzVRMUhfSHJmT2FzQTVSd09BSkZOX2tIVUpSMEtmZXBxaFNSOWFqQV9paU5sWFVkUHpaSFZsbTIyVDc2aTRnTmd0WVczQzQ4bUNHbkZKNGZEeUlFa2t1MnVxdlFTcWY2YW1YdktLMi10Q09pWGZQXzg?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Resultados del CNE para las elecciones de alcaldes: Así avanza el escrutinio en varios cantones del Ecuador - El Universo",
+      "summary": "Avanza el escrutinio de las elecciones de alcaldes en varios cantones de Ecuador, cuyos resultados se siguen también como una prueba política para el presidente Daniel Noboa.",
+      "source": "El Universo",
+      "publishedAt": "2026-11-30T04:09+01:00",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMUt5QlVMX1B1US1pMEV6RXRaQjNGTnNPRzBFMTBPYWhVWXpPZ3Z1UVJzUWNDVVRZeVZ0bTRpZy1naUJmQnVvM0JQZHdWX29sc1lVaFpQYmlHZ3VCQUhiZl8za3huWjc5cnY0bU1TeXB2OWR4Q3Jtc3FfeV9tU2kyNVZJSTFqTnUxSTJJdk1NYzQ3eVZkeWtKWjhMaURRVHlPRnNDRWJGNmF3RlFRaG1QMnU3ZTFlWWVRbGJZY2pocUlqTUJ0Z1V3aEdrLTRaZXN4aFNhQzRSdGxoNEI2QjB6WHZyTi1MZHlUTUg3M3FDZzQ5SHptalIwV2R3OEhVcVRkNTJOUVlRRUJfM0pFbjFMMjJR?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Ucrania lanza más de mil drones por noche y alcanza una planta química rusa - La Voz de Galicia",
+      "summary": "Ucrania lanzó más de mil drones en una jornada de ataques contra Rusia y alcanzó una planta química, según los titulares recogidos.",
+      "source": "La Voz de Galicia",
+      "publishedAt": "2026-11-29T20:46+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbWt1TEhZVTFodEJMeGlGS2dQc05LMjlMRHNsMEhfTE9qOFlDenRkbzJkZElpZDVlUDRxM21aQmdaTjNiRzhWcVExWTBqMkxRUDFGbWNDRm43Q3NCb3pfM0RfQXZDNXh4T2dadHdyd0ZVWHVvLXFSZnhvRkZhZWh4VkFhN0VmQjktN0VodHdSVVRVWlB6bU8wTHU1NjRfZncxeUFoZXVJU0hOZVpRRS03ZzlsOGFENnFyc0ZIWnRKZGl6ZXYzSUpKZUVLTVNDcnNpUFkwNXA1ay1VclhJZ1ZRZmNaSdIB_wFBVV95cUxOZXU5OGZlVmRqZjVmU0hNY2VzX3pDSFMxQWJXREM2bmFQbmp2TkdFLXpnMVl5MkpadEY4Umw0WDUwTURWLUxZcFQwcnQtQVlPNHNSTmcwaUZ2bDBRTHI3TEcxYmY2NzVieEtieF9sb3NIZ3BoaDctcjc1Qi1IQkJiNFJEU2dhUzhlN2pBd1g2TzhzTVJ2RS10SlFNYjZsMllJWTFhdDBSSXZGbm91SlFvN3NmVGY2SWM2M1VEeDdWMy1XSnhabFF3Zl9CajZHU2lCSFpDbHlxSlJBZTRINGdIcENhQm9faFkzQjhFa3JqV1FEYS1FWTJycmp4STh5OFU?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Irak condena a cadena perpetua a siete franceses por pertenecer al grupo terrorista Estado Islámico - DW.com",
+      "summary": "Un tribunal de Irak condenó a cadena perpetua a siete ciudadanos franceses por pertenecer al grupo Estado Islámico.",
+      "source": "DW.com",
+      "publishedAt": "2026-11-29T12:50+01:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFgweGVaR3VEWU5YTkFORW1wcFZsRnFSYV80QjZZMEZvMXJwcnE2cFZiT1d3ZGNNeDZkSzl0d0JTV3B2YWtUTlFVZVRUb3dZdFAzc2dTSF9ROFJUOEZDOUUwRFJ6Q3dEWVNJRGdGbVUwOTdwZXBiaXNjUDVFVHNaNDBEc29wSU0wTUdUQ3pMbVpVSVJIenRXbE5kM0g5UUFhalIwNTM3OTdjRko0V2RfSlFZcEVYZ9IBtgFBVV95cUxNMzd5Si0yR2NJaFFqS3RtZ21EYU12YUNURDAxVGdOMzJtU3ZMNXRTSEt2dDVPdmdHRWY5YWxyZ1pWX3ZkMzRBN3k3OUhRMGp1bFZSUzU0bGc0QW5YWGJiNExKOEVMT0NKb2ZpWTF3eEUybTdVZmVPR1FSem1teHZIN0lCRkdqdzZqdHRxRGxYUW9leU5fS1phcmVRSk11S2EzdXRBRXdhb0F3VFEtM1J1bVRqSjNIdw?oc=5"
     }
   ]
 }
