@@ -1,168 +1,160 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T06:30+01:00",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
       "section": "Cádiz",
-      "title": "34 familias siguen sin fecha para volver a casa tres meses después del incendio ocurrido este verano en San Fernando - Diario de Cádiz",
-      "summary": "Tres meses después del incendio ocurrido en San Fernando, 34 familias siguen sin saber cuándo podrán regresar a sus casas.",
+      "title": "Paso clave para la renovación y ampliación de los muelles de La Clica que proyecta la Armada en San Fernando - Diario de Cádiz",
+      "summary": "La Armada da un paso clave en su proyecto para renovar y ampliar los muelles de La Clica, en San Fernando.",
       "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-01T06:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOEp6Ym9TOU9JTU5saUZ4ZkFjZWItQmtRVUMwdlJEdktOTHFkNFlDNi0zdmhtTTY0SjhualZhQ2w2dElUUkZuZFdod3dZNHZEVTZPWnNwMFozRmhyYVhmQnRjZXprVjAtRUF0dmR1SXdpc2lfSjI1eEF1RkpSQURGZUR2RXl1OHh4RWd3QUF1RFRGUkwteWxfQUNvc2tZRm9SbHZ6WkdSOXJKZkFwZEpRcS1mNGcycmNK0gG-AUFVX3lxTFBjVHFmZzhvdWNLR1R2c1dhMF8tRGkwTGtUbkxwNFF1OF9qU0tPOUg1czEyUVJ3RzRXQ2p2YzNHN09hZmZBU3B4LXBacldDd29oSHVpZzBjTGxWVzI2aDRFY0pKUzZBMWs0SXB6V1VtZlM0Rm1VenBJQjhlQTNGdnE2dUZLLUtuVFlHMGhKWHNlUE1WZjFNNy1FWnhnUF8yV3NWVlNsY0hpRnB6V1U0OHhtV0pfRWJNYWJiTUdFQUE?oc=5"
+      "publishedAt": "2026-12-02T06:01+01:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWEQ2c1ZIeE5CNDM2T01oRkJqWFBlUGkyN2prcl9vVXlocVpUSkVUZzE5ckxmV3JUVnBxTjdOamVjQ1hVREVhQ25SU0lhY1Z2TlhxQmdCTUtKdHdLWGpBYS1iUmhORFAwQU8xbzhKNWJLNjdoVk1jcVo4YzVIYU4ydGJtUlRLUHd3S1FvS2pfYVNSXzN4UlQ4UFZVdUtrcW9BOVoyUzAzcmFxNi1zWGRwbTViVkrSAboBQVVfeXFMUDI3MGtUeWM0MThRaXdGRTFZVTJDdXNqRjl6X2NjVmszTmszd19SQ0ZQTjVaRk9oS1AzVnpaWG5SQmJOb3c0b1EzWnJNWXBSX1ZNNFFGNEhTbXlOb2oyYk9YQmRINS1LWHY2WHBjUmFBdnZkc0IzWnQ0MFNXRVhrYXNhbHU3dUd1eGpZeG1NaGc0NzU5SGVoOWFLVXdwMzZlQmlFNFlLYUp2djcyelVwUjIzaTMwOTlVOWp3?oc=5"
     },
     {
       "section": "Cádiz",
-      "title": "Así será el desarrollo de Capuchinas en San Fernando: 90 viviendas en dos bloques rodeados de zonas verdes y una residencia - Diario de Cádiz",
-      "summary": "El desarrollo de Capuchinas, en San Fernando, prevé 90 viviendas distribuidas en dos bloques, zonas verdes y una residencia.",
+      "title": "Cuenta atrás para la remodelación de la calle Bonifaz en San Fernando: ya se ha firmado el contrato - Diario de Cádiz",
+      "summary": "La remodelación de la calle Bonifaz, en San Fernando, avanza tras la firma del contrato.",
       "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-01T06:02+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUVZXU0w2djBEU3hHSEpIX3NDeEtZZ1lEdnVRWXVBRE5yaGtiOVRaWDFkZW1sRjZEa3hRMFU1NC1pdkZSdXdOREw5SkgxRWloXzZzS21PUk5Yb0pCSVUtYUd2bDRZNWRjeFNGV0d4T1R4aEppdnktd1dDWlFVckR6V3BYeExNc0tiWWR3cWQtTXVydkRnTE9OTGtaMmwwZFZ1U2h1YkJnZTc0SE9VQV94YVpBRGtlcTg4NTNQYmdmdTFpbnFGR3NseFlSUHJlZTFZ0gHWAUFVX3lxTE5YMFVqLTR3d3JITmJIdmF5dnpIRF9VbnhNaTZvLVJxU3N6bUQ5SlhmUk5hWGlwZ2xKX2NBcWNzZ1NkbTg0R3hLc3oxNDBpVmVfS0FxanBVUHFwRkpWWlRfcTNrQzktcExsOGZTNGR3NHpfVnRFYk1Yai1BU3FsMjItbEh4YkhZZjBndkFNaG0wVFdyVlNqTGZhanNoaEZxc0NTcVJXZmw1dVZmamMtdDF6US1xQUpxMkctZkhGZUU3aWVjclpodUJZVlA0clB6S2EtZmpXR0E?oc=5"
+      "publishedAt": "2026-12-02T06:00+01:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkpCM3lRNGM0R2lhekdwRHRfYmpOWk5IWkdmamo5d00xUUZUUkUxMDVLcGdxcDlPVjRDVmtvYktlN2RhV3NBZ1N0WDROZWZzcExwYjlmeFZtczZXNTBabTZXRXBtZEVhZmNCSHZfeDRXYkloQTNGc2FCYU0zNGZfMEJMUVJNSnNmaFBmcFBDWEdCaFZ3WTZwNTlhc3NienBaT19UN0NERnhaRHJWSWt0WEMxSy1lZ9IBuwFBVV95cUxQc3pjQ2hyaGlRQXdOVnBmVlUxeUlVQnRNdTZiMEZyeW54U3FOWmNFakEwVUpES0FRTEgySXZDOHBDV3R5SVZjREF2R1FPTnNBMG1qMmRVNWY1M19EX21xcERvaklJSFJJVHRrZHhtZDRGRkc3VGt2Tl9kUnRfd1NOMzZCQmJVelVZMGUzekpaVFNBYUZBUEttVXd2b3VqSzlSSUhSWG5ubGdXMG90TlluN2dSVWpadkRoRUhJ?oc=5"
+    },
+    {
+      "section": "Cádiz",
+      "title": "Cristina Navarro, sumiller de Aponiente, premiada en la gala de las Estrella Michelín - Diario de Cádiz",
+      "summary": "Cristina Navarro, sumiller de Aponiente, recibe un premio en la gala de las estrellas Michelin.",
+      "source": "Diario de Cádiz",
+      "publishedAt": "2026-12-01T20:36+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNakoxbV9sNDRjZ3JNMXFWVFpzenlvTmUwLWRJbnItbmVxcUFRa2hmYXNucjBLQWcxYjJETnM4NFUwUkdEUmtnbWVraHl1MDkwTnVmaG5fQ3kyTXY1bmZHU1BuclMtU0RjVWk3R3RXaC1SdHZyTEZwUlNDT0FSMGk4Nkt4TDE0WjNIZU4yVG9lXzF4amk5XzdIS0habWxjSUZJOG95aEhMN3R5MGFkRXViZElVd190WnpkSklLNkphTFpjd9IBxwFBVV95cUxOT1NVQkxzWEl3akFsd2x6cEh0S0F2cjVFckxsdXluVTd6alM3Z1VjSWVhY3lhQmRWMHFhbElySnRXYmdOalBPWUJMRW5HQTBQUXdXSW1UZ1E4VURSTzIxWVZlazFaSkpCMExpQWVvNE44cy0wa19xcHlzMHFYb284d08yeXp3eTlNRXRhUGV5UWJUT3o2eGl3aGZrbUh2Rm9ka1lfeE1XZ3dDd2s4alhHYjdpYUFobVQxS2JseWF2SExMeTN5TUFz?oc=5"
     },
     {
       "section": "España",
-      "title": "Sánchez anuncia su dimisión por \"coherencia y responsabilidad con el país\" y con el PSOE - El Mundo",
-      "summary": "Pedro Sánchez ha anunciado su dimisión y la atribuye a razones de coherencia y responsabilidad con el país y con el PSOE.",
+      "title": "Sánchez encargó a la AIReF un nuevo examen del gasto público a cinco días del 29-N y a las puertas de la auditoría de Feijóo",
+      "summary": "La AIReF ha recibido el encargo de examinar el gasto público para el ciclo 2027-2031, un compromiso con la UE que heredará el próximo Gobierno.",
       "source": "El Mundo",
-      "publishedAt": "2026-11-30T12:04+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWtzcGdDNmtuVWF5SElvV3NqMVRJWG4taG5fM3NwS0NQckxkdnZrYkYzYmJWS0xGYWpmQTd3b1JzTzJGeEcxclN5bHhoem1iR2w4dnF4aWdFc29FQW9JZzljdHFrb0JISE1SbVBMSUNkZExpaGF4VWw1ekhWaW9iUjh30gGCAUFVX3lxTE1XRENCNUQ2WlpsaG5Qb2liY1lqMElwQnMwb1NCU0tFMFR3R3ktYktiV01lZnlyUHlXMGQyTWg0eWd0bGJnTkVfWUluV3Q0S2Ezb0JDNG5PUjh2WUstTkFyRjItanN1MUlZWkhfNFM0MWxkWjlXbDBPVXJCTXRWVTNTbEE?oc=5"
+      "publishedAt": "2026-12-01T22:48+01:00",
+      "url": "https://www.elmundo.es/economia/2026/12/01/6b0ec700fdddffac348b458e.html"
     },
     {
       "section": "España",
-      "title": "Torró asume el timón de la transición en el PSOE para formar una Gestora que podría postularse a dirigir ante las reticencias de varias federaciones",
-      "summary": "Torró asume la transición en el PSOE para formar una gestora. Fuentes de la dirección consideran probable que María Jesús Montero se integre en ella.",
+      "title": "Estados Unidos ya pone deberes a Feijóo y le exige que eleve el gasto militar al 5% del PIB: \"Espero que España se sume a la senda de La Haya\"",
+      "summary": "Un alto funcionario estadounidense reclama a Feijóo que España eleve el gasto militar al 5 % del PIB, en línea con la senda acordada en La Haya.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-01T00:59+01:00",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0df1aae85ecee1348b459c.html"
+      "publishedAt": "2026-12-02T00:58+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/02/6b0ed3a221efa0c9708b458d.html"
     },
     {
       "section": "España",
-      "title": "Feijóo lanzará tres \"baterías\" de reformas de vivienda, fiscalidad y regeneración en los primeros días de Gobierno: \"Va a comenzar a saco\"",
-      "summary": "Feijóo prepara reformas en vivienda, fiscalidad y regeneración para los primeros días de su eventual Gobierno, mientras el PP inicia contactos con Moncloa para la transición.",
+      "title": "Vox estrena estrategia poselectoral para negociar si entra en Moncloa: deliberación \"profunda\" tras los órdagos autonómicos",
+      "summary": "Vox anuncia una reflexión interna antes de negociar su posible entrada en el Gobierno central.",
       "source": "El Mundo",
-      "publishedAt": "2026-11-30T22:54+01:00",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db2c9e85ece8f438b459e.html"
+      "publishedAt": "2026-12-02T01:06+01:00",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/02/6b0f307dfc6c83261f8b457b.html"
     },
     {
       "section": "España",
-      "title": "Abascal evita despejar si Vox entrará en un gobierno con el PP - El Mundo",
-      "summary": "Abascal mantiene abierta la incógnita sobre si Vox entrará en un Gobierno con el PP.",
+      "title": "Suben a más de 150 los muertos y desaparecidos en la travesía de una barcaza que había zarpado hace días de Senegal hacia Canarias - El Mundo",
+      "summary": "Ascienden a más de 150 los muertos y desaparecidos en la travesía de una barcaza que salió de Senegal rumbo a Canarias.",
       "source": "El Mundo",
-      "publishedAt": "2026-11-30T14:21+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWG5jTFpobW5DdVQwcnhFd3hhVU4xR2d1b3M0czNDVW81bF9yeHRPU2VFckN0Y1YyVzFuSC1wX0FtYmQwVkJDOTRzVTlWanpqblhQUzJMZTNudTJsVXVNRFZMZEJ2NkRaVjVFZUJKcGNmVDN6UkZDdUhqdEpXTXBjMzd30gGCAUFVX3lxTE9tRkIzWWozYUdwMklreVFoRWY5QlphRERPLWlSZFJhZW1YSGZZWDVfVl9VSGI2eEo3N2pLbnVoS2xBbmoyYnNRYlVFRnNPRnNUNWdOWjRJWHRTcHlDY1FCWEYxa2FyQWNxbEMxWldOczAxS0RMSl9VTWloWkxFSE96N0E?oc=5"
+      "publishedAt": "2026-12-01T20:39+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNVGZseU5vcVB5MzhvLVlhWEc1cnRheW1KVEQxZ2VGaTMwRzViU2Y5R18wMkVEcGJoRUhfeVJMRkdNZ1lkbEx6RmZIbGFyS2pzRkRnZVhDNTZMblJEaEY1WG0zOU10SjFDb0tHTktzdms3ejhBbkhsakhn0gF6QVVfeXFMUC1MMVVPM1ZrNGdJczZtUDJUbURlQlBoSDBrRU5sWWdSY25KYjJzaEF4RFhzbGJFY0oya09HNkhHaTJhbW0tY0tIbGoxbDhIbXAyVGotV25ScDdhMXBfcDZ3SG43UGNKNl9laHdBRFA3YzBvd0wxdXRvVEE?oc=5"
     },
     {
       "section": "España",
-      "title": "La Audiencia ve \"sospechas de corrupción\" en las cuentas de los Pujol en Andorra pero rechaza la asociación ilícita y solo condena a dos de ellos por fraude fiscal - El Mundo",
-      "summary": "La Audiencia aprecia sospechas de corrupción en las cuentas de los Pujol en Andorra, pero descarta la asociación ilícita y condena solo a dos miembros de la familia por fraude fiscal.",
+      "title": "La Audiencia Nacional pide a la Corte Penal Internacional que estudie si la naviera Maersk participó en un \"posible\" genocidio en Gaza - El Mundo",
+      "summary": "La Audiencia Nacional pide a la Corte Penal Internacional que examine si la naviera Maersk participó en un posible genocidio en Gaza.",
       "source": "El Mundo",
-      "publishedAt": "2026-11-30T15:58+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96X3l3Z3pzVHJtR2hKMU5Yd2FsZklyZ1lNZGlsc2NmZUE3aUNNSXVXa0tuQkJ1Y01iLUw2UW5UOXM1SlBrTHhCSjdMenAwTXEyaU5NYVhFMUhTMDJld1BQUFVKNXc4OW4tZ21sblZ1LUp0WTlBRS1vbFV30gF6QVVfeXFMTkh4RFRETE5WLXhFNVJYcFF6cEJHSXBkZnk0RTB4STlDLV94NU43a2Y2R0pZWjhEUThLRTVQdENWZVJQMnZvNHFaR1ZpY19fSFZBbnJOUDdCeHk4eF8tNFFLTnZuVGlCci14ZDY4czQ3MVNVVDhnTGJKQVE?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "Trece afectados, uno hospitalizado, en el incendio de un edificio en Badalona",
-      "summary": "Un incendio en un edificio de Badalona ha afectado a 13 personas. Una fue trasladada al hospital y las otras doce recibieron el alta en el lugar.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-01T02:12+01:00",
-      "url": "https://www.elmundo.es/cataluna/2026/12/01/6b0e1d24fdddff7e308b45a9.html"
-    },
-    {
-      "section": "España",
-      "title": "¿Puede la inteligencia artificial detectar si un lunar podría ser cáncer de piel? Los dermatólogos alertan del fallo de estas 'apps'",
-      "summary": "Un estudio de diez aplicaciones que evalúan lesiones de piel mediante fotografías detectó fallos graves: algunas no identificaron ninguno de los melanomas analizados y otras dieron falsas alarmas en casi todos los casos benignos.",
-      "source": "El Mundo",
-      "publishedAt": "2026-11-30T23:00+01:00",
-      "url": "https://www.elmundo.es/salud/2026/11/30/6b0c58dce85ece0f428b4577.html"
-    },
-    {
-      "section": "España",
-      "title": "El invierno meteorológico será menos frío en toda España y más lluvioso en el oeste - El Mundo",
-      "summary": "La previsión para el invierno meteorológico apunta a temperaturas menos frías en toda España y a más lluvias en el oeste.",
-      "source": "El Mundo",
-      "publishedAt": "2026-11-30T19:28+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xTGVGdTZ2TUZZU3BjRTZ4dExNUmlPcF9kZk9qUG9VaDRwMGxfa2ZadDdNWGswcHlwTlNwLU94OFh4Wk84UTFxV0hRQWtlZUtrMXVuZThHZ2JRV3Z2cnF5R2VHSGthbzlCQ2hqUjF3TnoyelBocGFEYmJn0gF6QVVfeXFMT0hrRGR6dldiZzg5NExTSHc0ZWpKYVF1S3JNSzJvMmhZRUdreWdORlRqX0lFN0hYZk5kYjNpeTU1RnVKSGNrcmJkWHpWcHdncEFuclZHc1VnOF9LRC1RdWVMR0h2WFV5d3EtQjYzODZWaUhQOU9CeXBFelE?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "Alicante es la provincia donde más electores de fuera de la UE pueden votar en las municipales - La Vanguardia",
-      "summary": "Se ha abierto el plazo de inscripción para que residentes de trece países de fuera de la UE puedan votar en las elecciones municipales. Alicante es la provincia con más electores extracomunitarios con ese derecho.",
-      "source": "La Vanguardia",
-      "publishedAt": "2026-11-30T18:05+01:00",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY3ZBNGNtZ0VfdDJvZDdHWDZITDFlclVMS2Zoc2xtMHphZ25uU1A5OVFEZlFIUGhUUmQwUVdiUzJpUExDcGY0Vl9HZDB4WE1FaGhCZjUwcXozbUszOUpWQkptMENyaDhXUXM1WnlZY3JjX2xKTnZTZlhnMThUMThZM0w1dHoxTnU2OGlkYWVTVFl3MHZlOENyR2NuREVnYlBrZXBkNEpTZTVoQ1BsQ0xuWjhJZGNFamt4LUVDdVJVSVc5ZGpr0gHKAUFVX3lxTE1yR1VFRG01bXBYb2JWQ2NkZGJ0dXpOMEVpbDQ0NkpodE90N3Z4QWJUNXJ2MWFMaEJqN3Y1VDNicGFhWXFNZmJ4QUxLTGx6U0Z3VEJtaGNGOWtla0xKc0tJS0JseEVnUk1ueS1MTXhMMGQ0ckctX1N1MlNXbmM5NGNRRktYcWFWb245cENyTS1GZzl0dHZqZHpSVEVGOElUUFZLd0NWMk4wSElpZHI1eWJaTkgwdVc5RVlwTHQ1UF90RTdwOENOSnd5R3c?oc=5"
+      "publishedAt": "2026-12-01T17:20+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbnRKcjlPR2NVMU95UW5haDBUZGNIVTROOUU5SjFITk1YdFpnbG5lZnFxU0haeU5RVGZwREM4Z2x3TUJEc3d5RFBCRmpnLVFDOUczNU41WkhmcDhVRDF0bTRUaFpNYUk1TVY3QmNURDA3SWplTFJyOW5R0gF6QVVfeXFMTUZCN3lVaGVQb19mUzRhcGVWNml4bW5JLU8zRml4dDRoemJBeE1nb3NLQm5xNU9HYW5qWGw3dFFSTFYtclNXRHFUbGdtd2xxVGM5ckYtMGRnak5Nb1RlQU1zQnVoNmhXR2NiSGY4dXdTRFNFWTZjRzYwZ2c?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Estados Unidos destaca avances en su plan para Gaza y apunta al desarme de Hamás - DW.com",
-      "summary": "Estados Unidos afirma que hay avances en su plan para Gaza y sitúa el desarme permanente y verificable de Hamás como próximo paso.",
+      "title": "Una tormenta deja inundaciones y operaciones de rescate en el sur de California - DW.com",
+      "summary": "Una tormenta causa inundaciones y obliga a realizar rescates en el sur de California. Los Ángeles ha declarado la emergencia ante la amenaza de nuevas inundaciones.",
       "source": "DW.com",
-      "publishedAt": "2026-12-01T06:08+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaGRJV3EzZ0h0eVVfRzNpa2M5X3RxMlprZGtMQzh5MmppQmpWOFRZM3dKTVRMMUFMUUZ0ZGdCQVhMY0ZqYS03cndpZlk3N256aDc0NEYtY3hlWXJxbkU4WFFVR194Z0NXUG9sM2M5eUpGb21lZU5LUlVEMHQyeWs5SFlTSmVUeVFWd2hrc1RWWDNrUGdTNWdYZU9PeTNWTGN6TWNDeWxkMGF3ckpRMmNzSkRDbGNzblJOY243aEUzRXBSb1d2TFk1bHlRaGFFREt1NWhESkh0NlUyS0U4SWfSAd4BQVVfeXFMUHpqbXhfS0psanRIRXpfMnlCV3FyUDVsV3Y4eV91VUV3MzZZanVUWVdFeEt0dVBNTXVpMDlLSDdTVDljSlJFQmMxYUJRLXdfNW1LcEtJbnpfcHFRcFRaUmtJYWw3N2U1d1dUVER6TGMwOFhPbFU5Mm82elB2clB0UmgwRkxhS0tTN2hmcUJ4X3ZJRmZhYkE4UEs0UU1Od1RXNzlaaUpwOF9KMUlJVkh3Ny11UnZEaGxkX1JERjhpc3BaVVRabVF0SlFheVBINWQ2UVlOT1Y5ZzNVQ0xBaDh3?oc=5"
+      "publishedAt": "2026-12-02T06:11+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWTFrazJSTnk3MUVlSDU4Qkp3V3ZOZURkMUFpcFROM0hPb0xQZDdlTlJvdTgxT1AxNEVLU09KQzh4dGhwdjcxZXQ2ZmpjaHJmTzcxLUNRYW96ZHFOR01tTl9OeWpkcG4zX3lUY1IyOFZvUXVQVmswVm1CVFB0QUM3RWZHZ0RabXFXYzZDN0lnX0NBNFZaTW5FeTZFSHhpcENjTEx1WHVGSXdjX012ZE5PR2RmOUFxT0RYM3lfZHptclFDQ1pUSEpvTW9tRVQtTGc1b0VfU9IB1AFBVV95cUxPcGttVEN6S09pdDk5NTNqZlFzOGlkaUpvYXU1Q29uZWFuamswMUt6eHZrdlJFNW9ObXlNUHdETXdpWnFMamhlalZjSEpHenBtejNnRGstVTJJVFdhYlBPZW53bTFzSDdEdGtyTk4xSElZQVdTWUtPN1NBRVc5ZzYtMklIWVkzeFQxV0dENFVmbWFSeVZfSDc0eGtGNEtBVkx0MFdsazcxblVFZ1ZyVklqN01zbzdLOWNiWHpCRS1VYk0tZUd6TXhuVU5rTVRfYmJPVGdYdA?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Un miembro de la Junta de Paz celebra el despliegue piloto de una fuerza internacional en Gaza - SWI swissinfo.ch",
-      "summary": "Un miembro de la Junta de Paz ha celebrado el despliegue piloto de una fuerza internacional en Gaza.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-11-30T20:50+01:00",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN1ZuUEplWGhtREoxQ2h3cnh4NWtYaGZMbEpLcWkwYVhfOE9CVUxJNnppQkFiSkhqVzczRUZsYU1aMXZ1aTc2Y0lFcnpJTzM2ZktlZTMtU09FcXNVbWxwMUtFVzhhUWpGUFVCQmc1RTJrWTlMYjI4STFwTmtsYzlxUmlScERJam9ScnVCS3piSjJ5Wk1iQ09iTGwycjBsWGMzUmtHU3dLZFpvdzhEM0R3QkRUWDBXX25yYTVoTk5tZDE3UnRoVEZJT1A3TGM?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Plantones, ultimátums y Le Pen: la UE tiene un mes para acordar su presupuesto - Agenda Pública",
-      "summary": "La Unión Europea dispone de un mes para acordar su presupuesto tras una cumbre que no logró desbloquear las negociaciones.",
-      "source": "Agenda Pública",
-      "publishedAt": "2026-12-01T05:50+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2hFZGhkMXJVaHpNTlY4LXdaMlNfck9uLWYyRHFXN0hwTDEyTTQyQ0NCZ3RjTmV3VnFwMlJVbzVYOFYydDJqd2RldC0xNVhEUDlFeVFTdVVFdHRKb0VlU29iNUtmQVVqdDliWUh1ODNoOUE3R0RROGJ6Wkx0dGFvRWc0ZHpIRlUwQ2VJSkV0SXI2WGdGT1lKZi1MRnlKVlBIMlJSXw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Eisenkot dice que están rotas las negociaciones para hacer gobierno con Netanyahu en Israel - DW.com",
-      "summary": "Eisenkot afirma que se han roto las negociaciones con Netanyahu para formar un Gobierno de unidad en Israel.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-01T05:32+01:00",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbERZSDV5YlFMRFpZbEJnVU1vQTRYY3plQ3hQcmRDLXVEQzltXy1mQU5rajNUM2ZjU0pHSGJ4ZHl0Y21rSU1ETE1aQmk0cDNWOGVvWjVJZnZNMy1ZLVlROUpDeHhSRnlKMWwxNlM3LThWNEZRUFQ5VlZZbHV0N3pPY0toMlFYTURkVHA1alQxLVBaY1lUZXpyVHFtVnpTM1ZOT3pVQkwxUktybXZZUDVldTdTVlTSAbQBQVVfeXFMT1FXRVNhVU9lb1lvcEw3R0cyVk9ablA1NXdUUkstTExFV1BGSTY1eTlXZFlKMERpdWVtcFQxS1ZvX3RJRDU0ZzhFOFZkRGw4b3RNbldmdDdyUFE4UEdSMF9nSlNlWUc4Ri1QczBkUld5NU9wNXJTeWZJZUFnZE5oUEdJMXB0M2J0M0dNelJCbkNXUV9Ta0xzOFZpLXljS3Zpa1k4SlJIaWdVY0RmS3lMT0FfVkpV?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Kim Jong-un realiza la primera visita oficial a China de un líder norcoreano en 44 años - RTVE.es",
-      "summary": "Kim Jong-un realiza una visita oficial a China, la primera de un líder norcoreano en 44 años.",
+      "title": "Delcy Rodríguez anuncia indultos a presos políticos y a las \"víctimas de la criminalización de la pobreza\" - RTVE.es",
+      "summary": "Delcy Rodríguez anuncia indultos en Venezuela para presos políticos y personas a las que describe como víctimas de la criminalización de la pobreza.",
       "source": "RTVE.es",
-      "publishedAt": "2026-12-01T02:38+01:00",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQUxiVUxycnJQN0k4bXJ6cHUxb0NMa2EyMjE4dk5QSE5peTVCeWtyc3BWYS15dnZnaUpyVFlDN0NrQURaUndwU1p1eWdGQ3pFbHE3SlBvQjFQLXcybVYzSThRd0VUR1BOd3ZKRWZRMXBWNEZ2cWF6MU0wZldsZktRcnhJNTgzVjh3cFdIdVdn?oc=5"
+      "publishedAt": "2026-12-02T03:48+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVZKdlA0Q3pHSmtCeVpTQlllZnZ6bzkwb1pHQ0xVMU9PV0JBanhvZWlLLVR0VzdKNDV0Z3JORzA4bDc1VDJPNkRydklhTDRwZzdHb2g2Y2U0aUZuWkxYQnFFYUpDVm1FaGNrZ3I4QzRSeU5lVUtHdnhieVlSZjNNTXRwQ1BDR0hHVXJrWGZJUDhTbFhqSTJIQWF2VGZudjdtR05GSXA2OA?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Brote de ébola en Congo llega a 12.000 casos cuando violencia causa huida de equipos de respuesta - Los Angeles Times",
-      "summary": "El brote de ébola en la República Democrática del Congo alcanza los 12.000 casos, mientras la violencia obliga a huir a equipos de respuesta.",
-      "source": "Los Angeles Times",
-      "publishedAt": "2026-12-01T01:49+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSmVGS3hMQUNOSUFSZndSNnNLXzQwenlfdUh2SUVva0Y3cWxiVXZycExadmZMZUNkQlI4VS1nVFROdTY0a25UcHRJMmpORUNuYW9EUEtHQVk5aFNQLU5TLUNiWFV0bWtjYV9iNGdIX2VvLXhpbTZTR1Zac08xb3dsTU4wQXhac3JKcnEwQUdFZzV4WEhGWXE0b29UZHAwaXlfUmxEMHBUZUl2dDBfNFVwQlprbW05ZHZJWTBIYTJIZUd5RTY5ZkluOTM5elk5WVhnanhKaDQzNzNURThILVRqXzhKMUF6NzRaWXAxZ1NMUUo1RzA?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Comienza en La Haya el juicio contra Rodrigo Duterte por su mortal guerra contra las drogas - DW.com",
-      "summary": "Ha comenzado en La Haya el juicio contra el expresidente filipino Rodrigo Duterte por su campaña contra las drogas.",
+      "title": "Ministros de Brasil prometen castigar a culpables de incendios en la Amazonía - DW.com",
+      "summary": "Ministros brasileños viajan a la Amazonía ante los incendios y prometen castigar a los responsables.",
       "source": "DW.com",
-      "publishedAt": "2026-11-30T23:54+01:00",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDFaZFphbHRCWUhGamV5TDZCeFg3NmJzNGtLTnVjLUdaNWtZdng3NVMwdkdTVHRUSjlPaXdqSjNqWWpkbEI0d0lDRDNCZmhpUjN5bk5oYkJONEF5ckZzN3lxSWRJOVdvaGd4N1lBMUhJODNybmVLeUNJRERzVk1nVElrVVVSdXNlTFdEY0dacThUMEc3dEpmWkFwTHR2N1BvdTdrY0hLZ19XbjFILThfa0hTN0tuMVMxRWo1eHo5OFlTT0lQ0gHEAUFVX3lxTFA5dHNkZDRfMTloNVFLRHRhZERpaU9jRUhlcjZsWXVjVjVRb1c0dGNicmpacExwVmZLcDNLRnFZTjFmTjgzTWM5REZ5c1RVRkZUWHpENzRrV0dERmI4ZmZQQ04yaXZSckZaRjBESXJmXzBvWnMyQjBpc200X3FTZ3VRSkpvc1dwX3NMa3lpTTNwRUNUZy02UkZLY2E0eTdIU3pzeGZBLXpsTFV3REx5U1FxcmZWcEd5VGlhN050bk5Bb2JoTnc?oc=5"
+      "publishedAt": "2026-12-02T03:17+01:00",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUV8wX1NLY29iRFV6RTdlUmY0UWl5Z0Fqbi1Jb2o1TmFkaTZGNEdmZU9mdEZiNEZCRXlnX1dDSm9icHNPaXFWX3JCUlZmS3owSV9OTVpmRWRfeVV3eFdSaFZ1Zkc3Ym55akNCQmkxbVJTNjAzODNERUZrZXQ3ZndXNThrT1Y4QjRQTGZoZ3lTMjFfMURlZmJYZGZVUWRQVkpqc2JSMUdrUWY5dGdGcU1TdVhCblJoUlFHVFFTQnZYRk04QmhlVkdj0gHHAUFVX3lxTE5lNWp1aWFVcHctVG5wWHd1V0MzcU1jbmxCYVNEQ0o5dk5qcUNNaks3WDlyb2diY3BMOGlQVjhXd25IcTVyNldYR2lNNm9NWE80cnNhZzE2eG9jUWIwT0VTc1luR2JWR1ZCT2FUWmRwNTNGd0FOaVd3eHE0aEhxTHJPZjZZVVRMWm0yd1FneHVEUTZRQVJZdG5LZGVnNFNybWpuT2d6N1pfX2xDTU5rM0w1YWZBYUp5dXVOSklwTmVKb1RfS1lsTTQ?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Estonia cierra su frontera con Rusia tras acusar a Moscú de intentar incendiar una fábrica de drones - DW.com",
-      "summary": "Estonia ha cerrado su frontera con Rusia tras acusar a Moscú de intentar incendiar una fábrica de drones.",
-      "source": "DW.com",
-      "publishedAt": "2026-11-30T23:50+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSV9OZ2ppclMtNEtWVTd6anZQSlBoNHdGdlZYV2RKbnhoUmVHUXNvbG01aVVjb1R0bHZCa2NySERlY2ZQQlpyTzdvYVRVUHQ0UGdXZjFBRXdHaEFlYkRsM3BTd0xKV3RDQzB2b0E2Sm5VRlFnaFMxSktmMm40VVlqeE8wclpGMVh2TFRJT2pjaENSb3NNR2ZUWFhhUGdNdmF4UDBLZ9IBpAFBVV95cUxQd21JZEFNSlBoVmNIa1luNlpjLVBuYUNKZVh3R3hnclF3SmNzQ2FrUFQtQ1Azc1hZTXQ3U3BJendTVXBWSEdPT1pxeXlfODRjemxkQi1fUEtfd2JhMllHc3NWVHpqR25wYWxZekJKWEpYX1VIZk1UMkpEaVNXaVFabVVyd2RFWmxJYXpqa2szYVBBZTBTQk5PSXVScFRTbFZSNXlENA?oc=5"
+      "title": "La incompatibilidad entre dos tipos diferentes de rúteres, origen de la suspensión total de vuelos en EE.UU. - RTVE.es",
+      "summary": "Una incompatibilidad entre dos tipos de rúteres fue el origen de la suspensión de vuelos en todo Estados Unidos, según la información difundida sobre el fallo.",
+      "source": "RTVE.es",
+      "publishedAt": "2026-12-02T03:06+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWtBV0J5emFaaDZQUksyR3p2NFFnYzNOT1pXMVNCMWVsdUthNnp0eUF6VElYbERhaVFTZjk2Ukx1TGd3eUstbU5haVdrbnZSbE1tYzg0a1F0TjJLSldVUUtuWTBFNzFkb3g1Y0Q5endnVDMzZjREc3RYZ3NBTnRvaFJBdnNzWkQtLUotTTE4aWtTa05SQndkOHp6TlVMSFZpQWxnRkFacGxNZw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "El presidente de Polonia veta proyectos de ley sobre el aborto y mantiene una prohibición casi total - DW.com",
-      "summary": "El presidente de Polonia ha vetado proyectos para ampliar el acceso al aborto, por lo que se mantiene una prohibición casi total.",
+      "title": "Warren Buffett, el 'Oráculo de Omaha' de Berkshire Hathaway y multimillonario filántropo, muere a los 96 años",
+      "summary": "Muere a los 96 años Warren Buffett, referente de Wall Street y figura destacada de la filantropía.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-02T00:50+01:00",
+      "url": "https://www.elmundo.es/economia/2026/12/02/6b0f57e821efa061668b4594.html"
+    },
+    {
+      "section": "Mundo",
+      "title": "Estonia se aísla de Rusia, que denuncia que se crea un nuevo «telón de acero» - La Voz de Galicia",
+      "summary": "Estonia cierra su frontera con Rusia y refuerza las defensas en el paso de Luhamaa. Moscú denuncia la creación de un nuevo «telón de acero».",
+      "source": "La Voz de Galicia",
+      "publishedAt": "2026-12-01T21:48+01:00",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLUNSdTRnSTRTOTlESFF6RXFnTnFhZkU3M1N4Sk5zSDA0QXlHcFZEaHNUZUc4YUpPQzZBaGhvWmVfc1ptRXdKTDdtQnJ5b1pGQnVzUnU1R3UzUnEtdkR6N2toQkF0dmg4cFhNQmNWXzluaVVySFFKR24xMkNkU1J0M0R0S3hSVmIxekdPaHJfNVItbnhyR2RHWTYtamtiWFdNZ05Xa0hFeDhLUkktMDJ6dWRDWEZ3RmxsbnBfQWo2UHhDVnNEbVHSAeIBQVVfeXFMTnRWdVVvWUplaDhlNXVTZXJQSFR3VWljQm1KMG1xb0pmYXIwQ0U4OFhhOE95MElMYVI4YTd0TWg2dzUwOC1pdWduTV9QMDM3eThWVGJ5ckptd2NCdmh1SHlLVC1JVzVwMml3ZHdRVXVKcGg2RkVvQnZUa2JnMzNXVUlRYlJ5U1J1bHZrZTFLbmdGWHU2dHhMSE55bmJpeVJPbVJLenVFLUpUOEVub0dZOV9Mc3E0bmw4OXQ0Wjl0dHlnQkktUXFadUpqMThlU2hNZHh5UUp3bE9MRERJRFRDaEtGZw?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania, según testigos de lo ocurrido - BBC",
+      "summary": "Testigos atribuyen a extremistas israelíes el incendio de dos iglesias cristianas en Cisjordania.",
+      "source": "BBC",
+      "publishedAt": "2026-12-01T18:29+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xZEtiUU1lelE0SkR2Nmh2WElqR3ZxRk1oWlBpeWlPcGg2WFVaMWRFWUtxelhXMXZkcWM1SzVFaHdVeTdCaXAtY242TWR5RlVYUm8zZmt0RG1Rak9w0gFiQVVfeXFMT2p2a2JONEtrNjZFOW93N01CeXQ0dnRDdjE0Z0pjX3ZHUlhWdHp2OWxGcjJhREVQN2J3U09yelVqWFVYanJ2ekd3SWNteUdZNTlhT1VQeGhVQ3MyM05hbndkcEE?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "El CICR avisa que los servicios médicos en Kivu Sur (RDC) están \"al límite\" por el repunte de los combates - Europa Press",
+      "summary": "El Comité Internacional de la Cruz Roja advierte de que los servicios médicos de Kivu Sur, en la República Democrática del Congo, están al límite por el repunte de los combates.",
+      "source": "Europa Press",
+      "publishedAt": "2026-12-01T17:18+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUG00RTc4NU1OM1doeHE2dmxVN3pNcE1jTEVTemtJZE8tS1R6ZjA1TlhLWWxhTjRfLXRSMFdwdDNlY2cxS2dRMHlYUWRNWmpSWTBFWVBLV1dhS1p0SmZNWkc2c29wazhESktoWThoS0xRVkNXY0g5T3d5azZ2aEFoOVNJZ1dESV9IWTFlUXVaSk1SUS1KckY0REtsZFY2NG56S1hfNW1udXI1Mzd3T1JkRHBDckpvaVlRTTg1UHplZ0FlV2hIMlNQOFM0MEl5QmhHMDJRODlIWQ?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Las imágenes del macrojuicio que comenzó en El Salvador contra más de 500 presuntos miembros de la mara Barrio 18 - BBC",
+      "summary": "Comienza en El Salvador un juicio masivo contra más de 500 presuntos integrantes de la pandilla Barrio 18.",
+      "source": "BBC",
+      "publishedAt": "2026-12-02T00:46+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OcTF1bnF1UVMzU20xcmtuWWpBWndEeEhYWDdmTGJSRURXQTRXTU53WngyUGZlVUdZOXJ2Mm50aFZVZmRTbV8yRC1KVDA3clcyM3EwZV8wbnZfSGww0gFiQVVfeXFMT2lZZ0RuTm01VDhvWWJjbE94Sy15VmktSXJVNGVOOE1qSnJlYmwyUktiVWR4cVBydjh5VFA2ckl5a0FaX0czWnhsd3V6X051cVJ2S29ldWQ3MDZGQ3lKbkR0dkE?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Maria Ressa declara ante la CPI que el expresidente filipino Duterte cumplió amenazas: \"Dijo que iba a matar y lo hizo\" - RTVE.es",
+      "summary": "La periodista Maria Ressa declara ante la Corte Penal Internacional sobre las amenazas y la violencia durante el mandato del expresidente filipino Rodrigo Duterte.",
+      "source": "RTVE.es",
+      "publishedAt": "2026-12-01T18:31+01:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdmI0U3NGaDNOWlZoV3FONVY1ZTdMRGQyc2pOc0EycWh5NWZidE94bXpXTHhhTkx4WEtuV2UyczBteHZFczBOeGR2eTFVaFZGdGRMVENpbmoyaUVvM01JVTJ3SDBpbk1qRzk3VFpnbXBkeUhndnZCQi13OUdsZHgwMkpWLVRsSTM0dlEzVHBGSmxQRXE2WFdRN2dsLWxOYzNzMGRFcFVtZWpSb0lnMlo3dEl6aHFhMEJPZWlYSFhR?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Alemania: dos partidos rompen el cordón sanitario frente a la ultraderecha del AfD - DW.com",
+      "summary": "Dos partidos alemanes abren la puerta a colaborar con la ultraderechista AfD, rompiendo el aislamiento político que mantenían frente a ella.",
       "source": "DW.com",
-      "publishedAt": "2026-11-30T23:09+01:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGRTcy1VM1Fhckd2UXowSXRCb0txalJETkxBNXJmdXBCd3FGTC1yQzBMZlBZRXRsRG1jUVF0aGluaTA1V2VrQmxId2JMQ3pHVVF1RlU0bGRzcGpuWUR3S2luUUEwbFpHajROWUlTd1dDOEJsY28weTEwOXhkeG56MEk0OVBGVjZEX0wwcDdyN2V4cmF2MmRiemVrbUxkU03SAZ8BQVVfeXFMT3FsS1BGbGhrVXJrYnpVeU50QklFUnhya1hLQUtFUFRveTVkUGFQMElRa211MTZsNDNLTmVwTmk3cGpWNFRRRDROeHJla0xCakZ0b1pfWndVem5oeEpvOUZIMFY0RUNLUVRPNEtub3BfVlJteGlZMXBYTzZSLXc0dzhaSk1JSjNNM0xfUjhEQWU2c284b3JaU0pqcGhTMFJZ?oc=5"
+      "publishedAt": "2026-12-01T17:07+01:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTZtOHBEcE9Uc0lNa0JMVDRqVzNfV09rZmVOUHZPM0V6YlJRMmEyNlp1MVhmWE1SRHFMdlRkTndoWTRNdTR5ZWVYTlQ3b29tVEJfbkFNZW9xR2hFMXJzYWc1OF9UY2RYYWtlSjI5YUJYaFhuQXNBUTU4S0ZnbUQwbF9Qcy03UkhQb2Q1aG9KVEl6eWljbWtXS1ZvcVQ5djTSAZ8BQVVfeXFMUHhNSUE3LVUzS1hmTFJoRmhnWEVSLUQtWFo2eW1tRC1VMGJqdEE3cDNnUXBpYzV4dUNSV1A0VFZ5VWJBYURPU2xKSmJyZ1pUMldfakZ4YVJIWmxEa0p3dGNsVzdiS1NZZjJueFFNdUtyYmtGanR4Qkt5bl8wcUtfaW04cWpGT29pT28xNFpHbnJzX3BPc0oyZHZfdm5PTHd3?oc=5"
     }
   ]
 }
