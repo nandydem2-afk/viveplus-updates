@@ -1,160 +1,168 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T06:30+01:00",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
       "section": "Cádiz",
-      "title": "El Ayuntamiento tramita ya las licencias para la implantación de la conservera Ricardo Fuentes e Hijos en San Fernando - Diario de Cádiz",
-      "summary": "El Ayuntamiento de San Fernando ya tramita las licencias para instalar una conservera de Ricardo Fuentes e Hijos en la ciudad.",
+      "title": "La provincia de Cádiz genera energía de sobra, pero hay empresas que no pueden enchufarse - Diario de Cádiz",
+      "summary": "La provincia de Cádiz produce más energía de la que consume, pero algunas empresas encuentran dificultades para conectarse a la red.",
       "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-03T06:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZy03WWp5NmMwTDBKM1BhX3p6SDUxOGJ3d2tBR2NRU1JrejN2WklUMUo5clh4TVRGMFVSNDZBVkhpU3E5bFREOWw4SVE5VGpMMi1FQXFGNFNxV1Y1aUkwUmtzbkVYX3EyTXlzdTVSaWtjRks3YkdWY09iWGdrNUJXZXdobG5FNUpzcEltR1Nramwwb2VSMFJQMEYzZGhRbl9PY05IRm85c2ZNcjVINHRPb0RjcXBaZUFlNGtZNXBYWWV1cG5JNk1pMThKNUlwQWpYN0dqeFJEZzF0aGxpZkl5eTZ3?oc=5"
+      "publishedAt": "2026-12-04T06:05+01:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZmpuTzZiV2RGNk56LVBuYk5pZV9YVERWMTMxMGFseWN2UG8xeEhtMlZrMnc5Tkt4Uk5VZHpiQ182TFRYdnM3OVVzWmRxX3V3MlQyTk4zR0hSaV9jZWZtV1FYQTVlUjlSdmdFMVVKRm8yc0MweDM5QzJ3LTluMWx6QXY4Wmp4ejgxZjQ2LW5nYmJrcnVLWExJTkdTd2VQaXBKUFZkeHRxMEwxOWhGelFVcnVaMk9KcVA2OUZQR2xB0gHDAUFVX3lxTFBYdHZvbERKLTBsTVBwR0tCZWEzSnFpVjdVZU1idHRUU3VhOXJndW0tNzQwWVh6T25FeDltTWNlZVpQUjBCc0E3N3hEM1NXQjRqUTBCbzE4TmlEbjd5UHhTd2FIT0tScTdFRW1YczJCN1Q2ZlZZLUdkdXRVUUhnN01reTdfaHVwcUpPc0QtUGdUS092bXJhMDZzQXMxVl84SW5uRXI5MGhSVUViNEJzby1sYVlyT2R4ZHJFRUxZeXV5VW5BSQ?oc=5"
+    },
+    {
+      "section": "Cádiz",
+      "title": "Las 81 viviendas protegidas construidas en San Fernando ya tienen a sus futuros inquilinos - Diario de Cádiz",
+      "summary": "Las 81 viviendas protegidas construidas en San Fernando ya tienen asignados a sus futuros inquilinos.",
+      "source": "Diario de Cádiz",
+      "publishedAt": "2026-12-03T19:57+01:00",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ0NnbkNObEZBcmhucXpCcFFGd3FMOF9YX2hzZE5xZnFfWFVuRFB1SmFLcXkzX3FBT1F6MjVlNVkyWDNrR3RKa2RIZkkyX3FhQWc3bkliRVEzaXRSV0FzVjBRZlUwaXpzdGV6c2VXejAxU01SNHlLbk42QWw1dHJXLVVkc2tWVk5KUXJfcF9heGFUbmF1N1dDaHdYeHNCUkJ1QlpwU1dVU2RURkduUzc1VXJwWnQ2TkdHUGtsV3dXZk4yTlNw0gHKAUFVX3lxTE5SNDM2M3pFWWVyMHpYcXhjcXAwZGZtTFd6V1RTOTB1U1FmUWxrVUlmRFpjZnU5YlZaVGI1bEtGa2ZEbklkUU9ueW1Lam9qR3lsUU5od2F2ZnM4QXZBTWY2enQ0VHQ2ZTl0Y1FleHZPZmtJeEczU3p6My1BdlRGVDdUUnhwZ0t4SW00VEVlalVmY3l2U3YwVmticE5TR0NLSUU0MjA0NEdhUlF3aENqZ2xKSGZYOHhUQ1dPV1B5NEV4VmFWTFYtVnhnamc?oc=5"
+    },
+    {
+      "section": "Cádiz",
+      "title": "Concentración en El Puerto por la calidad de los comedores escolares - Diario de Cádiz",
+      "summary": "Una concentración en El Puerto reclama mejoras en la calidad de los comedores escolares.",
+      "source": "Diario de Cádiz",
+      "publishedAt": "2026-12-03T18:59+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZDRIVXlxVkxyNTZWeEsxQWluWTlxNGotTFVjVlVzM25hdjFNS0RDLUdQcG1YTW1iTDdVVjZ3N01JZkJzZXlTSFhJNUZPNDBnZ3VzRlpDVlpBUGRONldjSGpaSUZzRVQwc25lSi1CMzNzTnVHMlJjN3E2YlVzSVVOTENaZ1ZjWlh2NUlkUG1pTFBkNmVRN0xMWVFST2lfVG9RbU9qaTlZa9IBrAFBVV95cUxQU3ExZ3lqRVV5cmVlOW5JeVQzdkxmaUFHRjIzNk03VmZQejl2elFPcTdRV2luRWVkMkQyN0lfUzNTWkdkZ0oxNTc4SlBqM3l2ME9qLTdYVVpMN3pjZENkc3AtQm5lWHdZMWlVNW5mdmN4cExRd1FzVUNiT1lCOVN6dGJ4LTBfWkJtZG0wUnBQRVBLSGw2MW0wNlYySWtsek1KWWlZUHZYS3gwb2JX?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Termina la obra en la línea Madrid-Sevilla, con la reapertura pendiente de las verificaciones - Diario de Cádiz",
+      "summary": "Han terminado las obras en la línea ferroviaria Madrid-Sevilla. Su reapertura sigue pendiente de las verificaciones.",
+      "source": "Diario de Cádiz",
+      "publishedAt": "2026-12-03T20:44+01:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjZVZXFNTXlmaV9acUlvOWFpSUw3Nkxqbl9WcmxmUFVlT3FnYk9VNEU5cks4YzRadEJNeTRIVV9TbVFnUWhEQ0hvV1MxMENiMmFBejZfLTVvS0FHdlJOdUhNU0R4Z0l0Y1pxbDBBSklwVzBIM2JWOFNTM1JnUWZVa0FoZ1ZCczAybzREQS1RbTV2N1FsQWk4R9IBngFBVV95cUxNWktNaDdac3lBY1pacGpnc3lmUUpRcU02NWJYVFhpRWZUSWQ1dlFBX2x3UklGaTJGclRFbVI2NC1yTTdLbmkyUDZIQ0ttYV9BTVBaUFJPZi1OcmlRRzhGNFVEZ3RHUWtQMEZQT1FDdXhCbGRocS1EcElrTGZka2c2TU9CWnBEN0xUaDlUUWdzbjVDUGlVLXN0U2cwa1hCQQ?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Una maniobra \"excepcional\" para salvar el Med Emre y su cargamento contaminante de 8 millones de euros",
+      "summary": "El buque turco Med Emre, que zozobró con 7.000 toneladas de gasóleo a bordo, llega remolcado al puerto de Cartagena mediante una maniobra excepcional.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-04T01:19+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/04/6b11c43cfdddff6c2f8b45d3.html"
+    },
+    {
+      "section": "España",
+      "title": "El Banco de España advierte de la expansión de la crisis de precios de la vivienda",
+      "summary": "El Banco de España advierte de que el encarecimiento de la vivienda se extiende a zonas que hasta ahora recibían a quienes salían de los mercados más tensionados.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-04T01:10+01:00",
+      "url": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b116bf821efa0d66a8b458f.html"
+    },
+    {
+      "section": "España",
+      "title": "Cabify prepara un ERE en España que podría afectar hasta a 130 empleados, cerca del 10 % de su plantilla en España",
+      "summary": "Cabify ha comunicado a sus empleados su intención de iniciar una reestructuración en España que podría afectar a hasta 130 personas, cerca del 10 % de su plantilla en el país.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-04T00:18+01:00",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/04/6b11f7b2e4d4d84c618b458f.html"
+    },
+    {
+      "section": "España",
+      "title": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\"",
+      "summary": "El PP y Vox negociarán hasta cinco presupuestos con vistas a un pacto de legislatura. Tras su primera reunión, Feijóo y Abascal señalaron que existe sintonía entre ambos.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-03T23:22+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html"
+    },
+    {
+      "section": "España",
+      "title": "El Tribunal de Cuentas se niega a avalar la contabilidad de Vox: \"Se nos ha impedido obtener evidencia suficiente y adecuada\" - El Mundo",
+      "summary": "El Tribunal de Cuentas se niega a avalar la contabilidad de Vox porque afirma que no ha podido obtener pruebas suficientes y adecuadas.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-03T15:04+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrU2J2dFZVak91VC1tdXNqbV9lUmM2Ql9DQjJfdzlyTUtocHVQZU5tMmhSaFEzVnl6akt5UXpVRHVRakFUYVowMHZjNEQ2U3NPUDJsWTkxY1YxWk5vaWNMekVTWVdvd0t1VmVKWDVlbTZDMnY4QnQ2T3J30gF6QVVfeXFMTk8tbXpjb09SMUJ0VjZodFp5b2pnZnJ0aXluZndKWFZSWElEelp4VGZuMi1ZWThvdkVNaWE3RzBLd2RBd1lzNXdpTUZES25PMGpaQnpMREhIeVY1ZU1QV0MyblMtal9RUnpLY1BXODZTN1RjakkwN0ZYUUE?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "La juez que investiga la entrada masiva en Ceuta imputa a la secretaria de Estado de Seguridad Aina Calvo y la cita a declarar el 9 de diciembre - El Mundo",
+      "summary": "La jueza que investiga la entrada masiva en Ceuta ha imputado a la secretaria de Estado de Seguridad, Aina Calvo, y la ha citado a declarar el 9 de diciembre.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-03T16:08+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9abXhiYUFTRzBobTgybHE4NTNJU2xnTnRlYUhPN1o2eDlvNFFNN3pZZVVLWlRJQV9uWVFOTm5jcEJ1eEtOZkp4UHFqX254ajd1WmZCUUJHdVhpbG12emhqVk1QdVpsRXp2bEpSXzk1ZGRqUmV1UDR2TlJR0gF6QVVfeXFMT1A4V0JGZE5OODlnRjlwM29OWUxNUDFUN0NVQ0RHU1ZQSFFJY2hmT1p5N2NLcV9wOWtNVWR1aXBDXzZvLXVOZ1dTZ2Q0SmlHRnpBNk03aHdlcXdRVjZnYXVfMzczb29EcEttWEF4YXV6ZzROWTNCTzhYWlE?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Una jueza rechaza la denuncia de Begoña Gómez al PP por su vídeo con IA y lo enmarca en libertad de expresión en campaña - El Mundo",
+      "summary": "Una jueza ha rechazado la denuncia de Begoña Gómez contra el PP por un vídeo hecho con inteligencia artificial y ha considerado que se ampara en la libertad de expresión durante la campaña.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-03T18:27+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoTHdMUkxGeFB1YU8zXzBVZG82VFRONUUwTmRQNDRQVS1EaGtwVjdkRjFFVmZxUU9Ta1ljdHkzSzVRdUtTbjFTSy1nMXpWUFBrcG5LQnFaUHN0NkMtMmhVMjltVjBIbm1kV2pxRm9ZZ2x5RVhFZmFWLTJ30gF6QVVfeXFMTUt4OThhTS05bTJGTENSLWN6YmlSakJlNE9SWVRhclBoa1NRTmp5R1pLTllGbnhqVlU4WTZEb0Z6cGE1UjJrYlRwN0MzQ29WWXZzdjRRTVVSY0FwVGZ3Q3ZUdWdvRUJNMGN3RjkxSzFja253YTlOVVJ3dXc?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Nepal declara muertas a 3.915 personas que permanecían desaparecidas la devastadora riada en el Himalaya - RTVE.es",
-      "summary": "Nepal ha declarado fallecidas a 3.915 personas que seguían desaparecidas tras la devastadora riada en el Himalaya.",
+      "title": "La UE acuerda 30.000 reubicaciones de migrantes y 600 millones en ayudas para 2027 - RTVE.es",
+      "summary": "Los países de la UE han acordado para 2027 un mecanismo de hasta 30.000 reubicaciones de migrantes y 600 millones de euros en ayudas.",
       "source": "RTVE.es",
-      "publishedAt": "2026-12-03T05:27+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjJmTDJnMWM3LWxEb1ZSNFpXTnlhODh0Nlc3VVNVWXl3cmtuaklrY2RpcEltSzNrckNPc0JPeEo5Ml94Yll0dGYyZGV4Q2pTSXBnUE1vVWFZQ2xDaTZPaVJhWGVBNnRkZU1Mc0didU5IYS1XQVY3V3RxNlpGM2VudDhQc0JHNVlzdWRwQzJkN2s3ZC1PLVFFQllkLUhMUENBSjVNZDdKa3daVXBRYklsU1RyQlpkNFItMHJ4UHlzLXdsZw?oc=5"
+      "publishedAt": "2026-12-03T17:22+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakp0YndsWEtuZmI2Ynk5RUZBU0VmcElFR0RrMDZzdlhlQXVsMjR6bnRJYkRmQWJMclByU1I2NHBvUTdMV2JiNjcza2JnNVI4ZV9UZEtyWHdpd2pTMXRVaXVOUGtJYTA2VlBaOUdydW5leGFZcUFXbEhRSllOUUhUMGZ3bmdrLUlRejRvM0lvbVRLb0dja0Z0UnYxOVdCMEJEcTFaU1R6RnVHZXgzdURDLVl4WkxONl9lc2RJY2UySUw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Una crisis de última hora complica formación de un nuevo gobierno en Israel - DW.com",
-      "summary": "Desacuerdos de última hora complican la formación de un nuevo gobierno en Israel.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-03T04:19+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdVlzNU1EZ1FxcWt3ZWROZEkxZnNYX0hna09rR2JuZDZJcXV0aXJ3YlVwbjNmXzBMdEwtRmxKMVBERXdqclNDak5jUkNkcFNNUnlWOTdkY1U2UGc3ZFhjUk52VjFNcmhkNHF0ZXh2MlF5NUtQcFdaMTJPd29IRTNwR09WdTloQm5SOWJNdGxYOXRiaE1scTdwTnBRbFpfQkd4bTdFSDd2SkZDdHA5ejRYZXNON1dPYTZ2Vi1DZlJLb2tLS2pYcWV6OXNPdkFsSlJBYnVyS3BMd0dVRThaOWtVUWt30gHiAUFVX3lxTE8yTHEzWGpVdjk5LUtyeGhCdFFfLS11LWRibzZYbnVZSk5YSURXVmRneEtuWEg3dDFlNnp3a3h4aWdmY1B6OW1GNmJqbjE0RDZBMkhBbG4tbGU4NTcwQXVmOS1GS0Y0MzNRQXZtOTBPTGVXbHlKeE1nSXNFZjc2SG5mWkhpVnZuamRURnNsbGRkLVhqWVJIR2NzbEM1UXZLem1CYy0xOGx2TDF4SHFKVVVjNGR6eUhuYW5QX0RHM0pEYWNuREVnNFg1TFN3RXAtTktJN1RwVXllOF81dnREaVVLc0E?oc=5"
+      "title": "Agencia meteorológica de la ONU prevé que El Niño dure hasta marzo debido a sequías e inundaciones - Los Angeles Times",
+      "summary": "La agencia meteorológica de la ONU prevé que el fenómeno de El Niño se prolongue hasta marzo, con riesgos de sequías e inundaciones.",
+      "source": "Los Angeles Times",
+      "publishedAt": "2026-12-04T02:12+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUlFxRGZ2bjRNWFFUaTN0RUVqd19SWTBOUnFTdXR3QVE0TDNOZk5jdGxFMzNGdlJkZTVVT1hLalRuOVJkcDM0LU5ZNjdyZjY5U2JCaGhsQ0ZONjkxQWlDTGdCTU9lb2VDWW5vRUcyUWxFUkJqelNMaUIwQVpBd284RWZ3WGV4MTBIUC16d25zb2E5NFNaU2I4Nnl0UEc1eTN0QXhZUDdhX2c1aUlwcHRxNUt1RnJkS2JXUEMwUGRNWml2ZThTUkpSUUs5U1hVbGlqbXYwLXdmRktuZ29IUS1JM09fYXZqMFJ2aG1iT3Q2TXo?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "La ONU pone fin a su misión de paz al este del muro del Sáhara Occidental - DW.com",
-      "summary": "La ONU pone fin a la presencia de su misión de paz al este del muro del Sáhara Occidental y retira a sus observadores de esa zona.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-03T03:05+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc3NKelN3cUZPMFY3SjZVUVdsYVFZMFA3Q3hEcjVSbHljTGNqRXNIZUowc19wSWJINmNCRkNvQURYc0dXVXdWVjBYcExSM185RnZHUGh0VkNtRUdUU2RkLWZfVC1nVGtzN3FrR29qUE10Rl9RLUhLT0Q0NDJSWHNodFlpdERNZkNxUFNZZjEwWDhfZlVxbGV5bHA1MDZhRE83aXRPNmQ4M3pnbDZydi13dWQxZVBSS0VYWnA4WGRlU0R2UdIBwgFBVV95cUxNT1N6SzJ5VlNzWURBQzdOM3dOUVdfSmdhTmdka3lfREF1YW90dmhKcEhqb1VkelJ4Y2JRUkNuUDYxaEVQUEVCTURoV3hzbHZJd3IxTmRCVFFWb2V5dEdpOEdMMlF4YjQ5ZHVwMHFYbWxzU2hPbEZCTzFqZDRlUUpkNWo0ckdnVU5IRXVaUTNfVFd6UG1JVkZjTkppbDdDWE9Ncjlial9lWGlsaVMtUVlWY2l6T1Z0X25NLU1ZYU9wTFpwUQ?oc=5"
+      "title": "Una revisión Cochrane no encuentra beneficios relevantes del láser vaginal para aliviar síntomas de la menopausia - Science Media Centre España",
+      "summary": "Una revisión Cochrane no encuentra beneficios relevantes del láser vaginal para aliviar los síntomas de la menopausia.",
+      "source": "Science Media Centre España",
+      "publishedAt": "2026-12-04T02:00+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWjRmZ3d2U0dIdGQ5MFpBcGM4ZHNvUmxBSFJnUEZtRkFpbUlSZVpkbDZidE0zTlJuX1g2OW04NEMyLTdwdVVMU1kwTnRfLWMyZGpDeFk3czJkaktpMExLQ0pTV1JKamNQY2ZWV0NzdXk4NzJIeHFtSGJZWlJWUm1YWkZVX2Q3ajRrVllpMnJsbzJPbWc1ZW5MWDhGd05YR0c0MGJDcmZFZzhkT1lZSkdpZjdiRWNSSDktaUs3Mko4UU93aDFKWTFzNw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Golpe de Estado en Bolivia | Condenan a 15 años de prisión a Zúñiga - RTVE.es",
-      "summary": "La justicia boliviana ha condenado a 15 años de prisión al exjefe militar Juan José Zúñiga por el alzamiento armado de 2024.",
-      "source": "RTVE.es",
-      "publishedAt": "2026-12-03T02:58+01:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0hZYXNkNS1xbFp4bk52eTNCNnh1S3BPbUdDYVlVVU9TQmdnZjBYcHVsSUt2TkRNRXNkUUp5MXZicWVQTFRLS0pLdmdXNEdvYmpaOU5MdHhTYmxYM0M4U0FfRFBmNEZqc0hQRUh6dGl2S2RZSzRYNmYtXzlxUlp1MllQTnNndjROTEFBSHRMRy1mWUJSN0ZYN2UzRlNxUQ?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "El nuevo golpe de Rusia a Ucrania: un ataque a su emblemática ópera y ante la embajada alemana en un solo día - France 24",
-      "summary": "Un ataque ruso ha alcanzado la Ópera Nacional de Ucrania. El fragmento también informa de una víctima mortal entre sus músicos.",
-      "source": "France 24",
-      "publishedAt": "2026-12-03T02:41+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONm1UVHZwamlMR0ZtemdZNW1IYmMxNWZyMkpvSExDOXM4Z1p0SjRTR2t5N3NhZW9LS1Q0NzZGR0ZaTHVEVVJoYUVTZ005YjhtMHAzaVVjN3psSEpOUV9xdHlzcXhEVkF6bzBzLVpDWWxBVVpoejBUeGk5MVlWc0gxaWptd2psejFJeXJvWG5LVy1mdDY1a0s0TVZNWFNlMHRscG9NVkUxV0dvYWdjYmNEeHJoY3l4TDNPVkwxcGhLaWVkY1I2MTlyb1JVNEJDbnU4UklXWFRVSmU0cjdGdm5wQkNRUEVRWGQyZTExeWNpUjI5OE1SSUJZ?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Detienen a la esposa del expresidente de Paraguay Santiago Peña e imputan a ambos por lavado de dinero y enriquecimiento ilícito - BBC",
-      "summary": "La esposa del expresidente paraguayo Santiago Peña ha sido detenida. Ambos están imputados por lavado de dinero y enriquecimiento ilícito.",
+      "title": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China - BBC",
+      "summary": "El responsable de Nvidia, Jensen Huang, reconoció ante el Senado estadounidense que chips de inteligencia artificial de la compañía podrían haber entrado de contrabando en China.",
       "source": "BBC",
-      "publishedAt": "2026-12-03T00:11+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tTlZRNFpKVHk2RmlaSllaNHBqVGlDNDJqdEp3a29ZbzhSMHBSX3MyX1BJVXByajN3Y3QxWTRyeDVpSl8xMnRQUERWNnFPVTJvVlVPZlh6MjA4M2lM0gFiQVVfeXFMT0dRX3h3UmNKRFQySXB0OVlLM2pEejAtQUFadkJDRG1yeTdyRkRTVTBhOVZPVW1uakhmb053Wnc0UUpDcDdNYl8xWlpWSmRfLVFfUUgyMmNSemlHZDMxWi11R3c?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "Una veintena de investigados por el presunto amaño de oposiciones en la Policía Local de Mijas, que también afecta al servicio de grúa",
-      "summary": "Una veintena de personas están investigadas por el presunto amaño de oposiciones a la Policía Local de Mijas. La Guardia Civil practicó nueve registros y detuvo a cinco personas, incluido el jefe del cuerpo, que ha sido destituido.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-03T00:58+01:00",
-      "url": "https://www.elmundo.es/andalucia/2026/12/03/6b1070c0fdddff8a268b4570.html"
-    },
-    {
-      "section": "España",
-      "title": "El 29-N abre un nuevo escenario en Hacienda y los inspectores reclaman su plena independencia: \"No puede estar expuesta a la instrumentalización política, gobierne quien gobierne\"",
-      "summary": "Los inspectores de Hacienda reclaman un estatuto propio y plena independencia, además de blindar la caja única y mantener las exigencias de acceso por oposición.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-03T00:58+01:00",
-      "url": "https://www.elmundo.es/economia/2026/12/03/6b101297e85eceb5408b45a8.html"
-    },
-    {
-      "section": "España",
-      "title": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
-      "summary": "La UCO ha remitido a la Audiencia Nacional un informe con 22 indicios contra el presidente del Gobierno y pide que se le investigue por presuntamente liderar una organización criminal.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-02T22:56+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html"
-    },
-    {
-      "section": "España",
-      "title": "Francina Armengol presidirá la Gestora que dirigirá la sucesión de Sánchez tras recibir el apoyo de las federaciones del PSOE - El Mundo",
-      "summary": "Francina Armengol presidirá la gestora encargada de dirigir la sucesión de Sánchez en el PSOE, tras recibir el apoyo de las federaciones del partido.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-02T22:09+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PZzdoN1dMVUVxRVN4WlVXVEg5QXc2X1RNOXVPVmVpLTBscVZHckVnYU5oZjJrS0Q3S0FINTNfcHQwY2RaLUtJendDcUpXajJRSTEtb29NeDh2ZGdFbnJxbGE4bURjbFJmV0txNDhnUzFkNjlvV3JRR2d30gF6QVVfeXFMTVdfNmxOWEstQktvLXJSeXZ2eFJKRk4zdE9UVEZGdDhHWVJsTm1Tc3VBOGFxZDVIWmMzejZ4Z0FJVXhpQWZjTzBiV2RJbFd2c2Z2R0ZkWFFheFpLZmFpUU5vMjJETXRid0YxTTgtdUdiTkNiNjlyUElxVlE?oc=5"
+      "publishedAt": "2026-12-04T01:41+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xaU9qX2RmYVBRMVM1S1d2QlFoMjBiWkxEMXhWTzBSckt2ZFF6V3k4NTljMUxCbm1aSG5Kd0VsNlZDbnJJX2xFNXV2Y25VVl85SjF2X2VXSXo5bmVT0gFiQVVfeXFMTWVVdlFhRmVDbXdmRlpBVmtIT2ZjbTdydEJGbm9NcmVZdF9VQ2ZfaW9qcmVzVG96R3BZZVFEWFdWR3ZRb2lmWE1vWXZyWU1mMWs0cTlQTE4yMTd0aXF1ZXpGaGc?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Trump autoriza la ayuda militar estadounidense a Siria",
-      "summary": "Trump ha autorizado ayuda militar estadounidense a Siria, en un nuevo paso hacia la normalización de las relaciones entre Washington y Damasco.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-02T22:31+01:00",
-      "url": "https://www.elmundo.es/internacional/2026/12/02/6b108b5ce9cf4a01708b457d.html"
+      "title": "EE.UU. tacha de \"extranjero ilegal\" al periodista ruso detenido en Virginia y confirma que será deportado del país - RTVE.es",
+      "summary": "Estados Unidos ha confirmado que deportará al periodista ruso detenido en Virginia, al que considera en situación migratoria irregular.",
+      "source": "RTVE.es",
+      "publishedAt": "2026-12-04T04:30+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa0wybHFqYkcwd0NqNEZVRzRyVkJfZzltdk9HcGhwRVpVMGgtZ2VzcVdyM05ESElZUFNIV2JoTW9IMlNGMm4tVUJYNnJ4aTcyVDlzSmphT0pja1hJaEtBNXVqUTdVMXVkX1VsTVdmYnREcndLZFF4ZXQ1cVpQbmxjZEZLU0lBWTFvMTVQVXN5X3RJY1lZVkM5VjFBdTJsSXpPc0E?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Ocho grandes empresas europeas unen sus fuerzas para desarrollar localmente la IA - DW.com",
-      "summary": "Ocho grandes empresas europeas han unido fuerzas para desarrollar inteligencia artificial en Europa.",
+      "title": "Un niño de cinco años muere ahogado en las inundaciones de Gaza, según la ONU - SWI swissinfo.ch",
+      "summary": "Un niño de cinco años ha muerto ahogado durante las inundaciones en Gaza, según la ONU.",
+      "source": "SWI swissinfo.ch",
+      "publishedAt": "2026-12-03T19:10+01:00",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPemZQdU9Ya0gxMTBkc0RDcmZyOWQyY09tUzJyT0FMbXFpUEotS0c5RnRkSkp4U3pZYTV1WmhaOFROaUYtYXIxLXBRU2N3V2FUcWpMVEQyYndhYTBVblBBMGVCaVY2T0lOWjM1Q0lpVGU3M0FsTlRuVW85RFpyTXBOaWxLaVB5OFNZZ0hMYzRwZVQ2WXdkVUZNZlBaaWVlei04bGh1aF9pcHJ4YTVOT3VFUGtXZUptdUgtdHphbDdxRlhVbEljX3ZTMDVJaUY?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Japón moviliza cazas contra aviones chinos a 150 km de su costa en medio de grave crisis bilateral - DW.com",
+      "summary": "Japón ha movilizado cazas ante la presencia de aviones chinos a unos 150 kilómetros de su costa, en un momento de fuerte tensión entre ambos países.",
       "source": "DW.com",
-      "publishedAt": "2026-12-02T22:19+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFZNbEFCcENIVjBEckpIWnF3OE85ZDRIQldhdS1XZDRNWEFLS0FkVWJJem94dnU4clZRVDNNU0FNZnNhakNSR2hFaWtzR1VMMUNBUG8tRTI1cUgwTWJ1S3M0VHFhRGVoSDdrTlJWSTJIcFdPN0JXNEFubG1pY2dVQktFTWhOR1YwY1ZrLW5WSkJpcjhrcmpfQnUxR3dkemJ6VGFYRWduZXlzc1diczlJbF80ZENsanV0VVZacEdKT3lMZlhsWjdHNHRnUdIBywFBVV95cUxQME04LWhoRGZ2RWZ5WVliOUFBTlpCNVhSU0FfN21ZUEVXVUdheENpYnpfTmtQWXZQVUxxbHhhOVV1c0czYnJaOEJxMk1WenFCTXRTRVk4MF93MmZfMHotalhHZGtDNzVHUnRubzZsOGNmNGw0bFhWdFdVSGV5VlJkZDFfdXlDRFY5ZloxbFhTZ3J2TE5lZmt4b0h3dGpUT1k4SGczbkFkSmpxb1JxNkpvX3BPZFJnVlRRUTdrZ0NtV0d6YVkxSGRjc1Awbw?oc=5"
+      "publishedAt": "2026-12-03T16:23+01:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3hBQmYwdzN5RmlLMWpxQlJPY3daUTYwZnBZWkp5LUxoT1JnblcxRi1QNlVhSzRERTIwcnMyejZJLTZtNU5hQ0hnQWxfYkI3WVJyeU1sNTVNNWsyZExfeWF2amZYdHdhc19Sd0RPcnBFb1FyWTh2MTJ1SndscGg5SUFKRWJMVWthaUhZTUp6OEpfVF9zQnNFai10ZmxRX2p5RG5IbXFrbVV6eEpScWZCZNIBsAFBVV95cUxNM1hQUXZNcFZPUDhfWGprVHJiaDBWWjBGaVdDUFh4YVk3ZHROM1N1WkFETjcwVWpraHFPTTY1b0UxY1M1bG9BMjdiMVFRRzJKdkxaemdQaXdZaVA2R1NaZHgyYWNUeWZrSkdZMWVDZGo5SG1RY1ZrMEp4MENoUjl6X1U5ZkV3VGlHVDVESC1iVHNnOHItYVA1NzZFdUFIbmtDeENsU3JxMGhiXzFTMjNETg?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Marco Rubio da alas al plan polaco para derribar misiles rusos sobre Ucrania - Euronews.com",
-      "summary": "Marco Rubio ha respaldado la propuesta polaca de derribar misiles rusos sobre Ucrania. La iniciativa divide a los aliados de la OTAN, según el fragmento.",
-      "source": "Euronews.com",
-      "publishedAt": "2026-12-02T22:11+01:00",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdzNSdklwY1FremQ1QjJaTUFUR2ozZWlPXy1XOGxQUDZCRWxtTDVOUzBLdVp3ellMQWpGa0xiR2NpbGt4eGttTWZkZktoaTBWU0NlOFpLZlpNdUlCeFJfQmFmNWR5MGRDZk14bENsMHNwT1BJTUhLTnlYWE9MQ2xGd1ZXYUVyZ1QwMk4xRTJDcEdCMW5PU1dqa3UxWXBPaXNKY0ZSY2VrdVB1Rk1kNTlFcg?oc=5"
+      "title": "Hezbolá declara un \"viernes de la ira\" en Líbano en medio de la crisis por la incautación de sus explosivos - 20 Minutos",
+      "summary": "Hezbolá ha convocado un «viernes de la ira» en Líbano en medio de la crisis provocada por la incautación de sus explosivos.",
+      "source": "20 Minutos",
+      "publishedAt": "2026-12-03T21:29+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSkhrZWEyTHZvR2hMVm9EMGxOd2g2bkEwZWhsTzBxWkpnb1pvdHpOY2hyNFZERDNfbmlHSm56N1luNWpua01HakxsSzBfdHNFS0prR25mTlVVUTU4NDZsaXJKNXZyT1RxbHRvTkdhc3d4OXdMYWdjOTRRSy0wbjZjaUh6elNTYWVhaGZJRDltQWtickQ3VWVRYVFGbzQ5U3h0YURjZTNfTVVQU3NvcWE2VHcwRUVHWlBIOFVvN2t2czFObUp3WTZ1WUU2Tk16R3cw0gHWAUFVX3lxTE1WU0FEUm9FTDJobDEtTXhNNzViQUxzdjlDSkMzQWV0QWN3bkx0am9wR2MyUTh6VFpnZEJxYms5ZTNRaUIweXR1TTNCT1RlMEtkQ19fS29vVWRJblJwN3JnRnNjdmhUc0ZaMUlyWWx4VWQtOUxlS1J4a0JLcGNTNHpXR1Z4VWRKdUhUZDA4d19maVZkd1NIZHNnTDJLZ3Znb3I2cTRUMnV5anZuYkhmTXlITjNpRy1DQ0swZHhMTnM0VHF5U3pGVHZoNlNBZG5fSnJkMTNjWVE?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Israel lanza redadas en seis asentamientos ilegales israelíes en Cisjordania - La Voz de Galicia",
-      "summary": "Israel ha realizado redadas en seis asentamientos israelíes ilegales en Cisjordania.",
-      "source": "La Voz de Galicia",
-      "publishedAt": "2026-12-02T21:28+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNVdCWEdqMXN6Rkg3dk5OQ2ZGOGFrMFVIWVVCbnlQSDgxcmdrTmx3aVA5Wjh1OU9VcnNxdFF4bkhJaXJpT3NnTmZWQ0xOMDkwV3Q2NFEyTVNWTjQ0dzVqemxkd0VXUGFXcVVyQmoybjZoQkxCcHRkeFQ1LVRMYldYQ2JPTUhzVzBCQV9LOWNaVzNJbUktWHNVX1RjUXdETGJPeHc4MldLOFBOdTBsM25WTV9YeG9DUEN4bmRZMVlWbkVRdTdWUnRPeUgyRVVYdVBkUEtudzFUTFI2Mkg2b3F4cFNIelNWQTRSVmo2emlPYXBkVDjSAY8CQVVfeXFMTjJnaWZJMHJRckxLdnZ6UGM4ZnFmSkNtSUlaenhLNlpsbnViZWc0aVFZc0dnY2MyUkl5XzlzZV95TF9VMFZxOHpFVVRZbmpnTWVRRWVpR0FvOU5zdnhjd3FONHd2M3IwTDRsb1UxUmk4ekxoN3VhSERPMWs2TDJpcl9xcDdyMk80MkpITW9neDRLbDJfeW02bjZISFNISnY2OVdrNTEyWW5QVmRVVFlxX0ZQY18yMlFkanRQR2NuSjM4UWloN21naUFoTlRSTTNOOWlLN0FwTzVvdFIxLTJJd3hUX2xpSTBsT0E3dEc3ejM1VWRTaHpLUHVaU3RYVUFiZGJoaUZONm5wWG5yNHlzYw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Jensen Huang reconoce ahora que los chips más avanzados de Nvidia podrían haber acabado en China mientras los congresistas critican su \"ceguera deliberada\" - LaSexta",
-      "summary": "Jensen Huang admite que chips avanzados de Nvidia podrían haber llegado a China. Congresistas estadounidenses critican los controles de la empresa.",
-      "source": "LaSexta",
-      "publishedAt": "2026-12-02T21:17+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQVTRJaEhaRXdUN3V2akt3c1RoWmZja0lXWFNmU3J0X2ZCX3JNdzZUU3lWTlY3ckgwNS1WQ3dDWU5WQ3RKelpGUlFWTXdfakZVdnBndS1FRkRYNTQxXzFzS1Z4TzN3bGhGTXhQWmllS3dTNlQ5MkU5TFJLaTYzeHhBeXpZeG9MSHNZREFLa01WNFBqbUpHeFJIWVF2M3hFM0JDaERBMGZ4eDRPVUxITEtBWWdLU1lXYmNSVm05MEg2aXRjaVptelViMUxQb1NVZmt4bkktQmZkQXNSTkVfY1NZVGNIeVh6dktLdkRZbjFxMWx5LWtISEYtclpteWVQSjdZOE44cjRoczlORkl3c1NKZnJVazVkY2ZxQ3kzWDhneEo3M2ZPVVg4MTA3QUN0a1ZHMW5zSVppNUdrcUh6VnNFdkd2Z9IBwwJBVV95cUxQRDNmalpEV3RfcjN0dVVQUjlYZ0tBRkRtYVBTS2EwWlJSYmFyaW9PUEtXQ0JHQlU5Yl8xY216VG0xeUt0bm9FMDN6Nk9ibzI3ZHJHd3Y2YThINkduVVRMdWtCdTdFeHcxejNzR21hNXJaT1NEQjFFMGwzT25IUjk4Qkk3WkZtQ21SWHFfU2R4UlJvcmYzTFFiNTlIVkFCTWRMUUtNLTV3NE1ua1ZiQjFic1VrSzlVbDcyaVdyT3poenNmcDRBVU5nQVdBTzNrTi14TTA2eVdwQ0sybnVIWWVtVEFhaHR2MVZKWHRUYl9XN1NhN3E5d2dFd3JTT3Y0NUJZY3Uzc3p1cGY2SVJNVmhDZHBocTdGUTQ3N0NNbFVyS214a3BJakgzTEQxRGsyc250NXpUbDM0Q2hYdG9MNFVEbURYaw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "El gobierno alemán apuesta por el centro de retorno en Ruanda, a pesar de las críticas - DW.com",
-      "summary": "El Gobierno alemán mantiene su apuesta por un centro de retorno de migrantes en Ruanda pese a las críticas.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-02T19:34+01:00",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOW9mejRyMXhqV1EyLXBHekcyTWJEdUZLMkpfaGt5YVZtbGt6ZmRlem5tVGRtbFMxaThXdDJrU1hPRWdmY1ROVVY3NTBkbUJQUFJ3WFM0YWE0dEI5SE5XY3ZuTjdvNkhzWjVtT0IxVjBramJ3QnZDSW1HNFRDd1BVck9tdnc2RDF2U0NlRHZkZGFnWUx2QzNJWUxBREZkY2Flc280S3BkM1dHZVVlSUZ2bDVaSmpzZ9IBtgFBVV95cUxPQ2ZqQWl1UHRtVmpUZVJVb3FTSHlab2E4eVZWajVqTnVrZHZ0SVM0WDBGZFplT0Z1MzZtbkhuMUxMRFp6dXZPQkM4SFIyQTluVy1QdFRBODd4alRVVW9GNDAtbU16VkxlMnZRYmc5U3lNLVFIbWVmX01STzY4eEpGT1ZlejFXQlNpRFVTUF8wYk8xdVdBXzVHbm5LWVhpZUdQMDNMWUwydUVLcFhmN1VfSmxXckx1QQ?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "Una fragata española aborda por primera vez a un petrolero de la flota fantasma rusa - LaSexta",
-      "summary": "Una fragata española ha abordado en el mar Arábigo un petrolero sospechoso de integrar la llamada flota fantasma rusa.",
-      "source": "LaSexta",
-      "publishedAt": "2026-12-02T19:10+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd1h2bXpnSHc4cktVUDY2ZzRtaUJEZmpkODJMTHZRQXRyUTEwX1ZsQWpQWlREenZNeWFwdXkxenFFUWxad21RSU1sWGx6ODhZaGNPaExxdnBrSUgtbzJoaXhtbXlDejF2YUw0c3VNLTVDY2tGR1ZYeGN5eFVxOXROTDFpUGduN1M5NFFDbWxfSkhTVVFrcWxqeXg0ejNTUGJ4VWtXZjh6d0dyRHFQSzc1a1V2RDUwVmVBQTQ5MHJPLXFnZjNSNGNvYzNJdmhIbU9say1zdmNTb3Uwd0ljY0HSAd4BQVVfeXFMTlltOHRXd09yazE4WjJ0TFJZWmZ5M2pUN3BxVVA5amNjdjB6dXVLZlpyLVpDSDZKdUxHMDFmQWJZSmFldVdRLXgyQWduRmp6TFFWN3FsUjQ4N3NreUN3QjNGUU9xUnR6ZmNUaXFMbFdXRmNrUDdNN1ZVYldGRy1hNWJRMDkxNGNKWE1BRDM5SUxzYUxadmtPdExVd3dzVVBtUThuUk83MHo0UmltbjRqT0E5U2pJQ1d5d3NFVTBDQlV1a2V5MnAwQi1mZHJQamNuZ3RKSnZlRmNRdXc1cmhR?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Yemen, alerta de UNICEF: emergencia hídrica en Taiz - Vatican News",
-      "summary": "UNICEF alerta de una emergencia hídrica en Taiz, Yemen.",
-      "source": "Vatican News",
-      "publishedAt": "2026-12-02T16:44+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLUlfLUx6NzRiMUNfTEU5aWRwNS02TXBFQjk1WV9xczVpRTd5V2tlLWp4NzlObkVPcVVmc3JHRzVDT2ZnUllOOFlKNjZVSXVtbFVQbEFkSXowekpuWWRJb0l0X1RndzRYbEM3UVVWaU42NmZNUDJCMHh3cDc4Z29HS1o5Zk9YWkJQa3dwWHNibUxkbGE0cXhscDVDcWxMNDR1aVVVeE1n?oc=5"
+      "title": "Alemania debate la expulsión de los sin techo de otros países de la UE",
+      "summary": "Los ministros del Interior de los estados federados alemanes debaten una propuesta de Hamburgo para exigir a ciudadanos de otros países de la UE que viven en la calle que acrediten su derecho de residencia.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-04T01:27+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/04/6b10635de9cf4a5e798b456d.html"
     }
   ]
 }
