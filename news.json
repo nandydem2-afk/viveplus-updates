@@ -1,168 +1,144 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T06:30+01:00",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
       "section": "Cádiz",
-      "title": "Una parcela industrial de la Zona Franca de Cádiz se abre a la actividad comercial - Diario de Cádiz",
-      "summary": "Una parcela industrial de la Zona Franca de Cádiz se abre a la actividad comercial.",
+      "title": "Consumado en San Fernando el cambio de nombre de Héroes del Baleares: ya es la calle Juan Rivero - Diario de Cádiz",
+      "summary": "En San Fernando, la calle Héroes del Baleares ya lleva el nombre de Juan Rivero.",
       "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-04T19:21+01:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkdzWVl1VUlpaktQTUpiVm1nZGdaRzdybGJ0aEVKcnY4ZGdlTkZSNVRBVFJkQ1R5aldCMkRHWDlwSGFGQWRlZDg0VXBXSGxMdzFSaUpiWjRIRVdzQS1jYl8zWEVDeVF0S2lUX1NPWVlqTGVWb25MM2M1dVhRVnl4QVM2ODhNRUtkQWFlSU9HVUpaSTjSAZgBQVVfeXFMT1IySFlLTUQ5a2w2M0FOM2QzOHMxQ3ZqV1k1T1RLdHVNa05FUmpRZDh0Sy1EWkhYWms5YUdmdlFsXzZlMV9Gc3gxdkQxQ3dxNjVOQ21Ock1FUGpFTlZpclVJVnR6akJ4akdmVTBvbDdxSDVjS0lMaHhlNDZRYXhibURGUW9meTBlV3VEYkVnZVNSY2RSSkpiZ0w?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "AIG acusa a Bruno García de cambiar de criterio sobre la vivienda pública en Cádiz - Diario de Cádiz",
-      "summary": "AIG acusa al alcalde Bruno García de haber cambiado de criterio sobre la vivienda pública en Cádiz.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-04T19:07+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSlNmTjR1UF9OMTM2NlNkazdjMmtlS09XcE04R0JjVTVnRU5LeXY2amNsQzBGekQxdTdmOVlhbE5oVVBCSUdScHNlYmxpUnRObWwwZDM2LV9GeVdzbGExWE52VzZSc0M5eTVsMlJrNmdqRmVoZW9vaXpKeXZmdmhkRkRHQmpULU5SWllv0gGQAUFVX3lxTE4wZlNUVklGa1kyblM1YVU0WGhtS1g5NVFVYTBZbUQ1Z1hZMlFEQTlRSHlKblUzX3lwYzN4N3Mwd3lHczhfSEhhdnhGLVBkUUttOGdRY2lqQ3NOY1hvX3YwU0ZEckd6b25ZOERGSXdYVXo4YUJFeXZVa3JlQVpVS21DNUZleUZkN01kazgwUU42Zg?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "El PSOE de Cádiz se consuela con su victoria en el voto exterior - Diario de Cádiz",
-      "summary": "El PSOE de Cádiz obtuvo la victoria en el voto exterior.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-04T21:16+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZGJ0UXFYWXNMb0lLRlZFYmdIYjNOazNsUVloSHlIUm5JTmMwOWJBQW5nY2ZWWTB3X0VHM3VELW1LbmJ2NkFDY3NobVJrTzZIczVWcXd5S2R6VnlILVh6TF85cjhzelpvM29XWG5MM0RvbUtpS0NUalFta0g0ejYxaW9HdEg3ZjlwSURYdmZnMl9IVkwzRkNzaUhuNkl5S2JmME9JTkFueGnSAa4BQVVfeXFMUDVfTldCMmRmVkdEbFh0R2d1YXVPWnVXV3p4X19aS1ZaV2ZtSnJkNTdyTjZZS1lHb3gyTmd0b2ZBTDFuM0dJdHZwcmFTbkU4S0dkNk8zTF96UW5ieC0tLXJwTmdzRE9Wb0hTUXB2WnpzSUJ3S1NmQmc0dzJ0b01TR256bVZ2Tm9xbHpzUl9STzk1YXJYQzZTZzN6V3J6ZmVLMVNJcEIwZDY4X0RHR2Z3?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "\"Las infecciones de transmisión sexual van en aumento, sobre todo en jóvenes de 20 a 30 años\" - Diario de Cádiz",
-      "summary": "Una información publicada en Cádiz alerta de un aumento de las infecciones de transmisión sexual, especialmente entre personas de 20 a 30 años.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-04T18:20+01:00",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcy1TbThLYlhFMGhhd2ZwSTc0cnpKWURqRmRMLVk0ZWVKeC1CaWpnQkZnel9mcGo0bUh4NUxGejAzNVhEbnZXT1paM3V6MHlyZ1dsUUpBUzVVYmJQT2hqUlBKblUyaFROakk5THNia2Zta25mUzJzek9fcGdSb0MwSUxDUHZidVdGMTQ1WXFpV0ZtTE9rQTZSNEJoQW9BVTQ2SjNveTgwaXdTOE9Dak9R0gG0AUFVX3lxTE9LX1hWMzd0SnNVRGlYVm01cHVscUpHaWxjeWJZSTZwN2ZiZDZNVEd6cWdkZHZsNmdWR3dFb1FveHRFRDdsTUF6QzBhajdSa3g4SERhYUUxTE5acW5vdE5hV3M4X00zZkNpSmtVQ2xjbzNyVUZnbWhMSWIyRjZNalNqcDI0Tm1TVW9DUG9rT200cFVpeHVOWVdpdUxBaktaeG5zMlY0a0RpdEdHUmM5NERJbmMwVQ?oc=5"
+      "publishedAt": "2026-12-06T06:01+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXJtenpKUU1lNXdJYl82OThkb2tzSUNzdGF3ZTB4MkM4NTFXTlZxa3k5VnRkSllFQ1VzalNXc3BIQVA2TjBzRlMwSzViN192cEN2b0ExMnZ5VDYyNS1NN3I4VXdScGx1andpTnRZUDV5R0dTcTZ0OU1qeEFaZnM5OG9XbG9ZY3JoUnEzdmlRTE5HcFdiWmdiNG8xZklPOWNBNWY4OFp0UXdSd0xZLWI3NV9rZTNWNVVlSFNR0gHAAUFVX3lxTE1GZ0ZuMnNmM1VCN0tZWjg5NXBCWU5yWTJwRjFUX1hPR3hOTl9vZTJmY2p0Y1l3YzNIREwwcUljVWNXNXNQN1phMzdxVGxPWUo1c0toaktsQWdtdVZlVmZKckNxSm1UTGJib0JkM2V6eU44TnEtSjd6Qm90bkYtb1FuR3luOFpaOGtwbV9vM2JIYlBtNlVRaWNUdEp2RzRTVmlLbVdhNF9MSnpzMnk4UDUwTnFmamdfbkNGckZjbWdxVA?oc=5"
     },
     {
       "section": "España",
-      "title": "Las empresas en concurso de acreedores arrastran 62.700 empleos, un 28% más: \"España atraviesa una crisis durmiente\"",
-      "summary": "Las empresas en concurso de acreedores acumulan 62.700 empleos, un 28 % más. Los registros apuntan a unos 6.500 procedimientos al cierre del año, un 3 % menos.",
+      "title": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
+      "summary": "Abascal ha decidido apoyar la investidura de Feijóo aunque Vox y el PP no alcancen un acuerdo. Ambos partidos han designado equipos para negociar un programa de gobierno.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-05T01:25+01:00",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/05/6b12fffd21efa072538b459b.html"
+      "publishedAt": "2026-12-05T22:50+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html"
     },
     {
       "section": "España",
-      "title": "La crisis de Eliance deja inoperativos los helicópteros sanitarios del Summa 112 en Madrid: la Comunidad busca con urgencia aeronaves para cubrir el servicio",
-      "summary": "Los helicópteros sanitarios del Summa 112 llevan sin operar en Madrid desde el miércoles por la crisis de Eliance. La Comunidad busca aeronaves para cubrir el servicio.",
+      "title": "El PSOE aceptará la fecha para la sucesión de Sánchez que decida la Gestora: \"No puede haber un cierre en falso\"",
+      "summary": "El PSOE aceptará la fecha que fije su gestora para suceder a Sánchez. El órgano de transición prevé nombrar a los portavoces parlamentarios en una reunión convocada para el miércoles.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-05T00:04+01:00",
-      "url": "https://www.elmundo.es/madrid/2026/12/05/6b12b65e21efa09d278b457d.html"
+      "publishedAt": "2026-12-06T01:02+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html"
     },
     {
       "section": "España",
-      "title": "El Tribunal de Cuentas certifica el \"deficiente control interno\" en los gastos del PSOE: \"En los justificantes no consta el nombre del directivo que realiza el pago\"",
-      "summary": "El Tribunal de Cuentas señala deficiencias en el control de gastos del PSOE, entre ellas justificantes que no identifican al directivo que pagó. También indica que el partido no había completado su sistema anticorrupción.",
+      "title": "En el mes final de los fondos, la UE da ya el 100% a Italia y sopesa si España merece llegar al 60%",
+      "summary": "En el tramo final de los fondos europeos, Italia ya ha recibido la totalidad de la cantidad asignada inicialmente. La UE estudia si España llegará al 60 %.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-04T22:45+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/04/6b12d54afc6c8317278b459e.html"
+      "publishedAt": "2026-12-06T01:02+01:00",
+      "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/06/6b11aba0e9cf4a4b658b459c.html"
     },
     {
       "section": "España",
-      "title": "El escaño que se disputan Frente Amplio y PSOE en Asturias por 122 votos, pendiente del recuento de más de 15.000 papeletas de votantes en el extranjero - El Mundo",
-      "summary": "Frente Amplio y PSOE se disputan un escaño en Asturias por 122 votos. El resultado depende del recuento de más de 15.000 papeletas del extranjero.",
+      "title": "La ´fórmula' Dos Hermanas: El descuento municipal le permitió a Manuel comprar una VPO de 70 metros por 121.000 euros (más IVA)",
+      "summary": "El Ayuntamiento de Dos Hermanas aplica descuentos a viviendas protegidas mediante la renuncia a ingresos municipales. También ofrece suelo para construir hasta 5.000 viviendas.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-04T22:58+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vUEZkT05xdHlOUFg1b0ZsREY3WHBGbmlCMzhkblNMa0dPZTk3WUlpRFd6bDZ1bENPbGJXVXAwWFdfVmQwbVdndTY1VnFTMHRhd293ODZ3Vk5SSUN4R1lUSWhmcjFLOEhTR2pyUkJuYk5hZjdzaVNLWjJB0gF6QVVfeXFMTXNPZGxZa2EzWm4tWWRZeEhYalc5MVdSVmNRc3dqWHBhR3VzUzRSclBEbGdUOVVOWGFXaXkzZjRXVXNaRGpEbW8wbHI2T0Q5OXFwc05uTlNCV3F1dHJPRjBVbXhmb3lzZ3QxTkEtRGx3WXhTNTQzMWgxUFE?oc=5"
+      "publishedAt": "2026-12-05T22:50+01:00",
+      "url": "https://www.elmundo.es/andalucia/2026/12/05/6ae37bdae85ece2e178b4584.html"
     },
     {
       "section": "España",
-      "title": "Belarra convoca para marzo un congreso de Podemos: dejará el liderazgo y no será candidata a la Comunidad de Madrid - El Mundo",
-      "summary": "Ione Belarra ha convocado para marzo un congreso de Podemos y anuncia que dejará el liderazgo. Tampoco será candidata a la Comunidad de Madrid.",
+      "title": "Detenido el líder de Revuelta, Pablo González Gasca, en el aeropuerto de Madrid-Barajas - El Mundo",
+      "summary": "Pablo González Gasca, líder de Revuelta, ha sido detenido en el aeropuerto de Madrid-Barajas.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-04T20:43+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sWTBtcTZWWnVpQkRSeVlfMkk0OU9PenRnLW1DeWhwbmt1X2V3Z18teHdUYlhzcGNjc2xhY2g0bC1PN3RZbHpjTlBMOWE5dXhuV1ZwVC1JQmg3OVdWWkdQZHlWZmw0SHVzYnFkNVZlNmxHVkRla3lMMzJR0gF6QVVfeXFMTmNmQ0VxWld2RElYby1Gc21oNGtpR1VmbHZBNzdNZDNHZEE5OEtGVWJRQlJjLUFwWFhoTVRQcHV5cEZBd0tDRzBkSjZkRGU2b2hTa202X0ZLZERvbGx6YW8tN0U2eWZzVXNrZXVhY2FWV3BxX213WUlCanc?oc=5"
+      "publishedAt": "2026-12-05T19:08+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91aVo3OGZlUzVkNUZVZTNDSWdqX3pFNFM4TWZ5cTNtdFd3LXZDRjhOZU82VjBqOUprazd5c2p1T2hLQkpjZV9zbnAwTGpkMzQwQVVEQTdaSXN0RE5iMEN3ckNDWDdvRFM2aURnU0xtRExIbi05b3JCRlpB0gF6QVVfeXFMT09qUU9pbWdXVENnaGFabnNIOGpkb2NvZGFOLUtWYzFuSkVYcDVXVVAxSDU1NE9wQXBDeDRhREtPMjVCVDhjSnFkbTBCZkNxZWlIT1lMdEl1QXRiOE45T1ZmNDJyX05CbmM5Z0xLQVZLMTZfRXRqaTFZZGc?oc=5"
     },
     {
       "section": "España",
-      "title": "Un séptimo cayuco eleva a 633 las personas migrantes llegadas a Canarias este viernes - El Mundo",
-      "summary": "La llegada de un séptimo cayuco elevó a 633 el número de personas migrantes que llegaron a Canarias el viernes.",
+      "title": "TikTok retira contenidos sobre migración irregular y travesías hacia Canarias tras una petición de Senegal - El Mundo",
+      "summary": "TikTok ha retirado contenidos sobre migración irregular y travesías hacia Canarias tras una petición de Senegal.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-04T20:29+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVHJyT1ZJb0JBb1NIQzljUTY0bTRBMHFhcUlPUXM1WHA1UkpDS21QYmJhaUFCVjV2OEw0OURhWC1OY2hYOUlWN2NHWWU5aERqWXJDRGprckdhdGhPbktHWUVQNnptRXZzUXJ5TW9vNGFpTmc2WFhxbkJR0gF6QVVfeXFMUFJHU0FyMXJZQ1JNNGtMekxsVUxZakhNQTZfanotWUd2eWVXY1Bxd1FwSy1FcXNYUGFySllMbEMwLTJ3SHMzVk9zY2Y1VXFpMjk3TXh2dWZDdVB3UUdmd3hpbUZiZl93SXhjZU9SSnMwdXdsR1dnQmFrSGc?oc=5"
+      "publishedAt": "2026-12-05T19:07+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqSDQ1RzVoTmF2NGgxMi1jd1VvN2NTbHQwVC05VEliS01vT0RlSmxubTM1UlVRMWM0ZXlUMGMwVTUxcWdyQm14OHktQnNCOWIxN1A2ZVA3cjI4VFdldUs4ZVpjcGdQRVgxR3dWY2VXN1FPZW1kM2dHem130gF6QVVfeXFMT2JRSUkzR2ZOcFRWNFhRVnpncjFMdF9qV1pSbDZ3eWV3OTNWMHFWa2RnMWhJa2VZUnpYZlFqYTVhT1FQR09ralJ1bThZNHV5NE9NMWhRUEtYYS1aMjZidE04RjVaTmVpdmE4enZzdGhNZDdVVlVqaVc5cmc?oc=5"
     },
     {
       "section": "España",
-      "title": "Tres de cada cuatro hospitales especializados en salud mental en España son privados",
-      "summary": "Tres de cada cuatro hospitales especializados en salud mental en España son privados, según el Observatorio IDIS 2026. El sector privado reúne el 61 % de las camas.",
+      "title": "Vox pide a la Junta Electoral anular las elecciones generales del 29-N en Melilla en mesas de barrios musulmanes - El Mundo",
+      "summary": "Vox ha pedido a la Junta Electoral que anule la votación de las elecciones generales del 29 de noviembre en mesas de barrios musulmanes de Melilla.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-05T01:25+01:00",
-      "url": "https://www.elmundo.es/salud/2026/12/05/6b12b768e4d4d89c2b8b45ce.html"
+      "publishedAt": "2026-12-05T18:39+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01RUdEcnBTbThQYUtQblF2VGZfLUc1OU42RkRqUWVkSkJuVkc2dDRWSnVxemZ6VFl6ZkhYaldPXzY2TDdTbzhraHN0a205bkJjanBGVk5jb3d3V0paZHlXNUtJS09WM0pfdDRxWkdvcFNDQUVnYWNwb3BR0gF6QVVfeXFMT2ZETjRlYWxjdlpCenRuX1JyeVo5bzFTRFNBc1hyaEtEeTd5UzRiTGZmaEduSTNwU18teEhwRDRWM01Hbl9CMHVsTG1GcEZLRmxkQV9WenBhOE5zYXg3Sk9iLURPakR4eXZiSTZzUG5YazBGelhzTUpoNHc?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Por qué las migrañas afectan tres veces más a las mujeres: los síntomas y detonantes de una enfermedad que sufren cinco millones de españoles",
+      "summary": "La migraña afecta a unos cinco millones de personas en España y los casos son tres veces más frecuentes entre las mujeres. Hasta un millón y medio de pacientes tienen síntomas al menos 15 días al mes.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-06T01:02+01:00",
+      "url": "https://www.elmundo.es/salud/2026/12/06/6b129805fdddff32568b4578.html"
+    },
+    {
+      "section": "España",
+      "title": "El español Luka Hoek, de 18 años, explota y marca un nuevo récord del mundo júnior en los 50 metros libre",
+      "summary": "El nadador español Luka Hoek, de 18 años, ha batido el récord mundial júnior de los 50 metros libres y disputará la final de esa prueba en el Mundial de piscina corta de Pekín.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-05T15:15+01:00",
+      "url": "https://www.elmundo.es/deportes/mas-deporte/2026/12/05/6b141a3221efa0170f8b4576.html"
     },
     {
       "section": "Mundo",
-      "title": "Ataque ruso con misiles deja al menos dos muertos en Kiev - ABC",
-      "summary": "Un ataque ruso con misiles en Kiev dejó al menos dos muertos.",
+      "title": "Al menos 12 muertos en ataques aéreos rusos en Ucrania; Europa presiona para reanudar los diálogos - France 24",
+      "summary": "Ataques aéreos rusos han causado al menos 12 muertos en Ucrania, mientras países europeos presionan para que se reanuden las conversaciones.",
+      "source": "France 24",
+      "publishedAt": "2026-12-05T17:51+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeHA1djY3cUlrc1VSRjdjNV93QXdyRFFHWEg1YlZrdUtnbXFiS1VUSG9qNmNFUHhlUGxFMEtWRlNmemg3bENKNVA1RDZ4clNFRmxuLS1EMEg5SGMycTItRWZDWUVEV3RtM0dXbGJIQWRsVS1QRUZueV9kVUtQU3RqRm82ZmNVbTBNZEVEemRhX054V0cxVlJ1Q2w5MGpyS3ppeGphdktZVi1hTDNuNHVtYTExV3hyR19zQlQ5MnZNc3NreG9uUTFOLXJmSGRjSjBWWkV2Z1g5VFk5UG9lTFlrOE9la0h6QQ?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Los desplazados en Gaza vuelven a ver sus tiendas de campaña inundadas por las lluvias - ABC",
+      "summary": "Las lluvias han vuelto a inundar las tiendas de campaña de personas desplazadas en Gaza.",
       "source": "ABC",
-      "publishedAt": "2026-12-05T03:24+01:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnNwSG9HR0FFdVNvTHhmQV9XczRJQjJXLWRIcHFtRlR6dUU2dlI4RXdfekJmZkhfVmgwMDhvQ3Q2SmR6TjBfVGlZemtsejFSQ1c2Vno1RFNMamFnUTh1aXI0RWZzMjBFYW9TZ2lvMWVIWmNnaXA2SlBIQzYtdUx5VjAxWFVJLWtGei1mcTlZaDdOUGNsWjFfMUFHWFVFZ9IBowFBVV95cUxNM29BMkpzcmNKeVdrdkRGVnlWelNwRGRaSG41ZjNSQUxGV3dxRFd2NjdTNDY1RlZVSGhDZEZWeDR5NklURjQzcUN0eURhcXVxamo5MWRYMHVoc1RabG15VnR4NGI5T01kMWNhTkM5QVZkYXZSV2VGLWFaOGRnYTRHQ09Pc3BjOTFSZGtjMGRNWUhmcm1YUWhyRjVjcWkzRDA2YlNj?oc=5"
+      "publishedAt": "2026-12-05T18:31+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTVDeGtwU2hHX0tXQ09pbGp3MG9sOUZlT3Y2VTA5Q0xYV3hLYmJKQl9UTWhGOXczakQ0YUFQN0FtN2J4VkJqTm9uTWZRV0pLcmxfOVVqalg2MUJFOFAycFdKNWE3SzlHa01TMU1YNTdBMm1KUEo5Yjd1eGp3eGU1OXhMZ0E0c2VQUFlxSFFNNlZoeWRJQ1ZpZ0FUQWk3WXVqVklTNnJR0gGrAUFVX3lxTE5seFFlNnhVYnJvckU4T0ppa0lZdi1JQ20yeTJlTm5DRXF5YXhVclpIV2xMXzh1ejhxMk04MDZxTHl3Y0w2aW5uaFUtZloyZ1hHX0lxUWRqd1piTktfLUYwUFlRVmRhYXJCZ01BdmZLanhGcGRDZlV4c3FmNGtXeEZON3RIZVdsU0xGd0ZEX0stV1FDYkVYbXJlWW5VSnZuWnJ0dXpaakJXRFRkRQ?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Reino Unido, la OTAN y la UE urgen a Rusia iniciar negociaciones de paz con Ucrania - DW.com",
-      "summary": "Reino Unido, la OTAN y la Unión Europea instan a Rusia a fijar una fecha para iniciar negociaciones de paz con Ucrania.",
+      "title": "Guterres propone permitir a Irán enriquecer uranio a cambio de abrir el estrecho de Ormuz - RTVE.es",
+      "summary": "Guterres propone vincular la reapertura del estrecho de Ormuz con un acuerdo que permita a Irán enriquecer uranio.",
+      "source": "RTVE.es",
+      "publishedAt": "2026-12-05T16:16+01:00",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM09CdHBZeTVKSUZoWF9acXFEUUNxZGxsc19IX2hWVDBYTVpkWElublRQRWM5ajlhQW1GWm94QnBaX29Bd3FKRVBjNEtUTjF2ZjNiNUJpb2gySzNOTHhYQWMzZHRQSDV5OVN3LWZzOW9BdWJaZ3M5QjhrcmxOeTRRQ2psSDNNZGxZNElIY05WVUNrS29nM29WV1NiVmJ0WE53OU1xZFhaVkc0WlhsY25ZVmNCZWNPbXdLZFBUU0Vvb1Y0SGM5SFZKb0hFM0lwUQ?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "La parálisis del Consejo de Seguridad retrasa la elección del próximo Secretario General de la ONU - UN News",
+      "summary": "La parálisis del Consejo de Seguridad está retrasando la elección del próximo secretario general de la ONU.",
+      "source": "UN News",
+      "publishedAt": "2026-12-05T18:18+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42VWVSRzBtaUE0ZGljdEwxZmh2dUpaSWU2WDN0ZUphcTZlYkZtSUExc0piY2NhaWNKZk44UWIzY0xMX1g3dllzX1AzTjg0LXhFZzJzUGpSZw?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Coalición liderada por Arabia Saudita afirma haber interceptado un misil dirigido a Riad - DW.com",
+      "summary": "La coalición liderada por Arabia Saudí afirma haber interceptado un misil dirigido a Riad.",
       "source": "DW.com",
-      "publishedAt": "2026-12-05T04:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHpENXRFM3RXbWFwemZfNVNza25sOFozME1HUllidzdZYUFZUGhxZXVMVlhOMUFzOEE5MUx0NThyWVo1UEJKVkd2eE1iQ1AyUmtvWF9iTlNPMWdKZ0tPQXJFRmx6R01CR0E5S2tEaktkSkpiVXcySy1GY0E4a2szekZ0eVR3NTFQeFE2M21uNnBNWllwdUVoS2Q3SWhRbWVtbUhJ0gGjAUFVX3lxTFBpY0Y3UmtPMjE0emJiZTZUeVd6U2czd2dnWDhHeF9uZThPVnkwcWw5M1g0NTh6amxyaURIbUE1TlVuWkJuaVFONEswN193ZC01bTRoSEw0dXhiN0NrSXg0dEpyd3FvVU1BQ2lGbEtRVkR2RGxqeE5OU3NrZ285R0FQR0h5UnBhR2hNZ2JiQ3pPUHE1V3Rxb3h3OEt5Y2hvN2lGNUU?oc=5"
+      "publishedAt": "2026-12-05T13:36+01:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNU5hRzFmUnNsNHMzamdZYzNwc3F2bEZnWGhVWUptLXpWTG05d09pY0dsd1FqM1FfN0RaZmFNdmRfWGZlZllJbDdkVndWZUR6Rm9SdzZXRGZMMTc1anRuRERsMkplSFEyNUFqektwVHlPSjBueHFZek1LTk1hZGUxa0ZEUnQxdWdMU0V6cG1yOGx2Z0Q1V3ZuYy02SUVCazF5RFJwdkRSUFVYenRQR2djX0ZB0gGyAUFVX3lxTFBrTHBwU0pJdlZqR3h4YWM3TzlIYS00ZzVPLTltbWo0cjVFV1NveDBrR0NsT3piazVEQmpjLWVXLUF5d182aW1rVVpBMEF6Q1BsZjZ3dWpYNEZidWdwRGNmczc3aGZkYUdobTRrbWM0WGRhdnJyenhwamJTcWNKM1JjMllvdzduYmZqb3YxTU52WXdCRjRHV2h1aDdJNVRFZGxDS3p0dDVkLVR2TmNpQWRIdHc?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Europa reforzará la presión sobre la flota fantasma rusa - La Voz de Galicia",
-      "summary": "Cuarenta países han acordado aumentar la presión sobre la flota fantasma rusa, según las informaciones reunidas en el feed.",
-      "source": "La Voz de Galicia",
-      "publishedAt": "2026-12-04T21:37+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPREdxTklfMkxUTldaZ1NsX1g5cHBoeXVpcmNybVNLY3duS0p4anlicUNLcGxoYzhDcENwazFBV0hKeFk3UnhUSDRWSDJnQW5sY3BHZERhNXlieklucDlmaXQzX2xUbWdORTBxSHBPMzZ4Nk9saGJnNnRIRGNwdFNBa2ZBRjduYUREMGllUjdQajEwd2JrSGpLdkYtdjhTRUJTel9qWnQySVNvc1VUc0M2MThISFRqTmd2NG5aNm5CaXk5ZzM0T1cxUlFTemItQ1J3ZjROWjV5S3PSAfQBQVVfeXFMTlFLUjdETG5yZkh4TkZiRTVFRnQxZ213RnFSYXhvcG9MLXlTQnZtRzlzbnJzTHpkQjczZzBmQ1JrdlRjREczOVZaV3dXSWNrMmhfdUdZTDBORkVYSXBaTkpEUHhoNHFZNXNxbzc1T1ljQ1dpM1JQNDd1V25iVXh1eXFJRndYN1ZJdWdFOUtZRXptaUNGV1RWQnhOZTl1dkVRUkIxTjFVazlmNlVremhpSlEyY3A3WHNwbnNudGp0NXVzd050QU4xcjVQQS11ZTRwUUFTbDF3TjJTY2NOT1NrWlNSUmpldWZabVRHdzBqUFBSbmdJdQ?oc=5"
+      "title": "¿Matrícula universitaria de 11.000 o de 100.000 euros? Reino Unido arranca el acercamiento a la UE con las tasas académicas como campo de batalla",
+      "summary": "Reino Unido y la UE negocian las tasas universitarias para estudiantes europeos como parte de su acercamiento. La diferencia entre las cantidades planteadas es uno de los puntos de fricción.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-05T22:50+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/05/6b0fe517e85ecece758b45b6.html"
     },
     {
       "section": "Mundo",
-      "title": "Al menos 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades - BBC",
-      "summary": "Al menos cinco personas murieron en una explosión en un centro de investigación nuclear de Rusia, según las autoridades citadas por la BBC.",
-      "source": "BBC",
-      "publishedAt": "2026-12-04T18:14+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tbHlEdmlNZkZ5cHhuS1Zvc1BpRlpLdG5TZlNPTmlfMzNnRDlodVpYVXE2LUZwR2NHS19Ud2hOMDdsRVJIOV81eWFQaWFLN0RmMmlBZkpydDZQYUtq0gFiQVVfeXFMTWNpWjBSTUh5MVhIUXF4bVpjLXZrbVZJN1pfckRqN1JTVEU2dWxfcmFNWEs4VlNXZmZNZDVLWDM3NWlQaDNFTU1PakFaX3pSNEtnTVB5amZvdTVFc2lUNEVPSGc?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Mueren trece militares ucranianos tras ser envenenados con sustancias tóxicas enviadas por correo - Europa Press",
-      "summary": "Trece militares ucranianos murieron tras recibir por correo sustancias tóxicas, según Europa Press.",
-      "source": "Europa Press",
-      "publishedAt": "2026-12-04T17:20+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUmlFNm9VakNaLTV3WXZMWGcwb056OFJtc2RIT2NUZWdvNWVnblplZlFuUlhkR2JLazIxd09iVkp1VW5TMnJhRFhLZ3prOGZoYXZTUDVJMldtT0pVVU1VN1JRUV9UUkQtQkYyWFNCNTJoTXRwTU1tUE9vZi10X3NENFZGOWFieGhJdW13dW9NUmlrTXJSNWlkT2x0dFliNVlnWmhJa2pGZ1FjbGNHbDI3QktoNmxLUE92a3dBM21ua216N1haN3R3MWhjOWE2N3A5OWlLb0ZjbnlrTjNlNkVEb3YzXzNFOUdO?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "EE.UU. informa que rescató al piloto de un avión estrellado cerca del estrecho de Ormuz - DW.com",
-      "summary": "Estados Unidos informó del rescate de un piloto después de que su avión se estrellara cerca del estrecho de Ormuz.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-05T05:33+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVY2WF9GS2ZpLXA1UlI1OG9kaVE4aUR1ZkVMVnhmX0pBc0FoZXlqd3UxUnhnWGk3N0xtd0cwSS1VQWcxODd0OVdLOUljYlFvVGw2aFN2YkRqWU9sQUtPNDdWMlVPRjJ2OFExRmdQM3FhdTdrSGJnMy1tMU1IcktGdFZZQkE0VGxpVVFESWhIQ3VManQxbVNUX0swa3dHV21OenI5cEdnNnFwb2vSAasBQVVfeXFMT1BvNUhheF80SjRIdFR5M3hPaEgxRTFGTUNpR2NKVXJVSTVWTTFkOF9uVThTN0hEM0Y0M3NxREM0Q2FrOVU0N1B2OG1uMzE3ZVNxMS1Nd25uQUlmekFlbE55T1Z2R1ctTXA1U2dOcGtpbUQwQzNBNGtCaXYzbkdlSWQ1UlZXdDhYLVhkdjBSN2lvSnVFaktOcy1MUUp4V2JsS1FwNkNYOEdNNTF3?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\" - BBC",
-      "summary": "Una avioneta sobrevoló La Habana y lanzó panfletos contra el Gobierno cubano. Las autoridades calificaron el episodio de provocación contrarrevolucionaria.",
-      "source": "BBC",
-      "publishedAt": "2026-12-05T02:15+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54SkkxWjNPb3EyeXdlN2lXeGZlQkpiUmt2V3JDOFJBamc1VWRKSzNQUTcyc05HUkxqajRndnNEWUp4VTNkcTQ4U29ldnRfcW9Nb0pHOUhlVEFNMkRT0gFiQVVfeXFMTkEyeTluck5MTHI5VzE1VVE4Z09XZkNoN3JyUC01TjNLNENsVTE1SG1ialB3V3JURmR3NlYzRmRYZElpblV6TXBodi1PdjlaT0VNMllUczQ4UG1nd1dfS18zV1E?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Lula afirma que Brasil también negociará con otros países al margen del Mercosur - SWI swissinfo.ch",
-      "summary": "Lula afirmó que Brasil negociará también con otros países al margen del Mercosur.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-04T16:55+01:00",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSEY4emhkbUpBeTFQMVBCS2lmVXcxYmJPLWtIUXJudHVUUGxpZTN4bkxfdWNmRDFhRzg4NWNvTHRhUWo4MkU1WkF1RUo2WVk2b2JpOG5KWXlPREhRUUU1djdDQm1ZUXdTQW9RWTZJN0J4YmloS055dEROT25WVXVQNVVHVnpjUWF1V0hfamdCSVU5eGxOZW5yYzFFUmF5TjdTZERUZ1l3QTdYYnM1REdJcjVxay0zazdyS3IwZFAxRFo5dnlBX1l6SkFmaVZ1Zw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "La Eurocámara avala reformar los reglamentos europeos de productos sanitarios e in vitro - Diariofarma",
-      "summary": "La Eurocámara respaldó avanzar en la reforma de las normas europeas sobre productos sanitarios y diagnósticos in vitro para agilizar su acceso al mercado.",
-      "source": "Diariofarma",
-      "publishedAt": "2026-12-04T19:31+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdnl0S2t6amdEeUQ0Q0FoZE56RVk2QnJFeWZmZVJvTTU3dTZMb0VwRVc2STF5ZFhCWF9ENm1IT1NsTzJRekRPVm4yeUl6TWNjb0pLZlo1ZTNKVTd0a0VNaHVFLWJCUjFuWjJZcTQwOEU1ZlRJc1FpYU9MQ2FUNk5BTmtMREFYYnR5LURFU2t2UFNELWFrb1p4UzNHMmJsY0NBdG5uTnF4cm50S21MUTNXdjNEOHlZRnFXY1gwYWxQMTc?oc=5"
+      "title": "Trump nombra a Mike Waltz nuevo portavoz de la Casa Blanca - Euronews.com",
+      "summary": "Trump ha nombrado a Mike Waltz nuevo portavoz de la Casa Blanca.",
+      "source": "Euronews.com",
+      "publishedAt": "2026-12-05T11:39+01:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb2trc0VyWWVucjI4bzVtU0VyYW9vamJtMFR5S1hDdUp2VHczNnJaVTlsWFlBSkdncU90MVAxS1hTNERvU0ZDVmNweVdkSmt2aUhKUHNSaDZkUy1FWjFiZUQyclY3QUVWRDFzU2tBVjlJUmNmczlFaldtN2hUSzJ1aG9FQTZlRGNsZ3p6Z21odHBCdnBvRVRBTg?oc=5"
     }
   ]
 }
