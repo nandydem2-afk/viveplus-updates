@@ -1,144 +1,152 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T06:30+01:00",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
       "section": "Cádiz",
-      "title": "Consumado en San Fernando el cambio de nombre de Héroes del Baleares: ya es la calle Juan Rivero - Diario de Cádiz",
-      "summary": "En San Fernando, la calle Héroes del Baleares ya lleva el nombre de Juan Rivero.",
+      "title": "La programación navideña del puente sigue en San Fernando con más actividades para los niños - Diario de Cádiz",
+      "summary": "San Fernando continúa la programación navideña del puente con nuevas actividades para niños.",
       "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-06T06:01+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXJtenpKUU1lNXdJYl82OThkb2tzSUNzdGF3ZTB4MkM4NTFXTlZxa3k5VnRkSllFQ1VzalNXc3BIQVA2TjBzRlMwSzViN192cEN2b0ExMnZ5VDYyNS1NN3I4VXdScGx1andpTnRZUDV5R0dTcTZ0OU1qeEFaZnM5OG9XbG9ZY3JoUnEzdmlRTE5HcFdiWmdiNG8xZklPOWNBNWY4OFp0UXdSd0xZLWI3NV9rZTNWNVVlSFNR0gHAAUFVX3lxTE1GZ0ZuMnNmM1VCN0tZWjg5NXBCWU5yWTJwRjFUX1hPR3hOTl9vZTJmY2p0Y1l3YzNIREwwcUljVWNXNXNQN1phMzdxVGxPWUo1c0toaktsQWdtdVZlVmZKckNxSm1UTGJib0JkM2V6eU44TnEtSjd6Qm90bkYtb1FuR3luOFpaOGtwbV9vM2JIYlBtNlVRaWNUdEp2RzRTVmlLbVdhNF9MSnpzMnk4UDUwTnFmamdfbkNGckZjbWdxVA?oc=5"
+      "publishedAt": "2026-12-07T06:01+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzJXdjdoZmp4Z0JiZjBmRlVtcXA0WDVKbVBVSDFVdXhoN3JiTzlIYXhaMUVwRm50V1I5aUlkOTNNTkplYjlYMnMxcTUyLXNuZjRWZV9FSFRoMDI5NUxPd2dYWERkc3hpemNnNzhCTTBIbUQyanRyVXE4dHJKU1hRM3RLSXlVRV8wMm1WUEFvS0dvcHkzcDRiNnVVYW5JcUF5NHQ0VHh4and2QWRadjUwTUVGdzcya0s3c3fSAb8BQVVfeXFMT2hlVVFRdE96cDB5TlhIdTdyS0RhbVNjMXdHUlZJM1o0MU5aSENEOUlNU2FMNDFGMmpLbWx2VmdxODE1eVFSbnJ5Y2FQMWpreWdORnh1LXVTa0N6TlZ3TzFaN1JHcXRSNi0xY2FrVDE3VTlncF94ZlBpMUFnMDk0bi10Ti1MVWNyaFVrU2xDSGxqM0I1NFZlcEVPYU1RYng3V3ZRYldZbFJiRzJOZW1laUs5cXc2YVBBOExlYzlJaUU?oc=5"
     },
     {
       "section": "España",
-      "title": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
-      "summary": "Abascal ha decidido apoyar la investidura de Feijóo aunque Vox y el PP no alcancen un acuerdo. Ambos partidos han designado equipos para negociar un programa de gobierno.",
+      "title": "España y Argelia aumentan la capacidad de su gasoducto \"al máximo posible\" y abren el primer frente energético a Feijóo",
+      "summary": "España y Argelia han ampliado un 7 % la capacidad del gasoducto Medgaz. El permiso es temporal y tendrá que renovarlo el nuevo Gobierno.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-05T22:50+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html"
+      "publishedAt": "2026-12-07T00:49+01:00",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/07/6b11996ee4d4d8dc338b45a1.html"
     },
     {
       "section": "España",
-      "title": "El PSOE aceptará la fecha para la sucesión de Sánchez que decida la Gestora: \"No puede haber un cierre en falso\"",
-      "summary": "El PSOE aceptará la fecha que fije su gestora para suceder a Sánchez. El órgano de transición prevé nombrar a los portavoces parlamentarios en una reunión convocada para el miércoles.",
+      "title": "El PSOE se entrega a una \"dirección política\" para evitar \"navajazos\" tras la dimisión fulminante de Sánchez",
+      "summary": "Tras la dimisión de Sánchez, el PSOE busca una dirección política y estudia dar a Armengol un papel de liderazgo de facto.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-06T01:02+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html"
+      "publishedAt": "2026-12-07T00:53+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/07/6b159d40e4d4d846268b4592.html"
     },
     {
       "section": "España",
-      "title": "En el mes final de los fondos, la UE da ya el 100% a Italia y sopesa si España merece llegar al 60%",
-      "summary": "En el tramo final de los fondos europeos, Italia ya ha recibido la totalidad de la cantidad asignada inicialmente. La UE estudia si España llegará al 60 %.",
+      "title": "Las 93 exigencias de Feijóo a Sánchez para el traspaso de poderes: no tocar el Estado, no indultar y una radiografía total de las cuentas",
+      "summary": "El PP ha enviado a Moncloa 93 exigencias para el traspaso de poderes. Entre ellas figuran limitar nuevas contrataciones y operaciones de la SEPI y entregar información presupuestaria.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-06T01:02+01:00",
-      "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/06/6b11aba0e9cf4a4b658b459c.html"
+      "publishedAt": "2026-12-06T22:30+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html"
     },
     {
       "section": "España",
-      "title": "La ´fórmula' Dos Hermanas: El descuento municipal le permitió a Manuel comprar una VPO de 70 metros por 121.000 euros (más IVA)",
-      "summary": "El Ayuntamiento de Dos Hermanas aplica descuentos a viviendas protegidas mediante la renuncia a ingresos municipales. También ofrece suelo para construir hasta 5.000 viviendas.",
+      "title": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre - El Mundo",
+      "summary": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-05T22:50+01:00",
-      "url": "https://www.elmundo.es/andalucia/2026/12/05/6ae37bdae85ece2e178b4584.html"
+      "publishedAt": "2026-12-06T14:37+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rSVZzdHdmaThNSFFNUXlIMWlobHd2TGJKcmlQdlVjRF9aSVVxLVYydUs0aDJ5MXR1NHFmbUlDcnRObEo1bzRSQkJsdk9aZzcxdDVjb0NXQkZYVXFOaldobmxRdUNETHhVcWU2dG1GM1I3YzB6UmF0RVh30gF6QVVfeXFMUFQzVEh3aGxrcVZLb2dZM1ZJd3RQSVJZOWJybTR0MmpISWNHcUVVRlp0amdBVUl0R2xmZVNlMmlvT1dxWk9RUlUzMXNUbjhkVmdpNXN5N3I0WEV2Z1NBQ2hpNHJuQjdQQTR5TTRJOGhPcUwwYTlaM2Jyd1E?oc=5"
     },
     {
       "section": "España",
-      "title": "Detenido el líder de Revuelta, Pablo González Gasca, en el aeropuerto de Madrid-Barajas - El Mundo",
-      "summary": "Pablo González Gasca, líder de Revuelta, ha sido detenido en el aeropuerto de Madrid-Barajas.",
+      "title": "Anticorrupción pide a la Audiencia que ordene al juez Calama investigar a Zapatero por malversación con las joyas",
+      "summary": "Anticorrupción pide a la Audiencia que ordene investigar a Zapatero por presunta malversación relacionada con unas joyas. El Ministerio Público se ha adherido al recurso de la acusación popular.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-05T19:08+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91aVo3OGZlUzVkNUZVZTNDSWdqX3pFNFM4TWZ5cTNtdFd3LXZDRjhOZU82VjBqOUprazd5c2p1T2hLQkpjZV9zbnAwTGpkMzQwQVVEQTdaSXN0RE5iMEN3ckNDWDdvRFM2aURnU0xtRExIbi05b3JCRlpB0gF6QVVfeXFMT09qUU9pbWdXVENnaGFabnNIOGpkb2NvZGFOLUtWYzFuSkVYcDVXVVAxSDU1NE9wQXBDeDRhREtPMjVCVDhjSnFkbTBCZkNxZWlIT1lMdEl1QXRiOE45T1ZmNDJyX05CbmM5Z0xLQVZLMTZfRXRqaTFZZGc?oc=5"
+      "publishedAt": "2026-12-06T22:30+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/06/6b1586ede9cf4a66198b4570.html"
     },
     {
       "section": "España",
-      "title": "TikTok retira contenidos sobre migración irregular y travesías hacia Canarias tras una petición de Senegal - El Mundo",
-      "summary": "TikTok ha retirado contenidos sobre migración irregular y travesías hacia Canarias tras una petición de Senegal.",
+      "title": "El histórico narcotraficante Sito Miñanco, detenido en una macrooperación con más de cinco toneladas de cocaína incautadas",
+      "summary": "Sito Miñanco ha sido detenido junto a una decena de personas en una operación en la que se han incautado más de cinco toneladas de cocaína.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-05T19:07+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqSDQ1RzVoTmF2NGgxMi1jd1VvN2NTbHQwVC05VEliS01vT0RlSmxubTM1UlVRMWM0ZXlUMGMwVTUxcWdyQm14OHktQnNCOWIxN1A2ZVA3cjI4VFdldUs4ZVpjcGdQRVgxR3dWY2VXN1FPZW1kM2dHem130gF6QVVfeXFMT2JRSUkzR2ZOcFRWNFhRVnpncjFMdF9qV1pSbDZ3eWV3OTNWMHFWa2RnMWhJa2VZUnpYZlFqYTVhT1FQR09ralJ1bThZNHV5NE9NMWhRUEtYYS1aMjZidE04RjVaTmVpdmE4enZzdGhNZDdVVlVqaVc5cmc?oc=5"
+      "publishedAt": "2026-12-06T18:08+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/06/6b1595e5e85ece70318b45af.html"
     },
     {
       "section": "España",
-      "title": "Vox pide a la Junta Electoral anular las elecciones generales del 29-N en Melilla en mesas de barrios musulmanes - El Mundo",
-      "summary": "Vox ha pedido a la Junta Electoral que anule la votación de las elecciones generales del 29 de noviembre en mesas de barrios musulmanes de Melilla.",
+      "title": "Hallan con vida a uno de los siete inmigrantes que se tiraron al mar al ver Gran Canaria - El Mundo",
+      "summary": "Han encontrado con vida a una de las siete personas migrantes que se arrojaron al mar al avistar Gran Canaria.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-05T18:39+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01RUdEcnBTbThQYUtQblF2VGZfLUc1OU42RkRqUWVkSkJuVkc2dDRWSnVxemZ6VFl6ZkhYaldPXzY2TDdTbzhraHN0a205bkJjanBGVk5jb3d3V0paZHlXNUtJS09WM0pfdDRxWkdvcFNDQUVnYWNwb3BR0gF6QVVfeXFMT2ZETjRlYWxjdlpCenRuX1JyeVo5bzFTRFNBc1hyaEtEeTd5UzRiTGZmaEduSTNwU18teEhwRDRWM01Hbl9CMHVsTG1GcEZLRmxkQV9WenBhOE5zYXg3Sk9iLURPakR4eXZiSTZzUG5YazBGelhzTUpoNHc?oc=5"
+      "publishedAt": "2026-12-06T18:53+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jOW93WWdkUXB5VERFNU1QQ1AyZFBKYi1MV3hoOHcySGFpRHByR21hOWEzZU1WN3NEclI0VG03d0JHX2R5UU5mamYwaTdaVUVpYUpFX1dfTU9CYVF5TjVlRW80dm9KVEFrWnhhTkdEX1puelp6aUMtM3Z30gF6QVVfeXFMUENOWVc4dVZqOGZHRlpfdEdqWHRYTGFyN0xUS2FtLUFBQjBSRE12OXRzc3ZpcHB6TTRSbGZJSlFFQTlsUm83V0dTWWlpNDJtbXdwaGFSMU83bDZtQ3E4MTF4bXF3bDNiaVhzc01laE41VkRvWUdjTFV2Wnc?oc=5"
     },
     {
       "section": "España",
-      "title": "Por qué las migrañas afectan tres veces más a las mujeres: los síntomas y detonantes de una enfermedad que sufren cinco millones de españoles",
-      "summary": "La migraña afecta a unos cinco millones de personas en España y los casos son tres veces más frecuentes entre las mujeres. Hasta un millón y medio de pacientes tienen síntomas al menos 15 días al mes.",
+      "title": "Hacienda estrecha el cerco sobre las deducciones fiscales para crear 'startups'",
+      "summary": "Varias respuestas de la Dirección General de Tributos complican el acceso de los emprendedores a las deducciones fiscales por crear empresas emergentes.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-06T01:02+01:00",
-      "url": "https://www.elmundo.es/salud/2026/12/06/6b129805fdddff32568b4578.html"
-    },
-    {
-      "section": "España",
-      "title": "El español Luka Hoek, de 18 años, explota y marca un nuevo récord del mundo júnior en los 50 metros libre",
-      "summary": "El nadador español Luka Hoek, de 18 años, ha batido el récord mundial júnior de los 50 metros libres y disputará la final de esa prueba en el Mundial de piscina corta de Pekín.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-05T15:15+01:00",
-      "url": "https://www.elmundo.es/deportes/mas-deporte/2026/12/05/6b141a3221efa0170f8b4576.html"
+      "publishedAt": "2026-12-07T00:47+01:00",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/07/6b12bcc4e9cf4acc4c8b4587.html"
     },
     {
       "section": "Mundo",
-      "title": "Al menos 12 muertos en ataques aéreos rusos en Ucrania; Europa presiona para reanudar los diálogos - France 24",
-      "summary": "Ataques aéreos rusos han causado al menos 12 muertos en Ucrania, mientras países europeos presionan para que se reanuden las conversaciones.",
-      "source": "France 24",
-      "publishedAt": "2026-12-05T17:51+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeHA1djY3cUlrc1VSRjdjNV93QXdyRFFHWEg1YlZrdUtnbXFiS1VUSG9qNmNFUHhlUGxFMEtWRlNmemg3bENKNVA1RDZ4clNFRmxuLS1EMEg5SGMycTItRWZDWUVEV3RtM0dXbGJIQWRsVS1QRUZueV9kVUtQU3RqRm82ZmNVbTBNZEVEemRhX054V0cxVlJ1Q2w5MGpyS3ppeGphdktZVi1hTDNuNHVtYTExV3hyR19zQlQ5MnZNc3NreG9uUTFOLXJmSGRjSjBWWkV2Z1g5VFk5UG9lTFlrOE9la0h6QQ?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Los desplazados en Gaza vuelven a ver sus tiendas de campaña inundadas por las lluvias - ABC",
-      "summary": "Las lluvias han vuelto a inundar las tiendas de campaña de personas desplazadas en Gaza.",
-      "source": "ABC",
-      "publishedAt": "2026-12-05T18:31+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTVDeGtwU2hHX0tXQ09pbGp3MG9sOUZlT3Y2VTA5Q0xYV3hLYmJKQl9UTWhGOXczakQ0YUFQN0FtN2J4VkJqTm9uTWZRV0pLcmxfOVVqalg2MUJFOFAycFdKNWE3SzlHa01TMU1YNTdBMm1KUEo5Yjd1eGp3eGU1OXhMZ0E0c2VQUFlxSFFNNlZoeWRJQ1ZpZ0FUQWk3WXVqVklTNnJR0gGrAUFVX3lxTE5seFFlNnhVYnJvckU4T0ppa0lZdi1JQ20yeTJlTm5DRXF5YXhVclpIV2xMXzh1ejhxMk04MDZxTHl3Y0w2aW5uaFUtZloyZ1hHX0lxUWRqd1piTktfLUYwUFlRVmRhYXJCZ01BdmZLanhGcGRDZlV4c3FmNGtXeEZON3RIZVdsU0xGd0ZEX0stV1FDYkVYbXJlWW5VSnZuWnJ0dXpaakJXRFRkRQ?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Guterres propone permitir a Irán enriquecer uranio a cambio de abrir el estrecho de Ormuz - RTVE.es",
-      "summary": "Guterres propone vincular la reapertura del estrecho de Ormuz con un acuerdo que permita a Irán enriquecer uranio.",
-      "source": "RTVE.es",
-      "publishedAt": "2026-12-05T16:16+01:00",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM09CdHBZeTVKSUZoWF9acXFEUUNxZGxsc19IX2hWVDBYTVpkWElublRQRWM5ajlhQW1GWm94QnBaX29Bd3FKRVBjNEtUTjF2ZjNiNUJpb2gySzNOTHhYQWMzZHRQSDV5OVN3LWZzOW9BdWJaZ3M5QjhrcmxOeTRRQ2psSDNNZGxZNElIY05WVUNrS29nM29WV1NiVmJ0WE53OU1xZFhaVkc0WlhsY25ZVmNCZWNPbXdLZFBUU0Vvb1Y0SGM5SFZKb0hFM0lwUQ?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "La parálisis del Consejo de Seguridad retrasa la elección del próximo Secretario General de la ONU - UN News",
-      "summary": "La parálisis del Consejo de Seguridad está retrasando la elección del próximo secretario general de la ONU.",
-      "source": "UN News",
-      "publishedAt": "2026-12-05T18:18+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42VWVSRzBtaUE0ZGljdEwxZmh2dUpaSWU2WDN0ZUphcTZlYkZtSUExc0piY2NhaWNKZk44UWIzY0xMX1g3dllzX1AzTjg0LXhFZzJzUGpSZw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Coalición liderada por Arabia Saudita afirma haber interceptado un misil dirigido a Riad - DW.com",
-      "summary": "La coalición liderada por Arabia Saudí afirma haber interceptado un misil dirigido a Riad.",
+      "title": "Ventas de los grandes fabricantes de armas alcanzan niveles récord, afirma un informe del SIPRI - DW.com",
+      "summary": "Un informe del SIPRI señala que las ventas de los grandes fabricantes de armas han alcanzado un nivel récord.",
       "source": "DW.com",
-      "publishedAt": "2026-12-05T13:36+01:00",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNU5hRzFmUnNsNHMzamdZYzNwc3F2bEZnWGhVWUptLXpWTG05d09pY0dsd1FqM1FfN0RaZmFNdmRfWGZlZllJbDdkVndWZUR6Rm9SdzZXRGZMMTc1anRuRERsMkplSFEyNUFqektwVHlPSjBueHFZek1LTk1hZGUxa0ZEUnQxdWdMU0V6cG1yOGx2Z0Q1V3ZuYy02SUVCazF5RFJwdkRSUFVYenRQR2djX0ZB0gGyAUFVX3lxTFBrTHBwU0pJdlZqR3h4YWM3TzlIYS00ZzVPLTltbWo0cjVFV1NveDBrR0NsT3piazVEQmpjLWVXLUF5d182aW1rVVpBMEF6Q1BsZjZ3dWpYNEZidWdwRGNmczc3aGZkYUdobTRrbWM0WGRhdnJyenhwamJTcWNKM1JjMllvdzduYmZqb3YxTU52WXdCRjRHV2h1aDdJNVRFZGxDS3p0dDVkLVR2TmNpQWRIdHc?oc=5"
+      "publishedAt": "2026-12-07T04:55+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXdoaE9odTM0d1FwYm9VTlNYTXpBMWdmejE4WUgzaF9PSnluN1JYc0xWa0tDLTJjbXdvYmthLTZMa3otdVVrR2xGTzVzWkpVdXh6c1RYXzNjYkd1bTY1d2Y3MUQtZUExTFVDYS16OWYtaW4xOUFReHJLUnBaeDJnNGJnY0g2MkVJSzdBV2hYWEdrQ0Jlc05CU2NIVFYwMy1QeE5NNHN6ONIBpwFBVV95cUxPOUVYSmlJMzRvTnJZYS1Pb0YzUlNyVlNhb1UtcjZzTkhOeVdrT29jSU1vVlNhNGM3dGx2anVpZzRRdU85cm4yUzJPcEJmc1pTak5vdWtxX0MwbkZOWmd6VklrOTR6eHJ1MldvcTQxbWZLOF9wM0xlZXVkMUNBYUJvbmhWeHQ1dGdwN1hXSkZzVTNXS1RwTWdUYnhkaFI4TUVzaDdrT0tMVQ?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "¿Matrícula universitaria de 11.000 o de 100.000 euros? Reino Unido arranca el acercamiento a la UE con las tasas académicas como campo de batalla",
-      "summary": "Reino Unido y la UE negocian las tasas universitarias para estudiantes europeos como parte de su acercamiento. La diferencia entre las cantidades planteadas es uno de los puntos de fricción.",
+      "title": "Los hutíes atacan emblemática torre Al Faisaliah de capital de Arabia Saudita - DW.com",
+      "summary": "Los hutíes han atacado la torre Al Faisaliah, en el centro de Riad, capital de Arabia Saudí.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-07T02:51+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdS1kWXd0MV9VNDBEcUZFT2xtUTJvQVZ3Z0RtZTc5LWQ5a1BQcGlreWI0YndFSWg5aUlFaHpPYlN6RExURFI3TGViQTZsZ2NEd3F3Y0dud1JiSWZVczRuSjliQ2ZEU2tzV0NLejNwSWhVVzZRYzdIVWtQdnVYemxMOWNkWk5PcDNtdzVmTUxyVFBPMlUwQnNlY0ppelc1ZkQ5QllCUnNIMC1IVWPSAasBQVVfeXFMT0JRSmtYOWc3YWwzV0hDUUdGRzlVUXFmN2hqV3hSTnB0VVMybXJKNFZsWnFaUjNpbVJ4eS1NVFRycU1GdEdvRERIMzlDeW5kMXktSWVfX1pWMGdwTVFPc0trcGFMb29UdDE1UmU3TS00NmJaMEFucWRKYkVOOGd1SER5aTZCQzBMcFhFeXVlQ0RUN2JSYlRtQWNPMmxfbDY3ZHA5MFVRankwV3c0?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+      "summary": "Eisenkot afirma haber formado un Gobierno minoritario en Israel y espera una investidura que se presenta difícil. De prosperar, pondría fin al Gobierno de Netanyahu.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-05T22:50+01:00",
-      "url": "https://www.elmundo.es/internacional/2026/12/05/6b0fe517e85ecece758b45b6.html"
+      "publishedAt": "2026-12-07T02:11+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html"
     },
     {
       "section": "Mundo",
-      "title": "Trump nombra a Mike Waltz nuevo portavoz de la Casa Blanca - Euronews.com",
-      "summary": "Trump ha nombrado a Mike Waltz nuevo portavoz de la Casa Blanca.",
-      "source": "Euronews.com",
-      "publishedAt": "2026-12-05T11:39+01:00",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb2trc0VyWWVucjI4bzVtU0VyYW9vamJtMFR5S1hDdUp2VHczNnJaVTlsWFlBSkdncU90MVAxS1hTNERvU0ZDVmNweVdkSmt2aUhKUHNSaDZkUy1FWjFiZUQyclY3QUVWRDFzU2tBVjlJUmNmczlFaldtN2hUSzJ1aG9FQTZlRGNsZ3p6Z21odHBCdnBvRVRBTg?oc=5"
+      "title": "EE.UU. derribó por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
+      "summary": "Estados Unidos derribó por error uno de sus cazas F-16 cerca del estrecho de Ormuz. El Gobierno afirma que investiga el incidente y que el piloto se encuentra bien.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-06T23:32+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/06/6b15e1f7e4d4d8b6368b4572.html"
+    },
+    {
+      "section": "Mundo",
+      "title": "Irán permitirá a las mujeres conducir motocicletas, solo si usan hiyab - BBC",
+      "summary": "Irán permitirá a las mujeres conducir motocicletas con la condición de que usen hiyab.",
+      "source": "BBC",
+      "publishedAt": "2026-12-06T18:51+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rTlZJYnhOSnhzVmxQMHlTdjFHMl8wRXFEd1lYdDhPMDhISmV0eW8xUzRIMnNWLVo3WF80ZDVwaEFITUQzZ0hYRWtXQ2JDd2VyQVZwVVRYRkFjR2dv0gFiQVVfeXFMTkwwNWprRUFYeDAtU25hel9IazY2ODhTTmxIWjY0U1FjOUFJTkxxTUVYZXBVS2RuT2VIV2VpNldjVlZMOF9HWms0LWtwT3VHWmFVUEZCLVlIUWU1ZEx4c09aNnc?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Israel mata en un bombardeo al quinto jefe militar de Hamás en Gaza desde el 2023 - La Voz de Galicia",
+      "summary": "Un bombardeo israelí en Gaza ha matado a un jefe del brazo armado de Hamás.",
+      "source": "La Voz de Galicia",
+      "publishedAt": "2026-12-06T18:31+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWVlkbTR6QjZxUVpNSWY3dFlIUk5VTXZxZlp3OVE5YjBxU1RLelY4b055cTZBblZkaC1ZRWVKQm1TQlczUmJTOHdvWWd0MkJMeklxT0ZtcFJURmphQUNPQld1MGVkbGNZMDl5clVOSG5xS3Uxc3BCUlRzQ2xuUU1aVEpxeWFJbWlwM2xUQW4xWXJPUU1PWUFQNlpjSTBRZ29hNzZKQ01sbFJxcjZtZ2ZQT1h0czRWZThkdmw5MzVpQ1FGNGpFNTNYSndLSEN3eHU1S2NTRkllbUhOUzJlYUVXNUFn0gH-AUFVX3lxTE53MjJGQmpWcm90OS1rLXllMndIdDIyYUxVVmVtQWlKdmZHTHBfVEFXd0p5QWxITnRQVVZzaThwMzBYTDdjVkdINXRneVNuaURfTHB6OTBCUS1WNHlIMGdzUEVYLXFDS0I2cUhocmhDb0FmX3MzdF9pTzBsejVwUDhldVRPMmc1NDBhelNpWjhLbURJLS03RThiZ1oxYnR4bG9idlNRWG56ek1ZX201ekFKSWl2bWpCWlprcElCU2kwcGwtdFFoYlV2enp6UFpoc2o2a0hrVW1HeHlibk9VNExpQ0o2dWw2aURYYmp5d3d6eEtNWU5nNGVqVjkyTC1B?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Se reanuda la búsqueda del vuelo MH370 de Malaysia Airlines, desaparecido hace más de 12 años con 251 personas a bordo - RTVE.es",
+      "summary": "Se ha reanudado en el océano Índico la búsqueda del vuelo MH370 de Malaysia Airlines, desaparecido hace más de doce años.",
+      "source": "RTVE.es",
+      "publishedAt": "2026-12-06T13:57+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNkllVFpNcmRWZVdrUzk5c3l3YjBFcmN2UFExdGk3R084ZTNSbHFrMUt3UTl5UGZTaWJycEJqRXRiRXByekpoZWxJSWlncG94U0ttN09WY1JOYUJRWHNBQzE5MzBrRzVoTHJnUHQtdzl3aWotOGpVV0FMRURueXZlMUFNdFRvZzYzQTFOanM1NHpDM2lJS1QxN05PVlNncm5yV21Nc2F1WldBNEhtRWU1WURfYUFZM1ZETDhPa2lCc01SalU0ZE5jOA?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Descubren la prueba más antigua de traslado de animales por humanos: ualabíes cruzaron el mar hace 42.000 años - National Geographic España",
+      "summary": "Un hallazgo apunta a que humanos trasladaron ualabíes por mar hace 42.000 años, en lo que se presenta como la prueba más antigua de transporte de animales por personas.",
+      "source": "National Geographic España",
+      "publishedAt": "2026-12-06T21:00+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFdZRGlGV0RKWHgtS1lTUjBTTHpxNnhVTUotZFlJQUxnVzRpcC04ZTd2MDFrZjdfWW1hekVCWGYyNmhBYUpiYzdkUTkwOVBmMFdkVmZUQlAtdEZZMFptWUp3bHg5TjYzaHUxYlFsaThFVnNfNXVXc2RLNDc4TjRoanMxS0NIS09FY0dhanlwaHRDN0puS3lIa3FoWWdGd1RQTUFwcEpvR0RCd3dtcEpnd3JBOTdaamJ5WV8xeFRJQjRCT3BWcE1YMQ?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Drones ucranianos atacan una planta química en la región rusa de Tver - DW.com",
+      "summary": "Drones ucranianos han atacado una planta química en la región rusa de Tver.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-06T13:06+01:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRV9wLURXR2pISlZTUENVMng1MGQtQTR1TGtwYWpHNW5kSU81aFI1Q1lXaFJFX2lSZ18wOFJfNFF4YVRPSThXNkZVYjJnWU55a0xTOXV4ZlpNTmJ5TmIzWVN0dkpQZ2FZT2NqNW5FaUFPRXAwMlJUc1NPNFVhM0tMdGlZNjN0SGVoYkxjNC0wMFlfdm5LRmhWaEZfMGtPeDTSAZ8BQVVfeXFMTlRsTU9qSUgzcUpDa0ZqbXJXS3cwamlpRU1kUGRrUjhKX0E4cDFNNURpalNpUXpUQnUyM3kxY1llajk4dVp1YUs4Q3dsNWlmajNLUFFqb1RCc01hQXdKREJKekF5ZmFrU1lGSDhFdEoyMjlEZUk3WWhXZFRPVEI0UGhaU2ZBaGhIYkpnaG5MX09qd05aLU5TVFFKX3ZfUm44?oc=5"
     }
   ]
 }
