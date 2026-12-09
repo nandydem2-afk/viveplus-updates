@@ -1,144 +1,104 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T06:30+01:00",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
-      "section": "Cádiz",
-      "title": "PP y Vox piden posponer el voto en la Eurocámara sobre el encaje post Brexit de Gibraltar - El Mundo",
-      "summary": "PP y Vox han pedido aplazar en la Eurocámara la votación sobre el encaje de Gibraltar tras el Brexit.",
+      "section": "Mundo",
+      "title": "Clamor por la liberación de los 6 sindicalistas secuestrados por encapuchados mientras permanecían en huelga laboral",
+      "summary": "Familiares de seis sindicalistas secuestrados por encapuchados durante una huelga reclaman una prueba de que siguen con vida y exigen explicaciones a Delcy Rodríguez.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-07T18:58+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VRWpwd0dqY0Nrazc4WG5ja0NWN3V5aXNwOEcyeGc2NWZmd3gzV01LSGkydWlXanFwcms3QmYweVJPb1p1bVItaEFPcnZLWkU0YWJaVkZaTHhvUVlHbUh0REJlR1JudGo0cy1vV3cxM1B2bm1YLWhLbGJ30gF6QVVfeXFMT3JkS0NYM1g5UnQtekh2dUVGTkhaY01JN2JZbU9wUVlKN2pIN2xoUGdKclNLOEl2Tzg2Rml5NG5MdzFoWThVckJqOGVMS1NnZ3JwT2JqS09TTmdOemxzMGltUkJDRzBJUmloNkFPdVZMRFFrWlJ4eUFHVXc?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Reino Unido prohibirá el acceso a redes sociales a menores de 16 años a partir de mayo de 2027 - RTVE.es",
-      "summary": "Reino Unido prevé prohibir el acceso a las redes sociales a los menores de 16 años a partir de mayo de 2027.",
-      "source": "RTVE.es",
-      "publishedAt": "2026-12-08T05:45+01:00",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTEl2bm82dGgyNHhHeUYwVWFKQ2NyZmQ5UnNoMUlaT2oyU3F5UUtEaE1DdnUzWmlxcElxXzZORkRNT2FvV0hQWEV0WWJjSTI0OFAxWnplWDRMX0RyR3JLSk5JckVFdlRzWnFBdnRpYl9LWWM2dmFHMjhMTlZTZVhZZkFwcVAtQmxQYkhJV3ZSc2tJVzhSejVYZm8yMHVpVTR2NUZUVDhDS2ZsRlltU1kxY3pDd0ZDWW50dW5XMQ?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Siria celebra dos años sin Al Asad entre injerencias, conflictos internos y hambre - La Voz de Galicia",
-      "summary": "Dos años después de la caída de Al Asad, Siria sigue afrontando conflictos internos, injerencias y hambre.",
-      "source": "La Voz de Galicia",
-      "publishedAt": "2026-12-08T05:01+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMWp5LWtOYUJBUV9QVzZseVhmNEVZbFhxdG1ISVQxMlBkMlQyWlRzZnFBbE14QThBSGJMZmUza0Z4UmpBSVcxV2NxU3ZVX0RabHZJSnREM2ZidUhPaGs0Q0xvM19BWEVwclZJdzBPUzREdkJHa0JoOEdYODdMRmREWHdkXzg1Q01xczlGZy1pRERMdGpRVHVqcWVwRGx3bkxWZkVvVXVSM1AxTHdaMXozLUhTVWlZaWlHemxJZ1FEbF9rb0ZRSXlHM09UUHgzelp6S0sxU29ycWFTSmxWRVltaUN5OXR2eWxR?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Chavismo y oposición aprueban que el Banco Central disponga del oro retenido en Inglaterra - SWI swissinfo.ch",
-      "summary": "Chavismo y oposición han aprobado que el Banco Central de Venezuela pueda disponer del oro retenido en Inglaterra.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-08T03:34+01:00",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVmFpTTU5ZUc1RHg3Ty1Lbm1RdVRETGx3cTRfaUluZGZwa29YTkR6RDRfZVhlalpsQ0dJQ1NhdThuTEdnMWduTHZycVVMUG9TV1Jfa3dBMmpRdi1Hb0FBQnFyTVRydkZ0YkR0MlFXM2pueXJ6UVh0SGx1MloyTWpxYXMxRHgybFZzV0J4cjl0NW02NV9vSnVUYTc1cUZtNjJFVDJwYlFxNzNrZm1QV2F4QlZyQXJFOS1TOGhuZ0xzZHI4Wll2VTRMTUcxaXpRZw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Trump amenaza con reducción de tropas y de ayuda a Ucrania si hay cierre del gobierno - DW.com",
-      "summary": "Trump ha amenazado con reducir la presencia militar estadounidense y la ayuda a Ucrania si se produce un cierre del Gobierno de Estados Unidos.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-08T01:16+01:00",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXV6RDhzZ2h6RG5wVm9pYURzWkwxRlQ2TTd1aXo5bnZTR2FjaW5MYndDb1BFZlMyZi1PdExFQ1hpNTdISzVabW94ZVR0SmJuQVBaWmZ3d2VxVENrVVFkbkV0by1RaTFid3AtUGNSbE9uVEVtRmZ4bkY5MktiRW5uanVDWGgwTFdsTmFMRlR2UXU2UXB3SzhRZFpremvSAZwBQVVfeXFMTUh6elJhQWFZc2htMENNRWZ6T3NqNGxaeWdybHlrQk1HT3pZNEt0NDNKQWhUWGh5MEZzUkI1RXNXR0FNWUdpZFJkb1pUMnRNTmJocGV5SlBZREhUTkJCV0Z3VGQ0dFFvb0VQcUE4WVZBMVZDVEFLdmFaMXc3ek5JQUZkdUY0bGV5dnRQSVRwT2Rmc3lGS1dmdFJCcTUx?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "EE.UU. acusa a Rusia y China en la ONU de ocultar sus incumplimientos de las sanciones a Irán - RTVE.es",
-      "summary": "Estados Unidos ha acusado ante la ONU a Rusia y China de ocultar incumplimientos de las sanciones contra Irán.",
-      "source": "RTVE.es",
-      "publishedAt": "2026-12-08T01:02+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3pwc2xjTU5FUGQ1b1N1RUc2R3FJZUNlOW50dnppdl9lbWNGRFBVdzhGbnhtSjFKamJzN1dDdGZaOWFyeVU0aEgxQ0lsaGxybjdtZDg1Wk9yenl1V2ZMWk50MHZWc2JhOFFKZnZwRG9uNEdNQXpRUFB5bnZhVjVSSkN4OVRtWDJ4Smd4SmJUQ21DMGpmN2tiRGkwSEViODJmT0djMV9yM011RFZMa0pZSmtVTnpqRl94M2c?oc=5"
+      "publishedAt": "2026-12-09T02:26+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/09/6b18abcdfc6c8303798b4589.html"
     },
     {
       "section": "España",
-      "title": "Las dos vías de entrada laboral de inmigrantes que quiere cerrar Vox aportan casi 900.000 cotizantes a la Seguridad Social",
-      "summary": "Las vías de acceso laboral para inmigrantes que Vox propone cerrar aportan casi 900.000 cotizantes a la Seguridad Social. El partido defiende suprimir el arraigo y prohibir las regularizaciones masivas.",
+      "title": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'",
+      "summary": "Según la información publicada, la UCO vincula sus pesquisas sobre presuntas maniobras de influencia a la presencia de Sánchez en el PSOE y el Gobierno. El fragmento menciona el acceso de otras personas a cargos relevantes.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-08T01:07+01:00",
-      "url": "https://www.elmundo.es/economia/2026/12/08/6b12ac1ee4d4d8e4358b4582.html"
-    },
-    {
-      "section": "Mundo",
-      "title": "Por qué se reinició la búsqueda del vuelo MH370 más de una década después de que desapareciera - BBC",
-      "summary": "Se ha reanudado la búsqueda del vuelo MH370 de Malaysia Airlines, desaparecido hace más de una década.",
-      "source": "BBC",
-      "publishedAt": "2026-12-07T23:22+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZNGxRSW9paGlIYlZJRVBmQUR4R0x0TFFYNHBaX3Y2M1FsbnJiZlRDR2p2emJPVmJZYjVPOFZ5b2RkYVRFU3Myd1RmN3I3MlFnUm9vd3BOSE1NQThU0gFiQVVfeXFMT2stWk1QemtLRFp4cjQ5R2xXSTl3LV9rNTJRR1c5YTRYd2V1anV6dk1PUTR0UV9IeDFqaXk4REIxLUJYanZaZEhDNzF5UVNZb1JnYlFqeFlJemI3UjZGU0VBSGc?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Gobierno de Lula anuncia nuevo paquete de recortes e impuestos a la banca y \"big techs\" - DW.com",
-      "summary": "El Gobierno de Lula ha anunciado en Brasil un paquete de recortes y nuevos impuestos a la banca y a las grandes tecnológicas.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-07T22:27+01:00",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG1tVWt2WUNGajNjbHFsdnZ6RlM2bDVnaFRXOEJzUDI0WVNuM252Qktla3RxcFE5Tkl5SWdwOWIxNG5CMFB1eVFxWWtsMm9vaHR5MlBtTS1JQnlrc1J6RnFWOHpTajNWSjJDaWpqSURka29yWmFRbG54MmRtRWZLRkJ2VXNqNS13dzg3U0Zn0gGOAUFVX3lxTE5mV3JZTmFhZEFmUEd3NF9hWG5wS2VpN1o0MnRwLUphbzRCS2NQSEJfMGJObWFWeHFUMVdnVWI2Uzd3ZnBveGlleUtTSmo1cHFnbFVtMjI5eEtWRkNSamhaLVp1TDVFeTZCYUdxMnR3bjJTN2p4akFnMnBLaWx4enBhWG1BYUJKaWczZXVYQkE?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Las lluvias inundan los refugios de desplazados en Gaza: \"Esto no es vida\" - ABC",
-      "summary": "Las lluvias han inundado refugios de personas desplazadas en Gaza y han dañado tiendas de campaña.",
-      "source": "ABC",
-      "publishedAt": "2026-12-07T22:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVkpfMjl3N2E4MG1GSXg5bk5QV1RrZXpqRklHX181NFUwWDBGOEJJZFp4TEFwYk16blp1TFpWc2I5RFdJekdZRVlCVXl3blQwalRuYVhFeEJET3FPb043YkNqS3NOYVNwODJ4clV0bkhjTFpKbFNyN0FFUVUyZlItaExRMS1MZE1oTF85SkR1SDhnaXhJNDNYekZfb9IBoAFBVV95cUxOZVphUkFuTldrTFJmMlcxSGNZY2FGZjN6MmUzYmthLWdMYmc4RVR5Mk04SXh0Z29KY0tzejhjR0gtclNJdXhFQ1RMMS15ZE5rTWlrUm9QVV9xUlFyWC1Qa3hwQzQ2MWxxdkgxWnBvTnI0RnNzdFJDdEdrLXJ2ekdOeV91V0h0VFZ6c0Y4anlqVk00R2ZIb3JRUXlrTUs4Qmda?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "La ONU pide 37.000 millones de dólares para responder a las crisis humanitarias en 2027 - UN News",
-      "summary": "La ONU solicita 37.000 millones de dólares para responder a las crisis humanitarias en 2027.",
-      "source": "UN News",
-      "publishedAt": "2026-12-07T19:09+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOeXVPQndUY2wydFVlYXh3WDkzU1VpYWpZa2hNdFpwMHoxZkVxTXpYS0MzMm4tS2M3cE9JVlBLT3ltNGdCUGdGdjUxYTNQY29iWXBydldxOA?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Un buque cisterna alcanzado por un proyectil en estrecho de Ormuz, el segundo en 24 horas - SWI swissinfo.ch",
-      "summary": "Un segundo buque cisterna en 24 horas ha sido alcanzado por un proyectil en el estrecho de Ormuz.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-07T17:05+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM3B6YTBreEF5T05UM3N0bkZMajdENXNwT2VnazdmRVgtU0swRFMzbkxJV2dOaXl4UmFDT2tWekgzU04tTnctdl9fQllOZkNHT2d1VmtleWs2dmFGNFpFM3FoNzEtVnFfX0tGbFZPaGRXaXZMUXh3S2EtZUJwQ1g0YzJNOGhqZmFkeDFucWdvNmhNblE0UVF4R1N4NlRNUzNmdGtMTFA4Szg1dk1ob3BodkJWeE5iRzZwcGNHM2JUNHZCN0FsUEFrNw?oc=5"
+      "publishedAt": "2026-12-09T01:02+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html"
     },
     {
       "section": "España",
-      "title": "Una puñalada mortal acaba con la vida de José Vicente cuando defendía a una chica de una agresión sexual en Valencia",
-      "summary": "Un hombre murió apuñalado en Valencia cuando, junto a otras dos personas, intentaba retener a tres jóvenes tras una agresión sexual hasta la llegada de la Policía.",
+      "title": "Las ocho brechas en las normas antipantallas del PP: en Galicia se prohíben las tabletas en las aulas hasta los 10 años mientras en Madrid es hasta los 12 años",
+      "summary": "Las normas autonómicas sobre pantallas en las aulas fijan límites distintos: Galicia prohíbe las tabletas hasta los 10 años y Madrid hasta los 12. Murcia limita el uso de IA hasta los 14 años.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-07T18:50+01:00",
-      "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/07/6b16eb01e4d4d8e8178b4595.html"
+      "publishedAt": "2026-12-09T00:57+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/09/6b129d2121efa074378b45b1.html"
     },
     {
       "section": "España",
-      "title": "PP y Vox impulsarán una Comisión de Investigación sobre las garantías del sistema electoral ante las \"irregularidades\" de la victoria del PSOE en Melilla - El Mundo",
-      "summary": "PP y Vox impulsarán una comisión de investigación sobre las garantías del sistema electoral por las supuestas irregularidades que denuncian en la victoria del PSOE en Melilla.",
+      "title": "Los accionistas ven \"problemático\" el sueldo de los primeros ejecutivos del Ibex que ascendió a 6,2 millones de euros de media en 2025",
+      "summary": "La remuneración media de los primeros ejecutivos del Ibex alcanzó los 6,2 millones de euros en 2025, una cifra que algunos accionistas consideran problemática. El artículo señala también carencias de preparación ante la IA en parte de los consejos.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-07T13:42+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zWXNBWW1VeEpueUxUbDBpbGxfWE9SVkxBZXBzSUpCUVdXSE9RTVFTQzRPZS1LOHEwb1NnZU5nanV1Rl9IZGlEbmFTYVI4cW1fVXkzX0NneV92czRQNFZNWlJOd3lRTGI0QmNlN0xfRTJoS3pRTDNrWXdn0gF6QVVfeXFMUFI5OTFQOGNPQ3huRkI4MVZaQlVhQlMwX0stSEJuV0JwNWk5czdTRWg3RWJWX1J2TXc3dVNKMndCdzJKeDBNWG5yMEN1Y0hSaWx3ZEJ5clUzUGZXWmt0WGx2c3QyLTh6aEVpMDJiVm45bTdZd2VveXZNcmc?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo - El Mundo",
-      "summary": "Fernando Grande-Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-07T15:49+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wWEFjLVozMnRncXZ3Q2g4eFFCR2x2dGwxQTVZSExRaEExN0g4VndpcDduQUNyT3kwRmhlWWtGX1p0eUo4eWxJMjV4MXEtT2RvR09oYjdQRjVoZG94X1lFaFQ2eHVBdFd4OXU0cjZrSjF2Y2NVVDhaMmtR0gF6QVVfeXFMT1Y2OUZWcUduQTd5LXBUMHFnRGp0SWVwVXc4Y0dyREE3N3VtYW1nNkpzY3RMaU1PYWpZLUprbGFBSlFSazg3STNScFJQbG5Ja2NlN2NSOHh5MXVHdmFzLVplSzFYSUxnNVlBc2xUMy1JYlQ5ZlJVN01odEE?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "El año de récord del cine español con 131 millones de taquilla y 20 millones de espectadores: \"Hubo años que solo se hablaba mal de nosotros, pero ahora somos un motivo de orgullo\"",
-      "summary": "El cine español ha alcanzado 131 millones de euros de recaudación y 20 millones de espectadores, cifras que no lograba desde 2014.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-07T22:30+01:00",
-      "url": "https://www.elmundo.es/cultura/cine/2026/12/07/6b12bec6e85ece91508b45cc.html"
+      "publishedAt": "2026-12-09T00:53+01:00",
+      "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/09/6b12a3c9e85ececa498b4574.html"
     },
     {
       "section": "Mundo",
-      "title": "Los restos de 6 indígenas devueltos por Francia a Sudamérica que rememoran la infame historia de los zoológicos humanos en Europa - BBC",
-      "summary": "Francia ha devuelto a Sudamérica los restos de seis indígenas, en un caso que recuerda la exhibición de personas en los llamados zoológicos humanos europeos.",
-      "source": "BBC",
-      "publishedAt": "2026-12-07T18:42+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RSlZRNVlVTHB4VE9xSmtxMUs1Ny15Q0ZiRHNILW41R0wtTGxwam9iX0lIYVNzbDFKc3U3b2xqbVVHX2JxRkJKUGpOVG5sbjkzVVBib0t2SXNUa0Mt0gFiQVVfeXFMTWhsRzZuVHBuazE4N29KNF9OaFoyVVJyYTVDdFh2NG5lZ2dIa25naURMQl8zT3V1R1F4NmpTVzZ2OGRkbUxXNnlRQXNtX0VIUERWU05NOVJlVlJfZS1UbVIxY1E?oc=5"
+      "title": "Warsh pone a prueba la paciencia de Trump con una inminente subida de tipos",
+      "summary": "Una inminente subida de tipos atribuida a Warsh pone a prueba su relación con Trump, que vuelve a pedir a la Reserva Federal una política monetaria más flexible.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-09T00:53+01:00",
+      "url": "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html"
+    },
+    {
+      "section": "España",
+      "title": "Moncloa se planta ante las exigencias \"ilegales\" del PP: \"El traspaso de poderes se hará después de la investidura\"",
+      "summary": "Moncloa sostiene que el traspaso de poderes se hará después de la investidura y rechaza las exigencias previas del PP. También promete facilitar a Feijóo información cuando corresponda.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-08T22:39+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/08/6b185b81e9cf4a7c688b457c.html"
+    },
+    {
+      "section": "España",
+      "title": "El consumo cae un 3% a las puertas de la Navidad tras un año sostenido por el ahorro y los préstamos",
+      "summary": "El consumo cae un 3% antes de Navidad. Según BBVA Research, la pérdida de poder adquisitivo frena el gasto en 17 de las 19 comunidades, mientras la cesta navideña registra su mayor subida desde 2018.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-08T22:39+01:00",
+      "url": "https://www.elmundo.es/economia/2026/12/08/6b17017721efa0026f8b4589.html"
+    },
+    {
+      "section": "Mundo",
+      "title": "Viaje al corazón del rearme de Japón: la isla donde se prepara la próxima guerra del Pacífico",
+      "summary": "Japón acelera su mayor rearme desde la Segunda Guerra Mundial. En Okinawa, la población teme que la isla vuelva a convertirse en escenario de guerra ante las tensiones con China y la posibilidad de una invasión de Taiwán.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-08T22:39+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/08/6b1147c5e4d4d887668b45a6.html"
+    },
+    {
+      "section": "España",
+      "title": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual",
+      "summary": "Un juez decreta prisión sin fianza para tres detenidos por la muerte de un hombre en Valencia cuando intentaba defender a una joven de una agresión sexual. Están investigados por delitos que incluyen homicidio o asesinato y agresión sexual.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-08T21:16+01:00",
+      "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html"
+    },
+    {
+      "section": "España",
+      "title": "Nieblas densas y temperaturas de hasta -6ºC ponen este miércoles en aviso a ocho comunidades - El Mundo",
+      "summary": "Ocho comunidades están en aviso este miércoles por nieblas densas y temperaturas que pueden bajar hasta los seis grados bajo cero.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-08T16:52+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IRjVaSTlJOVVvSktGdVIxRUZHY0N5Mmdpc1dTMndvajcxV3dwNVVBMW1GN1ZPQ1NNVXNSc2NSNkxaMW1CMUpyMFVjQXlSUlhmQUNPMFpBdFJjdGNVVDVHMjlfMHFWNU1hSkl1c2EwUUtmUjRUZFNjV2VB0gF6QVVfeXFMTjc3ZGVHM0k0NjJNZWIwcDJncmlJejhmTlF0TWdDOHNRa3FBbUpGVkhOenJqdFNXcTF4VXJFX29GVnRpWTBndGNPbGF5VnZabEtyQnExLUFHcTllYzBaRGZaY1FVcHZfN2xsLUlRaVgwNzJEVHZ4b3N1c2c?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Microsoft alerta de que la IA está \"escapándose del control humano\" y pide más regulación",
+      "summary": "El presidente de Microsoft, Brad Smith, pide más regulación de la IA y advierte de que algunos agentes empiezan a comunicarse mediante señales que las personas no pueden leer directamente.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-08T23:19+01:00",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/08/6b18821721efa08c278b4576.html"
+    },
+    {
+      "section": "España",
+      "title": "De Arganzuela a Barajas: Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre",
+      "summary": "Madrid saca al mercado 12 parcelas en desuso, con una superficie total de 8.000 metros cuadrados, para construir 240 viviendas de uso residencial libre.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-09T00:06+01:00",
+      "url": "https://www.elmundo.es/madrid/2026/12/09/6b17ca34fc6c830c148b4582.html"
     }
   ]
 }
