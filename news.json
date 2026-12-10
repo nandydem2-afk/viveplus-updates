@@ -1,104 +1,152 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T06:30+01:00",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
-      "section": "Mundo",
-      "title": "Clamor por la liberación de los 6 sindicalistas secuestrados por encapuchados mientras permanecían en huelga laboral",
-      "summary": "Familiares de seis sindicalistas secuestrados por encapuchados durante una huelga reclaman una prueba de que siguen con vida y exigen explicaciones a Delcy Rodríguez.",
+      "section": "Cádiz",
+      "title": "El Partido Popular Europeo logra con la extrema derecha en la Eurocámara aplazar sin fecha la ratificación del acuerdo sobre Gibraltar - El Mundo",
+      "summary": "El Partido Popular Europeo y la extrema derecha han logrado aplazar sin fecha la ratificación del acuerdo sobre Gibraltar en la Eurocámara.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-09T02:26+01:00",
-      "url": "https://www.elmundo.es/internacional/2026/12/09/6b18abcdfc6c8303798b4589.html"
+      "publishedAt": "2026-12-09T20:33+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41T2lxdlFVYWRWWVpuaGFXNzdxZm5TTl9xRkNTU2dRU2ZkQkZ3eFhBSmdDZU01SHU1RlBQTXFUSTBTM3BiOXhONjk2MGEwOWk4MS15bkQ5Nk4tUU9uSjV1QjUtRFR4S2d4Z082LWZRc3N3c3NNczh0NDln0gF6QVVfeXFMTjBpN2gteWhnT0s4djZYRC1NbUYwMXhJNjRwcm1FbFBqYjVjRGtsa1dwQXRhUGhkanZLV3ZjTllRYlIzbkI1WjFNeUF4TUduOWQwRGYyU1U3YmVOS20xNzVFYTJ4VmExT0ZuTENkaU5LM2RFX1A5bk5DbEE?oc=5"
+    },
+    {
+      "section": "Cádiz",
+      "title": "Cristina Navarro, la sumiller de 'Aponiente' premiada por Michelin: \"En cinco minutos tengo que saber qué vino vas a beber\" - Diario de Cádiz",
+      "summary": "Cristina Navarro, sumiller de Aponiente, ha recibido un premio de Michelin por su trabajo.",
+      "source": "Diario de Cádiz",
+      "publishedAt": "2026-12-10T01:36+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVUh4TjRUQW51ZU9sQ1E1WHZfQl9RMk9GYVZWMGotbnJOdFJ2bFd3YTJmMnZkUDVhR3N6NG0zMVVPWWEzTEpVQk5QZ3NCcnVyWVluYzVuSWk1Yi1YM2RzRVgybDNqaC1saTk5amVNN3FXS2M3SW1uN0xoMTZnQjg3NEFZbjNQNFBBRWhzQVpfVWRMdi1ZUHZrUWQwTWNWZzdfWkI0UVl3NNIBrAFBVV95cUxPdEpMQm9DVGFZb3JOYTY3QV8wNWdlcDdiNkc1NnJ1X3lmU08xRGVGdzQzb0RZdlRvNWllVmFUUEI2UC1XbWIxblB4R1Q0cGxSOVRiSDdOa25ibnBCMU9JUXRLYlJXeFN5ZjRpZERaZGl2dW12MG5lSXlzcXJuRzNHUEJzc3BWTUFENm9EdjR3cGhaVlFYR0lObVhtcjBnOGFRMGNNSHBNaS1MLTJB?oc=5"
     },
     {
       "section": "España",
-      "title": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'",
-      "summary": "Según la información publicada, la UCO vincula sus pesquisas sobre presuntas maniobras de influencia a la presencia de Sánchez en el PSOE y el Gobierno. El fragmento menciona el acceso de otras personas a cargos relevantes.",
+      "title": "España se aleja de converger con la UE en renta real per cápita tras una década perdida: la distancia es mayor ahora que en 2016",
+      "summary": "La renta real por habitante de España se sitúa más lejos de la media de la UE que hace diez años: la distancia ha pasado de 4.900 a 6.000, según datos de Eurostat citados por el diario.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-09T01:02+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html"
+      "publishedAt": "2026-12-10T01:19+01:00",
+      "url": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html"
     },
     {
       "section": "España",
-      "title": "Las ocho brechas en las normas antipantallas del PP: en Galicia se prohíben las tabletas en las aulas hasta los 10 años mientras en Madrid es hasta los 12 años",
-      "summary": "Las normas autonómicas sobre pantallas en las aulas fijan límites distintos: Galicia prohíbe las tabletas hasta los 10 años y Madrid hasta los 12. Murcia limita el uso de IA hasta los 14 años.",
+      "title": "Las 'cloacas' del PSOE ya son una causa \"independiente\": 15 imputados en la órbita de Ferraz y la sospecha de \"cómo se financiaba\"",
+      "summary": "El juez Pedraz ha separado del caso Sepi una investigación con 15 imputados en el entorno de Ferraz al considerar que los hechos tienen autonomía propia. La causa incluye sospechas sobre la financiación.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-09T00:57+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/09/6b129d2121efa074378b45b1.html"
+      "publishedAt": "2026-12-09T22:46+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/09/6b19a1a421efa020468b4579.html"
     },
     {
       "section": "España",
-      "title": "Los accionistas ven \"problemático\" el sueldo de los primeros ejecutivos del Ibex que ascendió a 6,2 millones de euros de media en 2025",
-      "summary": "La remuneración media de los primeros ejecutivos del Ibex alcanzó los 6,2 millones de euros en 2025, una cifra que algunos accionistas consideran problemática. El artículo señala también carencias de preparación ante la IA en parte de los consejos.",
+      "title": "48 horas para el regreso de Puigdemont a España: plante de Orriols y el PSC, foto con Junqueras y escolta de los Mossos",
+      "summary": "Puigdemont prepara su regreso a España con visitas previstas a Amer, Sant Julià de Ramis y Girona, acompañado por una escolta de los Mossos.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-09T00:53+01:00",
-      "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/09/6b12a3c9e85ececa498b4574.html"
-    },
-    {
-      "section": "Mundo",
-      "title": "Warsh pone a prueba la paciencia de Trump con una inminente subida de tipos",
-      "summary": "Una inminente subida de tipos atribuida a Warsh pone a prueba su relación con Trump, que vuelve a pedir a la Reserva Federal una política monetaria más flexible.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-09T00:53+01:00",
-      "url": "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html"
+      "publishedAt": "2026-12-10T01:19+01:00",
+      "url": "https://www.elmundo.es/cataluna/2026/12/10/6b19b812e9cf4a91588b45c4.html"
     },
     {
       "section": "España",
-      "title": "Moncloa se planta ante las exigencias \"ilegales\" del PP: \"El traspaso de poderes se hará después de la investidura\"",
-      "summary": "Moncloa sostiene que el traspaso de poderes se hará después de la investidura y rechaza las exigencias previas del PP. También promete facilitar a Feijóo información cuando corresponda.",
+      "title": "Compromís debilita más al Frente Amplio y duda entre Adelante Andalucía, BNG y el Grupo Mixto - El Mundo",
+      "summary": "Compromís se plantea si integrarse con Adelante Andalucía, el BNG o el Grupo Mixto, en un movimiento que añade incertidumbre al Frente Amplio.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-08T22:39+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/08/6b185b81e9cf4a7c688b457c.html"
+      "publishedAt": "2026-12-10T00:01+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UaldybFBKR0lSazhnQXRONk15TldnNFJIb0lwZFQyVGxJVENjLWcwVkY2ZDFDNWZVQXduYlY5R2RDdFpvV1ZkaHNBOUNqTXB4MFQyUkd4ejBOZkZPcDhFbTJaYUxFMGEzdDRQT2NRYUhOWnU1SzE1SHN30gF6QVVfeXFMUEphWHRNZVdvYWYtREVKRjB6RFA0ZTJJb09tV2dIRGdOY19aM3FqeUxvYzBWc29RT3cwUVh3aFoyc3luM2syejJIaXRMWEVDS1ZXUm1HSDBVWEtnNTFRTk85LVBfRlcxXy1TR1BMR0VZa2JxQmVmTzdDUmc?oc=5"
     },
     {
       "section": "España",
-      "title": "El consumo cae un 3% a las puertas de la Navidad tras un año sostenido por el ahorro y los préstamos",
-      "summary": "El consumo cae un 3% antes de Navidad. Según BBVA Research, la pérdida de poder adquisitivo frena el gasto en 17 de las 19 comunidades, mientras la cesta navideña registra su mayor subida desde 2018.",
+      "title": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda - El Mundo",
+      "summary": "El ministro Ernest Urtasun renuncia a su escaño de diputado y afirma que quiere dejar el liderazgo de la nueva etapa de la izquierda a otras personas.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-08T22:39+01:00",
-      "url": "https://www.elmundo.es/economia/2026/12/08/6b17017721efa0026f8b4589.html"
-    },
-    {
-      "section": "Mundo",
-      "title": "Viaje al corazón del rearme de Japón: la isla donde se prepara la próxima guerra del Pacífico",
-      "summary": "Japón acelera su mayor rearme desde la Segunda Guerra Mundial. En Okinawa, la población teme que la isla vuelva a convertirse en escenario de guerra ante las tensiones con China y la posibilidad de una invasión de Taiwán.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-08T22:39+01:00",
-      "url": "https://www.elmundo.es/internacional/2026/12/08/6b1147c5e4d4d887668b45a6.html"
+      "publishedAt": "2026-12-09T19:34+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51MkJtWlBiOE56VmhjeWw2VGlUdElNanNHT0FRRWZrbElMRERNZjJqX2UtbTlzX3lZTGlBdlRONWtPcFRIdkdncXMyTjFfOXVJOHpfNTVEeE1SRnFwMU0wS0dXU1lkeTNGUWlOQjV4YlhhdXVJdHNRZGNB0gF6QVVfeXFMT1d1TW90THdSUkZMTmUzSDVSa3NKYkdjczJFWXZ2U2hENjZ2ZnpnaFdpaENnblZCanBOWTBVcWRES2YxSGxUQ3RjTWlvWm1Sb2xPeFJEeVdiSFFCV1NPUUx1U0trNmNxRlJEU0VEUG1kYi1MZ1FXcUZXOHc?oc=5"
     },
     {
       "section": "España",
-      "title": "Prisión sin fianza para los tres detenidos por la muerte de José Vicente en Valencia al intentar defender a una joven de una agresión sexual",
-      "summary": "Un juez decreta prisión sin fianza para tres detenidos por la muerte de un hombre en Valencia cuando intentaba defender a una joven de una agresión sexual. Están investigados por delitos que incluyen homicidio o asesinato y agresión sexual.",
+      "title": "La juez Beatriz Biedma denuncia amenazas de muerte: \"Qué pena que no te hayan matado, tendrían que matar a tus hijos delante tuya\"",
+      "summary": "La jueza Beatriz Biedma ha denunciado amenazas de muerte ante la Policía. Según la información publicada, el Ministerio del Interior le había retirado la escolta oficial.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-08T21:16+01:00",
-      "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/08/6b18624ae85eceaf368b4584.html"
+      "publishedAt": "2026-12-09T22:58+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/09/6b19c2bcfdddffbd2e8b4594.html"
     },
     {
       "section": "España",
-      "title": "Nieblas densas y temperaturas de hasta -6ºC ponen este miércoles en aviso a ocho comunidades - El Mundo",
-      "summary": "Ocho comunidades están en aviso este miércoles por nieblas densas y temperaturas que pueden bajar hasta los seis grados bajo cero.",
+      "title": "Vox redobla su ofensiva contra el voto del exterior y frena las credenciales a los diputados con un recurso a la JEC",
+      "summary": "Vox ha recurrido ante la Junta Electoral Central por el voto del exterior, lo que frena las credenciales de los diputados. La Junta se prepara para rechazar las quejas la próxima semana.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-08T16:52+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IRjVaSTlJOVVvSktGdVIxRUZHY0N5Mmdpc1dTMndvajcxV3dwNVVBMW1GN1ZPQ1NNVXNSc2NSNkxaMW1CMUpyMFVjQXlSUlhmQUNPMFpBdFJjdGNVVDVHMjlfMHFWNU1hSkl1c2EwUUtmUjRUZFNjV2VB0gF6QVVfeXFMTjc3ZGVHM0k0NjJNZWIwcDJncmlJejhmTlF0TWdDOHNRa3FBbUpGVkhOenJqdFNXcTF4VXJFX29GVnRpWTBndGNPbGF5VnZabEtyQnExLUFHcTllYzBaRGZaY1FVcHZfN2xsLUlRaVgwNzJEVHZ4b3N1c2c?oc=5"
+      "publishedAt": "2026-12-09T22:46+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/09/6b19a086fdddff040c8b45a6.html"
     },
     {
       "section": "Mundo",
-      "title": "Microsoft alerta de que la IA está \"escapándose del control humano\" y pide más regulación",
-      "summary": "El presidente de Microsoft, Brad Smith, pide más regulación de la IA y advierte de que algunos agentes empiezan a comunicarse mediante señales que las personas no pueden leer directamente.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-08T23:19+01:00",
-      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/08/6b18821721efa08c278b4576.html"
+      "title": "Australia impone a TikTok la primera multa por incumplir el veto a redes sociales para menores de 16 años - RTVE.es",
+      "summary": "Australia ha impuesto a TikTok la primera multa por incumplir su veto a las redes sociales para menores de 16 años.",
+      "source": "RTVE.es",
+      "publishedAt": "2026-12-10T05:28+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczFzNm51NTNXTVRWM2RJd2t2UmVBVjdFSk1aQlI2eTBTd0FyLXIxVW9Uc3huOVNtMFcyel9TVlpIRkpSc3lETmRzRTh6R25qY0NRcjZaZzVWQXNMUE5zU1FuREVjTTVJaUgzOUNUR2w0NDlxblFuUENRT2tCcVFoZXVWS1dwZUxybnVwclc0Z2VGRGhHUUYweU9IVzRIbVVsZVZYLQ?oc=5"
     },
     {
-      "section": "España",
-      "title": "De Arganzuela a Barajas: Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre",
-      "summary": "Madrid saca al mercado 12 parcelas en desuso, con una superficie total de 8.000 metros cuadrados, para construir 240 viviendas de uso residencial libre.",
+      "section": "Mundo",
+      "title": "La Tierra supera un nuevo umbral climático: noviembre es el primer mes 2 °C por encima de los niveles preindustriales - RTVE.es",
+      "summary": "La temperatura media mundial de noviembre superó por primera vez en 2 °C los niveles preindustriales, según la información recogida por RTVE.",
+      "source": "RTVE.es",
+      "publishedAt": "2026-12-10T04:00+01:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRVk5U2c3S3A2aE52dEtJckFPanQ5VjFKWVU5ZkVtWGx0SVFPMEdRdHF0ZFd2aTI2elg2TmVUTTRpNXREdHR6V052Z3g5WTdpSVVWdmw1Z1pzVFp5dTAzeVg2MTByYWFUaGYxcE9FcV92YzBFbHNua1RkZmRac1FBazViRTYtdE5femJKa2pZU2NKYURDazR2NEp2Q1FaNkN2ZTkyb2VxcktKSVFMN0ROUlpn?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Al menos cinco muertos en dos ataques terroristas en Colombia y De la Espriella asegura que uno iba dirigido contra él - RTVE.es",
+      "summary": "Al menos cinco personas han muerto en dos ataques en Colombia. De la Espriella asegura que uno de ellos iba dirigido contra él.",
+      "source": "RTVE.es",
+      "publishedAt": "2026-12-10T03:44+01:00",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVE9LbEZ6Mlg5TU44NFJYQXIzLVFIVmJSTXA2d2xkcXhWbzFueUttWVo2Unh2c2hFU2F5QVVPbkRoV0hMSmNoSmQ2RFU2Wml5VTZ2bWpqX0R0UDRHeGtfa1NuTHNJZHBrZmpKLW9zTE41N0k1TmN6dUdNLXV2Wk45ZFZLc0RYSmpSQnUtZ3RjR3U4bDkwSlE?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Paraguay, en estado de emergencia tras un feroz temporal que ha dejado 12 muertos: \"El panorama es desolador\"",
+      "summary": "Paraguay ha declarado el estado de emergencia tras un temporal que ha dejado 12 muertos. El presidente Pedro Alliana suspendió un viaje al Vaticano por sus efectos.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-09T00:06+01:00",
-      "url": "https://www.elmundo.es/madrid/2026/12/09/6b17ca34fc6c830c148b4582.html"
+      "publishedAt": "2026-12-10T00:32+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/10/6b19e3c9e85ece84608b45b1.html"
+    },
+    {
+      "section": "Mundo",
+      "title": "EE. UU.: fracasa una votación clave en el Senado para evitar un cierre de gobierno - France 24",
+      "summary": "Una votación clave en el Senado de Estados Unidos ha fracasado, lo que mantiene el riesgo de un cierre del Gobierno federal.",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T01:14+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVnptNDF2Y0xPS1RKUjBqRjBuczNKMXdjQkk5YUs4bUpMNWROX1FYaGRGVW9haDdUYmMyZ19tR1dxZGFrLTNXMDBCU2NlQ3R3STVtZmgwdTFPeGdJUExNVU15bmJkOEp5UzNUaFdXNWptTHBsTEF2R0Z4YkQ3UGRINmhlbFBZMERidF95a1FUS002UV91VjQ1cndlWFF2UWo1VWNfMGh5eG5HWWFFSHJvZnBWVUFUSGlRVloxTHJXZnQzMzk3MUVjb1BQWXZxcWQ1VllfMGV5Z0I?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Ocho personas mueren y 78 resultan heridas en \"ataque masivo\" de Ucrania en el sur de Rusia - DW.com",
+      "summary": "Un ataque atribuido a Ucrania en el sur de Rusia ha dejado ocho muertos y 78 heridos, según la información publicada.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-09T21:24+01:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPekhwRW1QaWZoNC1wRkpBRVN0bklxV2FqbXNoM0hGV1BESHMtN1VzenR5R0ZwSXBES1FWbUNPU1pGelpSUVFFdTJWRXJpZ2kwTU5ibHFwWXVHc0w4UVZDdS04SW1ZWlhKQTJHa2dDSW50M1d4QlBEV3lxSmswcFY5T1NfN2Q4czZ1MlV4ZUlYSFNhOUtzZmZ2d2930gGaAUFVX3lxTE5ZS3BBWHJJdmwzU1BiWjdHY0VwcTczOTdabElPZTlTX3JmTkh4d0lUanhqMzNheTFyN09Rd0lyM1FiOUtwRG5TR3JOMTJaZTFLYjVYSW00bmN2QzAzVUNNSGVqVk9Sa3FyblhSRlp3R1N4NVNlZTZpWktxeWFCbzJvc21pbUpFa1lKYk53NkVFck5FUGl5S1hGTGc?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Entre charcos y colchones empapados, el temporal golpea a los desplazados de Gaza - SWI swissinfo.ch",
+      "summary": "Un temporal ha inundado los refugios de personas desplazadas en Gaza y ha empapado sus pertenencias.",
+      "source": "SWI swissinfo.ch",
+      "publishedAt": "2026-12-09T19:30+01:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHhUZ3ZGT3p4S0FSd3hwbFhSeTJCUGlJamJmSDBENzFVRlBjVE0yM3ZmZVZtTzZhSzh6NjQyQ1U4bjBVN19JbHZqRlFvVWFRZDJEMkEtQ3VCQy1YVF9Hbm85M1pva0ppRmJKXzBXR2NIc2NTSjRCMHpEdGVBbWtvTW1oN3ZkVzhGcFlEUEJUM0hOeTdDYXFvNjdHN1ZsZHRadGtxZzd0R3pWVUx5RlFfblh0WUJmSm1BMi1jSEFB?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible - BBC",
+      "summary": "Irán ha cerrado escuelas y oficinas por un brote de gripe y la escasez de combustible.",
+      "source": "BBC",
+      "publishedAt": "2026-12-09T18:17+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mRVp0Z0JRMjBTTTZ4a0I2cm1obHVBUXM0MmpReXpVUXY4dTFBRXBpX21tWWM4SzRZNEFDaXpNcnZLUGZkWUx5OUZXMDJnYWkxeGdGQUQwZkJpX0Z20gFiQVVfeXFMTkNfVTZNSkFyd1VIVVN5TF9zLWNoRTI2YmFwekstNmtOLS0zaFN0YXdyekZDUGZYdEk5VmlMZHpSRENBRXBQblktdlozYTBRNFBMaHdlWHBGUGY2ZS03bExRT1E?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "El partido ultraortodoxo alcanza un acuerdo de coalición con Eisenkot - Euronews.com",
+      "summary": "Un partido ultraortodoxo israelí ha alcanzado un acuerdo de coalición con Eisenkot.",
+      "source": "Euronews.com",
+      "publishedAt": "2026-12-09T17:47+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ1dHaVFCTVVhY1Vfcl9tY25PbXNFSW44Vm5Ea09WbTJsNHlLM2FLUDJNck9pYlRFcC1YTGRQTDdoMUFfOVo5d281cmxtV2V1UEUwSUZ3OFg3b2VPdDBHMWJ3ZTdtRmJLRWxVemlyYzlhZ0x1cWxMN0l1WWVCeEE4VURhSE5iMFc4RG5tbHpYU0RQME1vNllSQjRHbm1tSlVtWGZrazIxQ3pjbkJoTS1zQkM2WUVCYTFKZncw?oc=5"
     }
   ]
 }
