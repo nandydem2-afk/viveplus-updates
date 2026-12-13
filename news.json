@@ -1,168 +1,168 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T06:30+01:00",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
       "section": "Cádiz",
-      "title": "Al gobierno de San Fernando no le preocupa perder población: \"No queremos más ladrillazo, nuestro objetivo siempre ha sido dejar de ser una ciudad dormitorio\" - Diario de Cádiz",
-      "summary": "El gobierno de San Fernando resta importancia a la pérdida de población y afirma que su prioridad es dejar de ser una ciudad dormitorio sin recurrir a más construcción.",
+      "title": "La coleccionista de Nancys y el asombroso museo que ha abierto en San Fernando - Diario de Cádiz",
+      "summary": "Una coleccionista de muñecas Nancy ha abierto un museo en San Fernando.",
       "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-12T06:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUzdMdVgwLXFiT2YyTHVMMUI3aC1VSmRqb00tUGFJVWFJSVlBOUJUODZESXlxdDhHMzhaYWtHS2QtZUF0WTZnemRDd2d3aEg2eDRKWjdWMG45WW11Vzk5ajNHczFfS2VIOGhWa2otN1R3TDdiT2FVN3ltMm5pZ0lsTjRBYzdfaWxfMHpTeUhHNktIOVFqSkg5T2dzNkRBVEhJZ1B5S1V0TkliV2tFN2J5S2RjYUJVMTkydkQySkx5Umlpb1dv0gHKAUFVX3lxTFBLdGJQRGpDdk1fNTBub0Q2VU9pd1AwVV93bjRCenZZZWRtdVBRdUVXLWozc0g2VDRBdzctOThRVnp2QjBRMXJKdEROODQtbkxuakV3N21ka0dKUl80d3FzUnludWwyRnFWLXhuOXh4cDhjdEYyM3pHWkw1OGl0NkhBdTVKT083eUlNTmM4OVRTRlhXdWVnRGJlTkNsMVdsWVFhaHZiRTlUcEtIbVNUSG40aHE4VVYxRlRGWlFfQWIxUENBbDl6OFRRaEE?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "Las conversaciones entre Bruno García y Landaluce: \"Si dimites, no denuncia\" - Diario de Cádiz",
-      "summary": "Una información recoge conversaciones entre Bruno García y Landaluce sobre una posible dimisión y una denuncia. El fragmento disponible no aclara más detalles.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-11T19:01+01:00",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXJZek9iUHhYbTFfaXV1QVZWUERJSWk3Z2dYRHlGVnQ0bVpKTUlROEN2NzBOQkwzZVV4VTJWdUpwNkp3NUZSUm9WMGJyZ3p0SkpYVGFwY1Y3RENaTVgxNkJvdUJTT3I5UVJvenh6cEE3cm16YkhfejFCVW12Z2NRSS1RNi1jaElZSllMLVJKbkROMW1vMjFtYXRxSjdWU2RrazUyVk9uQUFuc2pHMWfSAbMBQVVfeXFMTjFsYUdUWXhCSmFZaVd1VnVRYlRhaDJMOTdrX1pMTEFldXVTSlVqVUliMENsX2ZrN0Vwc1Q1YTNQdXZPUnhyY2Z5UWhzYnpIaWVpeU1CeWUzdkRHeWp3d0ZRRHJpeWF1MkJ6aTRiX0l4OUxsWFM2T25FQU02XzRXTzdZOE95YVBILVU3OUxUMmZtZmdPOERQSnZ0cmljUERGb3pFeUdLTndaUzJyVmI5dHVZSHc?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "Concluyen las obras de reforma del parque de bomberos de Chiclana - Diario de Cádiz",
-      "summary": "Han concluido las obras de reforma del parque de bomberos de Chiclana.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-11T18:17+01:00",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWHV2YWt5a1Bqc2thcTBpMzZMcU8yYWlFVHVzQ3hSXzFkbXViZXlGSm41WGhwNkUxa2FZSlgyTElRYmVkQkt4dnZwOHpYVXNVcXZRVUJkNmFNM2dDSDNDVnNuZ0V4OUI5blpLWGJBZ2dYRlpoXzFqX0JrWjhzaFZzWXRyS2VaYXlBVzVLTFZibWM3SDNsMjZmdlk2SG5vVVdVSHlFTHUybEp0VkxaWFBSQlYwUXdPNVNoZ0MwbtIBwgFBVV95cUxON3NNcUh4Skt6UnR6d25HMXJDODVqRjlmMzZDRGU0SGFLUU5OYnFfMTg1Szd5bExPNWJpc0g0aE9TMFEtMkVKZU9BSENsaXVxaVF5cVZkUDU3VjBiNUJUYTlhZGRBd0NoekEtWXNIR3QtQmUtWnlaSXBzSksyN0FKcFlUUGxoT3ZDVGN5bmJiNlVoVVJ4Q29XWGstMnoyc3VGR250V3RnMnQxOFBic2hoMjQ4WVBxS29lSXdvV3BjNTY5UQ?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "La Diputación y la Junta suscriben un acuerdo de cooperación para reforzar la promoción turística de la provincia de Cádiz - Diario de Cádiz",
-      "summary": "La Diputación y la Junta han firmado un acuerdo de cooperación para reforzar la promoción turística de la provincia de Cádiz.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-11T18:42+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQejA2Rm9ETk9FMnJUWlJNZzdGQmQtNE9yN3dwcGswUEF4YU9uRzdTYzNMTVBkWlFSbU5sZ3NSTjBadWpfRTRSenZTYnIwZkxOUnBRLWYyT1EwWnNta01XYzIwVjlRaWdNS09DaTBvcnY3TWlaRDd2QlY4MkdLbWM0NXZ5UWxnMUJVWVdCNmNmVmFIVldzR0gtNklnZ0M0SEptS1JQMkZQbDlCMUZfekJSQWlpTDZYX20xeUHSAb8BQVVfeXFMTVQ3VmRZRWVtbzI2eVR5bEIySTEwOFFQQXAxcXRsNUtZRFJhWWJxUjc1dVN0RjlobU85VzY1TzdvWExQTlVmdmMxdF9CbmxUcHkyVGI5cldFYUR4QVRvY0M3MTNJa3Y3ZHR5aFp4VlBPb2dsNlpYZThFN09QVjd0MlRGWnUzbWhuVklQTzdfN3pLWHExSFVtR3ZHdDZqUFhzVW9kX01LY1F0Q2RSaXRPaEdMMFBuLVg3OVJSZnphcWc?oc=5"
+      "publishedAt": "2026-12-13T06:00+01:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdUxKLTBWbHRVUFk2Q2FwS0tVdEQ0bFkxdFhacUtsankxQnRSSVVQYmY2LXZ2dVBxX2pRVHlwVVFPNUIzYW5fSVlTS2RRdGlDQkxrLXFVcXpaVEJyQklBR2NvQzBWU2pzTHFCNDJEY2prbUFFU01yUXRyczZqOFE1Qlg0b0hnNGVjUWpjeTdhbTZONVNybWVET2VCUFRyREFEaDcyZnlmSms1RmhvZU83UmJnT0pyUdIBuwFBVV95cUxQS2h6WkhBeVhVLTNvczFyZnFRZXJEZ3lqZGotX3lPdDQxN2EtdTVFZE5sWkJxRXBpVG5RRE1uSE9lT0dsTUZpM0pPYU0wU1pKZGgxQ0xodFlEZ3phTk1VM0ZjdFBkYkczYUsxQ1lOV2h4WHF4NFpnXzg0YUU5SDBVSkozY3prdFZBeHJDZENrdW1sb1lNeHFicGQxZ25QZkg3VnoxVmNzTUFuUDNrR1BkZXZUVW9xMnFYZWU0?oc=5"
     },
     {
       "section": "Cádiz",
       "title": "Fabian Picardo se despide de Gibraltar con un baile imitando a Hugh Grant en 'Love actually'",
-      "summary": "Fabian Picardo ha anunciado que dejará el Gobierno de Gibraltar tras 15 años como ministro principal.",
+      "summary": "Fabian Picardo ha anunciado que dejará el cargo de ministro principal de Gibraltar después de 15 años al frente del Gobierno del Peñón.",
       "source": "El Mundo",
       "publishedAt": "2026-12-11T21:42+01:00",
       "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c5f2ae9cf4ab07e8b456d-video.html"
     },
     {
       "section": "España",
-      "title": "Del abastecimiento de los supermercados al reparto de comida a domicilio: las huelgas cercan el consumo en plena campaña navideña",
-      "summary": "Los sindicatos intensifican los paros en el transporte de mercancías, la logística y el reparto a domicilio durante las semanas de mayor actividad comercial navideña.",
+      "title": "El rechazo de Defensa al submarino S82 de Navantia endosa 1.000 millones extra de déficit para las primeras cuentas de Feijóo",
+      "summary": "El rechazo de Defensa al submarino S82 de Navantia añade casi 1.000 millones de euros de déficit a las primeras cuentas de Feijóo, según la información publicada.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-12T01:20+01:00",
-      "url": "https://www.elmundo.es/economia/2026/12/12/6b1bdcd3fc6c83a1688b45b3.html"
+      "publishedAt": "2026-12-13T01:18+01:00",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/13/6b1a737021efa089798b4570.html"
     },
     {
       "section": "España",
-      "title": "La fiebre de las baterías desata una carrera de 4.400 millones en España: los proyectos listos para construir duplican su precio en dos años",
-      "summary": "Los proyectos de baterías listos para construir en España han duplicado su precio en dos años, en medio de una carrera de inversión valorada en 4.400 millones de euros.",
+      "title": "Las bebidas estimulantes elevan la presión arterial en niños durante horas, aunque cumplan la normativa europea",
+      "summary": "Las bebidas estimulantes elevan durante horas la presión arterial de los niños incluso cuando cumplen la normativa europea. Especialistas piden revisar su clasificación y regular su venta.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-12T01:20+01:00",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/12/6b02c9b4e9cf4af9208b458c.html"
+      "publishedAt": "2026-12-13T01:17+01:00",
+      "url": "https://www.elmundo.es/salud/2026/12/13/6b1d8d1621efa006418b457f.html"
     },
     {
       "section": "España",
-      "title": "La Audiencia Nacional paraliza los trámites para disolver la Fundación Franco - El Mundo",
-      "summary": "La Audiencia Nacional ha paralizado los trámites para disolver la Fundación Franco.",
+      "title": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias - El Mundo",
+      "summary": "La Junta Electoral Central ha desestimado todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-11T18:08+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tQTZORDdSSy1rTFIwZjZnWGtBMGtFT0dMeG9id0hadkN1eUVnVVJyV2k0MVdwLVpmTENFYlNGNkZNb0NidnNCVURZLXNRb1RUcVVfWUk1TjNpUVVpT0lfQVlqMFBYWHFFMnp5cS1mYnlVbmVRUjN4N0lR0gF6QVVfeXFMTTI0SDlxSFVzbFFWVVVjRm53UW0tYmN2OTFZRkVVdUFkd21OazRZOGg1Rm9zXzBpU3FQYjRQMGxpMGt1Q3Y1TDNtd1ZlcnBld2RLakF5X1FUN0hFcnpfdHVnY1VRSmVqZXFROVR5QVNWSVU5WU1Wa1pzcXc?oc=5"
+      "publishedAt": "2026-12-12T16:34+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIU1FlSmg2RDNuQWRNTFRObDdTeTdLUzRWd0wxZUpCbWQtaHFwVFBUYW1lYlNLd3NHR2puWVhuVFIzYTJJcHRVMUlDQ2YwdlBodkQtYk1ScUZjSmkwT3lsNnNYa2VGWG5yV2s3dF9JU18wRkdNSnlvZG530gF6QVVfeXFMT2poSm81OXIzUFloRjUtRGo1UTE3dGV6WUJINHpITloyeGN0b05RSG5FSnBFR25nRE9Yc0s1YzJDUnE0M251ek5RaUpiOXNHUV8xdmVDbWFxX0lNdUFOeU9SeTJOM3ZpMFRnZWNfaWNjU3dxQVdkMUpWMWc?oc=5"
     },
     {
       "section": "España",
-      "title": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa se niega a cambiar su posición y pide aplazar la votación en la UE - El Mundo",
-      "summary": "Feijóo pide a Sánchez que rechace el levantamiento de las sanciones europeas a Delcy Rodríguez. Moncloa mantiene su posición y solicita aplazar la votación en la UE.",
+      "title": "Se queda tirado en la vía un tren de Cercanías en Santander con más de 230 personas, una decena niños - El Mundo",
+      "summary": "Un tren de Cercanías quedó detenido en la vía en Santander con más de 230 personas a bordo, entre ellas una decena de niños.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-11T17:42+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EUjR3ckhkZldMQjYta3FUWklhUTFwSS02VGhOTGJQUFpXd3FVMkJpTHJDazVmSDdieTdESFoyR3BNLUFYUWtacGVvTk5CbVRnX28zYmgtcTdzdWVFbTJ6WDNZYXhoY2xqZEJWTGlJalVIWGdRZ05qMFpn0gF6QVVfeXFMUHFHSnNqbmlCaC0wZXNkSEM5SFlYb3ZXRl91clBzMWlUZExXY1BucnBXaFVObm0xYkRZX2lsMm8tX1Q2RTRUUmZqZGl0cEN3MUI2QzNUVmVJMDBiRnZOUmtxd2VzTkQ1NHh1VmNaZHJfU3c3WXo0UnlvYmc?oc=5"
+      "publishedAt": "2026-12-12T18:33+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByTFRXR1FsWUp5WktQSkpaTFNqaWtIb1lpaWlsSnU0MGo3NXZoVGl1RmlpZHNYUGYtVm5teEN1N2Zmb1h2M0hfbWNET3NNSjFqM1Z4OWt3bE5sbk1PT2E4VXkyZk9mZThZUG5yYlZnYUdGNU9DZEZEOVRR0gF6QVVfeXFMTkVaR001WHpzdmptR2k5Q3RsTGMyaHQwVEZnRTBjWTBRN3JOZzNBS1FfX3F2OUJTdi1oaVhPMEZ3SlFWbm9RWUgxbFR5cG1xRE81NVlwR0VLM2NfSlhTV0lnZVBndm1UZnpVNVlna3pmWUJOVmdCbGJHcnc?oc=5"
     },
     {
       "section": "España",
-      "title": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla - El Mundo",
-      "summary": "La Junta Electoral Central ha rechazado los recursos del PP y Vox contra el resultado de la votación del 29 de noviembre en Melilla.",
+      "title": "Estados Unidos pide al futuro Gobierno español aumentar gasto militar y frenar inmigración irregular - El Mundo",
+      "summary": "Estados Unidos ha pedido al futuro Gobierno español que aumente el gasto militar y frene la inmigración irregular.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-11T15:57+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxT1lzQUFoSTR0dEU5NDJrejVveWpUNElWYmNkbVdlbktjbmdlRi1fRUQ0d3RxX0FNdHQtWFdPcTc3WEJvMm1wSmlZN2Fkd1B0ejNaYkZqYU5XZjd3Q1E3Zzd4TnIxSDhRWE5KVnRuQUxwVzB0ZlhuRWNn0gF6QVVfeXFMUEwxZThlaTdKZF9TX00za1FxRkJ1NUt3cFAzcmY0VG5CT1cteEJ2QnlWbnFDRmRTdWF2X1hzTXJJUUJzd0lJOU1IYXRvdzVzNnlWTzF1dUVKTHN6T2ZMV1M1Mjg4eHBqU0k2cU5uNXFORzh6QTd2c0lPNHc?oc=5"
+      "publishedAt": "2026-12-12T11:20+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FbVFHTE9paFc2bFpKNFNiOWRHN29FSDgwQV9vVUtIcGlNV1pFS3pHTzBwSUF4UFFrSzlPRFk4bjZpSHlkeFJUa1NoUmZhN2pHeF93eDRJc2txcnNUaE03ZV9ybjBGMFNWQVo1SWI5R3pKRWxJRFRTbVVn0gF6QVVfeXFMTV9FUU55dlh5MW5wVkVCdVhHM0ozUVVTd3Z4TFRWbE5FWDdZZmRtQWhYdHQ4WElyZDRhVy1ENDlfODJrNVNLRmdCNkphM1IyS0NzWlU0NFdfNUd6V25LaGlLUjhvbTJzY0hNbkFHMnpKQ2ZLMk5ockNzSkE?oc=5"
     },
     {
       "section": "España",
-      "title": "Marlaska rectifica y repone la escolta permanente a la juez Beatriz Biedma tras las amenazas de muerte recibidas - El Mundo",
-      "summary": "El ministro del Interior ha repuesto la escolta permanente a la jueza Beatriz Biedma después de que recibiera amenazas de muerte.",
+      "title": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
+      "summary": "El PSOE ha reservado seis millones de euros para recuperar o indemnizar a contratados que pierdan cargos públicos. El Tribunal de Cuentas considera inflada esa partida en la contabilidad del partido.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-11T16:53+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wUE9sazhSU3VVV1FxVXVmS2UwODdDd3hoYUkzbm16aGtmVk5KQXFQV01MZlBvQXhSaTNfUG1BWUIxa0xaYkF5ejFGNlRvaEREZC05Zzlac3JSdHUwRWh5ejhzaFo0SEppY1BJSkxSRXlTazFFWU9rdTBn0gF6QVVfeXFMTkZZM2I2Z2ppMjBWMG56VTVnQTZxR0REMU54R3E5bEdmTVBHWjhjejVEaFdKVGE4ZEZTNWJOSEtzeDBtQUR2WkFBVVRwSzB6RnBjQ2hCVVlySTE5cFpFeE5tX21NNHpCbHlycXNoZmRnQzZUdEJoVTU0T2c?oc=5"
+      "publishedAt": "2026-12-12T22:52+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html"
+    },
+    {
+      "section": "España",
+      "title": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
+      "summary": "Vox presiona al PP para cambiar sus alianzas europeas. La formación de Abascal y su fundación Disenso proponen una nueva mayoría con Meloni y Le Pen.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-13T01:23+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html"
     },
     {
       "section": "Mundo",
-      "title": "El Senado de EE.UU. aprueba fondos provisionales para evitar el cierre del Gobierno - RTVE.es",
-      "summary": "El Senado estadounidense ha aprobado una financiación provisional para evitar el cierre del Gobierno.",
-      "source": "RTVE.es",
-      "publishedAt": "2026-12-12T05:08+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjM0WFlmbENfcTBYRXNxY1JsZjJxekxXWE4wTnVYQTQwSkN2TmxYWmE3bW1iMmVGTjhkV1psNkFwc2F2QVhGVjFIU3ltZDUzSFNKT0FPYmRfa1ZNbnRIMzhOdmY5cjRtZHNsWERlZldncnJFUkxINjNzc0dfa0hTdzExS1RBSE1xV3l2dVVQVVhOR2VJUWg1R1BEaDV1RDJfZkdDQnZmSVJJQWUzQ3FNOUcwOGtZV3RkUW9abC1vWXdiWWc?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Lecornu sale airoso de las dos mociones de censura presentadas por la izquierda - La Voz de Galicia",
-      "summary": "El primer ministro francés, Sébastien Lecornu, ha superado dos mociones de censura presentadas por la izquierda.",
-      "source": "La Voz de Galicia",
-      "publishedAt": "2026-12-12T05:01+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd19jbTF0VWxsSWtCbVBubC12QzRJSU1Oam5yQUJkaVlqRy1nbGJBRWV4Uk94OVRFRjlvMm5CWk5Pa2dmb2tlVkxfeUdkaHBmTXNieV9iOW5md3hBRkc0VEF6NDlWN3pWRkJwT2ZweUkybjhvdVljb3RNVy1ZaFR6ZkY2Q2V3MHh0ZWZYdVA1Z0hfcDNxOXFyRV9zbjVEQm44T2xzVjRZSHdHSlFpVFpjM3BKUEt1eS16TmluV1hrWElwT3BXVXc2QmM4U1FMTGR2djZFUXpRNXNsTWRXVHUxaTdHMU5VYUVR0gGEAkFVX3lxTFB1dEhTX05mUDNjVkhPOHdLOTdGTG1tamg0UlRwcmRxY1ZUZkNjanBkQUJsbXhvbm9Md0JHMmtlTG95enJXNmtpRzNxOUItMTl4WUVhZmh2emN6SXNnc3Vwa3M0OEFPUzVYRHpLMjYwdkJ5and2QjdXU3RkOGlTNEhVbXRLekp0cERfRkZTdzcyX3FNWEJadXl1OWpDTzRxOEs5Q1VGaF9fdXVuaUJlclNBOFpqQVFIaWxUb25Ra0xQRjRBUmZ6b0dkZHg1dDBzMXVjQ2F4dnJrTUEyUHVsZGxqY28yOWFnZS04YXUzamRCd19JNUZhREotdHIyVDhEWjFTcXZB?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Dos muertos y un herido en un tiroteo en un centro islámico en Milwaukee, EE.UU. - DW.com",
-      "summary": "Un tiroteo en un centro islámico de Milwaukee, Estados Unidos, ha dejado dos muertos y un herido, según la información recogida.",
+      "title": "Hutíes afirman que atacaron Riad, un puerto y un oleoducto en Arabia Saudita - DW.com",
+      "summary": "Los hutíes afirman haber atacado Riad, un puerto y un oleoducto en Arabia Saudí. También han pedido evacuar el puerto de Yeda, al que consideran un objetivo.",
       "source": "DW.com",
-      "publishedAt": "2026-12-12T02:20+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZWFqSzZkd2dGT2lkckt1ejF3WkJiODY4aW1nRjhEelJSd3VNM2JTVVdNcUhib3VwZ2lmWkZ3RVFhSHhZT1k3RW5GdXlFNGdGRnhoMEFfa1BWZW1aOEphWWFwSWlpQXZvWlNmZE5GTGJuVXZhbGRqdGlZMmtyd2ZoTmpNdkZQRWlwTHBCQlM1MHpGcUh2a3FtQVVYSWZGYXNiSXh4SNIBpAFBVV95cUxOTjB1X01lSjZaajdHZjh3M3BBSUR3aGxYT1NfY1FqSnotNEJPVnJMYzBUTDBrWU5tMU1YUGIxMUNPcEhOdzhyZHB6VkNQaWlNYnJoZGZNMTZOakY3S1djYVlES1RWdG44SXJOZDVJcGlnWTE0aVRMc0lhSnNLQzN3WkVUeVBkRzVDOFYtXzk0OUswS1BNVFN4UnMtQUs5VHRDejdNdw?oc=5"
+      "publishedAt": "2026-12-13T02:23+01:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDRvaWxrSW12c3Rfc19kVFpTMlV2Z0ItQTNHWUxzczc4T2RuTmJ5RjduV3YteDJyRXA1WnFuNmRHNldXUWJtNV9UZHpBLUlsUHI4b1RwTGRTaDVJX1g5NjUtc3A1QTU0dG8zRXVYLXRYMktDdV9nVDNLaEd0c3hCMkJNMWRlcG15b2dXaHVqaGdNb2Y0SjUyR01tV05hNDBHUUxVR3hrNlFfV0t60gGsAUFVX3lxTE9lTFVVTDd4ZWdROE9qcXBLcXhqblFjWHljOGUxWWdKRmZzMS1Qd2tNQnhVajlXOTRCY1NsbXJacjZQVUxaQnNRS1doTE9wMGVhMVAyZFYtMVZ1RWZJNU81QVZUMHk1UGJ6QXpjOHFHQUNlT0xxazRvOHRYYXlxc3NpLUhHWUU1X1NBbDVUM0U1UmhDYmNzWTU4SERMb2ZORGp6dFdIZUk5d3B4ZDY?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "UE acuerda nuevas sanciones contra Rusia, que incluyen la prohibición de entrada a combatientes y atletas - DW.com",
-      "summary": "La UE ha acordado nuevas sanciones contra Rusia que incluyen la prohibición de entrada a combatientes y atletas.",
+      "title": "Miles de israelíes se manifiestan en Tel Aviv a favor y en contra del nuevo gobierno de Eisenkot - DW.com",
+      "summary": "Miles de israelíes se han manifestado en Tel Aviv tanto a favor como en contra del nuevo Gobierno de Eisenkot.",
       "source": "DW.com",
-      "publishedAt": "2026-12-12T00:15+01:00",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUURON1lDVXNVanM4RTNoUFR3MUVZS2JSdFNHYUxJQ0FORE1VSHpqT1hCRWliNERsNkZxVEVFSzA3N2VSNUtTc0NzRHlfcUNfNlJyYXhoekZYalJRLXFYQ3hwaXJQd19MX1pyanVvc2Q5RDU4aFV3a2lZcWt4VWlZM0lTVUxYbEVGNENFVF8xd9IBjwFBVV95cUxPOTluOTRRRTZrLUlyQl8zaXE1QnZ0YjdDRk1yc1MtNWRFalFDbkgxaXNQbU9iMHFkRS03WkRyRXB5UUxhUXo0eEptdDM5TnBwbEZZWmZsTmpsT1ZyU09hQmVocF85SF9vOVNHeXkyejRoSjF4OV9ZSlVWd3c3RC0tSFZuZmhHWHMxbFBYamFhWQ?oc=5"
+      "publishedAt": "2026-12-13T01:20+01:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGlscGdLNWxkUGh2MUlmcDdkYTB3V2JtYVkzeGFCM2FQSFU0WjdrWU5aY2NVbG5tZDZMMTRxdXN4NHB1Z1JPT0NkZG0yblBWRVRZcDJaS19PUUM0RW5xNGw3SUtTWkZHb1hZTlV5QWlBdC1mVU56QU14T09XWnFtLWJWMmgzMjY4NHJ6Umw3WFlfSjcwaVY5bWpDU1dwQdIBngFBVV95cUxPRnRqMWlXcy1CQXBVM0JwTjk2QVhxMU5UeXpDcnB6WGhZeVB3YjlkelFaV09mbTl3eW1qQkMxMkd4eU5mMzRRa21ITGFoUTZ5ZXJSSThzb3gwRzZwUzloOXIxamhuZTc1aW5mb2c1MWFreV9QaXIzbUw5OThNbTh4RktkVjlXNjhkZ21FLW44VmZwa0hIUU1JR2ZpUXhKUQ?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Ataques israelíes dejan al menos diez muertos en Gaza - DW.com",
-      "summary": "Ataques israelíes en Gaza han dejado al menos diez muertos, según la información recogida.",
+      "title": "Europa, EE.UU. y Rusia solidarizan con Serbia y ofrecen ayuda para enfrentar catástrofe - DW.com",
+      "summary": "Europa, Estados Unidos y Rusia han ofrecido ayuda a Serbia tras una catástrofe en una fábrica de armas. Las informaciones recogidas apuntan a once muertos y más de 1.600 heridos.",
       "source": "DW.com",
-      "publishedAt": "2026-12-11T23:29+01:00",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ19PeW02WC1yRGt2YURJOVJCcnhaRlV0Sm1PRUNQQWZMTFFTM01ERGV3ZTZMQXhLMnl6RjF2aEdVX1d4NzFCWDdhMElVbFk3SkJGVWEzZVlMQ1BBZ3BvQnJTdGNCZHdzaWJVSmY0ZjFKZW5DSXhzZGZOakQ4aDJoZVBaS0xwMFJYSWxjOVJKVnpDWmJKM3fSAZYBQVVfeXFMTUIyY2ZKSlFGNFhaOGxGN19yMEN5RnJYRE4xMDlkR0EtS1pza21zX2oza2dEams2WkllVzBROThhanlBR2lSN0p5UVRXSmlPdHFweFBWbmJDZ051cF9nSG9wUHZNajFwb1BXRHVRakpMUEp2UThHRE9LQy15Z181TGxUM3dvUVc0bEY2UlVaVXBCWmlRbkdR?oc=5"
+      "publishedAt": "2026-12-13T00:35+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZTc3aVdwQkVOMGZlNGotY05yU2tlbUQxdk1pZlVhRWlETXJHMGpFei0zTUR6RDdKdkNPZ3lacGpnVkk1QldqQ3F4Tm54YXRlaDcyVXBraWlySTBnb3hqOHN1X081OVBkOVRrc3ZNTXZmcHV2d29wWjNxVUhUNG9iV3YwMm5ldldmV2dJbWVyUWd2czc4cXN3b1c2NjhaTHJQSUHSAaIBQVVfeXFMTnQxU0RvZWNZNlJlcWJmRUZZVGd2SzFqQVBRbGViR25idFZxRWZWd19rMWw3dGdDOC10Z3k1c0Jyd1F4bVRJWEg0U3RKYjJRSzJZaDBnTy1uMVZjcjNlaURndFpQYWIxYUduaGNNVW9ydVQ5WVh5UC1YcHlyQnFaUUh0aTdDT2hqOHRwdWNfUElRTTc2VTFJWkdQZHpaZDhjVW9n?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Suben a 20 los muertos en ataque ruso contra un minibús de transporte público en Zaporiyia - SWI swissinfo.ch",
-      "summary": "La cifra de muertos en un ataque ruso contra un minibús de transporte público en Zaporiyia ha ascendido a 20.",
+      "title": "Trump rechazó una nueva invitación de Zelenski a Ucrania, en vísperas de un cese al fuego temporal con Rusia - France 24",
+      "summary": "Trump ha rechazado una nueva invitación de Zelenski para visitar Ucrania en vísperas de un alto el fuego temporal con Rusia.",
+      "source": "France 24",
+      "publishedAt": "2026-12-13T00:34+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT0FISWhydUV2NzM5NlhvOEc5dTN0R3FWVVNtSnJFQTh6UGZKVnZqbmxHcTNrRE5rQ0o1Mld6MmhvTVJzOEtIQ2ZrbE1uenBSY2xRLV9Ydl9zb2lFMHQxb01SUDRxeFRWSC1mdlRsT0NSSjhIdUNGZ3JNclI5NHdmT09iMkZvY21jR0ttSzk4LVlLRWRycUN0RGk0OHRBTlVDTGVMNFdWQ1BGTWg3VjlEUGtHbDQyVHdGckhMVlZWajNoa2gwZloyUVpEWHl0YWIxNFF1V1NwczFsYTRBWmRPXzlXWXlWejNGTG9EN2JmMWpaUDJtTGpXc2FR?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Tesoro francés es víctima de nuevo ciberataque tras robos de datos fiscales en el verano - SWI swissinfo.ch",
+      "summary": "El Tesoro francés ha sufrido un nuevo ciberataque después de los robos de datos fiscales registrados durante el verano.",
       "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-11T15:46+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMVp4UWxpZW02bjFvc19nX2twdlcxZkJHSkczeVNrVHdqamVDUFVhWEd1RkhvWUc1Z0FWRGdTekZVZFFNMW1udEhFVnZtZXBlRE9xekRiMTc2OGZEbnE1UWx0T3MyWDJCNmI5SC1ldzZuQUtYb3lzcFZ0TjZQdkhPT1ExcWkwWnVfRFRqQXJxUTMzd2xqNEM2bHJhTEYxR19MM2RiMUNGYUhOZ3BXeDhQWXV3YXdKa0I2eWVveUFrOEhuc1NSWGkwSkEyQ3YxaVhVal9nbw?oc=5"
+      "publishedAt": "2026-12-12T23:23+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNi01dWo4RHZhVnhxSkRXbkNhQ0FET0pNdDRLVlptQ3J6Q3Vody1CRkhCOWp4eC1ZRjYwOUxScE03M0pPa1puejVJczNaVWhxZWFfQjBMVU51Sl8tTGMxWWFnS2ZqSHRvSmdHZ21IaTVoU0JLMFhRV052LTZsSDF3YzlmVDNtRmlqcTRuZDFBUkQyUm5IUzgwZ1p0NDB3dHNEbnlOcW9qRjdlc0hRX2oxeUxRcHR1Tmh3bEJLak9vWVhkV1FGTEVFSlM4dUNQSmYyMEE?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "La UE aprueba la Ley de Medicamentos Críticos para atajar la escasez de fármacos clave - SWI swissinfo.ch",
-      "summary": "La UE ha aprobado una ley sobre medicamentos críticos para afrontar la escasez de fármacos clave.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-11T13:46+01:00",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEQ2eFBiQnpyQ0g5blhJTHF4Q0FmNnBiYjd5Z0J1MGV3OG0wQzM4TGh4YkZoSmEyWG14VjVJVnVZcVpHaWExeW1qcW1ETUduTEhrZEhKcTVndHdpMnpneVhOemdaanZoWUxyQ1JOYk9IV3R4SU5KLTdKWWlpZk5tOWlhVnhCOXo4aVAxUkFpY2NJb1FlQWh2LU1LeWdCcklwaWQ5U2lyc2ZNbTE0bm9YeF9ZRUxmeUpPMDJpN245NHNLMTJKRWR1MHR6dUUwbDQ?oc=5"
+      "title": "Trump firma el proyecto de ley aprobado por el Senado para evitar el cierre del Gobierno federal - France 24",
+      "summary": "Trump ha firmado una ley de financiación provisional que evita el cierre del Gobierno federal de Estados Unidos. Las grandes negociaciones presupuestarias quedan aplazadas hasta marzo.",
+      "source": "France 24",
+      "publishedAt": "2026-12-12T23:14+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYXdIYk5fb3oySnNyZWhTYWp3eUM1WHhZMHlIZ1dWa0RRaW9nNHVsQ0hTYV9SOHVyWGwtSi11cWVvOEFjN0htNTZfTWNWWENUakVUMUo2b2QtZUcxNjZaQ1ptbHRaUTAtS0cwdlEtTGpSOUZwVFdzLUlRR3ZOem8zTHFtcmlzTTlPdGRiQW12UjNzdWplTEJpcnJCWGZWeXkxb2JvTC1EQTNoNkt5WE56bWhxQ1FEMGdiX1pDYW5YSkNfLUNjRlFPWVhpVk00OVBucHZyMmhRelNNckZwY0hFZklob0tJc1Fr?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "La financiación humanitaria mundial cae un 20 % aunque España y otros países aumentan sus aportaciones - RTVE.es",
-      "summary": "La financiación humanitaria mundial ha caído un 20 %, pese al aumento de las aportaciones de España y otros países.",
+      "title": "Israel mata a siete palestinos en ataques contra la Franja de Gaza - RTVE.es",
+      "summary": "Ataques israelíes en la Franja de Gaza han causado la muerte de siete palestinos, según RTVE.",
       "source": "RTVE.es",
-      "publishedAt": "2026-12-11T13:42+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajc1SlpzMVJzWmdabWpZUWdqQVhkaWE0ZEFHVW9TdEUtemM5a3VpZWMzUnpEYmw2cHdOVHJNLWgxckZvVEFtaGVEWFRJVXFLUXJtdmNGUndEM3A5UUQ0MGhmMksyclB4cVgtMEpRS281OXRVbE1xckozWUc2WDVTMTZFNFdKV3RNRG45djZqei1FaGUyZndhaUpEd05SeDR3dGVWd2RRSkRNdw?oc=5"
+      "publishedAt": "2026-12-12T20:15+01:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY0VnNFVNeEZFYnhuNTY4VUg1TXljZUxFeXhhenJ3dElaSVJkUlhZS0Z0SU16NXpZNDNRcnh5bFA2aDA4blhzR2wwaVlyeUtLVVRsY2lMdDRycnFQVEJYZU9TWlpCbE5jVjNHNEtsZ1NjNDY2RWZsNDhkZXpjTmcwTlFQTVBlZmVtNVg5ekE2RjVyVE94Z01lTGJDMktOZU5WYV94TkpiWGNsaEJCdUlF?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Ucrania: El número de víctimas civiles de la guerra aumenta un 60% - UN News",
-      "summary": "Según una información de la ONU, el número de víctimas civiles de la guerra en Ucrania ha aumentado un 60 %.",
-      "source": "UN News",
-      "publishedAt": "2026-12-11T18:18+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyRjAtb29mRGpZMmlUQ01zU2FpSVJXMThJMXpmNTdpck9aRUFvTXdsVHNGVWdyelR2SUpfc1E5ZEx3SC1xQkRrbkZzajBSak9kSTNhTTlIYw?oc=5"
+      "title": "El primer ministro de Bélgica dimite por segunda vez en una semana tras el fracaso de las negociaciones presupuestarias - LaSexta",
+      "summary": "El primer ministro de Bélgica ha dimitido por segunda vez en una semana tras el fracaso de las negociaciones presupuestarias.",
+      "source": "LaSexta",
+      "publishedAt": "2026-12-12T16:42+01:00",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZDdyYUxIRk96dmZZd2o0RGQzVEFXN0pKZjhVRTFpcVVMRkt2R2ZqZUhjekRxYWZUWFJ4VjR4b1VSbHE3M1JRMXBfQzZVcHZhWG1ibHdwUHZmckRBN2JwbVVoZVlrX040d24xdDJjTlU0b1l5RmhkVWE5QmRDNEc3YmNwYjNzNTR1VUhtSFNmUnZtT1J0cXMwYlFsY0VNRDUwZVFxMS1MR1lZMHBJVnhhT1F2U3ZBcklEdVRZdi1LN2h5MWp2ZGh6ZUpJNmpzMnFLSDVGVzYzc0Ntc2pieV9HY3l6bXBmdXdZcVFRNllZYkdTa09kZjBNc0dGUXR3WFZD0gGAAkFVX3lxTE1wUG1aa1VDSnYyQzNMbmJJT08tdl9BTFdnU3l4aHpfX2tHZ1Y5S0g1ZUtvODNOdjB2VW9Tak5EbHRxNFdzTGZLZ0UtMEdnM25mb3JURVNoaHFOc0t5d1VZYTRCM3hrcHJzamlaOEtMcWhGY3FhQUlLV3dwMk5Nb05YWlJxajltRWVPRVM5WFE3RDYxRWJmdGFXVjlaQmRxZU81Y0pjZEt4Z2ttRktfTlZzaU5XQXJzMThNV3g2VHpiajFhVmE0SlZEQmZzNGdGMG14TzZ6WnQxRU44WURfc18tQzg3Ym1COFpDdTcxa2pQOGNidmljVDBRSENuNWlRRng?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Alemania sale a la calle para protestar contra AfD - Euronews.com",
+      "summary": "Miles de personas han protestado en Alemania contra la llegada de Alternativa para Alemania al Gobierno regional de Sajonia-Anhalt.",
+      "source": "Euronews.com",
+      "publishedAt": "2026-12-12T17:39+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd3QySXdSZ3lFY2JpYWtSeGFKQnZKaGJGWXllcnZHMDZtZTcxMFpoeDJrUjJHRG5HYlVqLXRURmZ6TEpwS1NwamFrd2F5ZnN4NVBkV0FGb1hmcDJmNk8xQ3RfZHg5Uzk5MlgxQUZnVXF5QnA3aEFuVmRVaWtHQjVacFk3QUYtN1ZLdTAxQnhRaEc5NWNuMERKYV96MXhKUy1kMkhUaXRwTFFSOXhYNE43a0RWRmZTMXBUbEdaWVFub2pSN0E?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Tres de los muertos en atentado con coche bomba de Kiev son militares, según medios - DW.com",
+      "summary": "Tres de los fallecidos en un atentado con coche bomba en Kiev son militares, según las informaciones citadas. Otras informaciones recogidas señalan que hubo cuatro muertos en total.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-12T09:14+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUd6b21NNlBlTmZkVEprNzhSbXRfRWdlaU0xeDZIN1FhSllrOFZhS01QTHFXUFl3TkV5M09wVl9JR1JvcWFyYXJhWG9za3cweFNMM1I0MHFzSGRFeTBzQnBVNENMUFBRX3doOC05UE9uUHB4QW0xclFoRW8waWZRZ09tbXZlc0F3ZXg3by1tODlFZGQ1ZHJSUm1mMXQxM3NUaVVpc3VYVdIBpwFBVV95cUxNbmhmNG9VSmU4RWJtLV9tb3RLY1U3RWRnRjJTQ1lZVWtYcVlNLTZxb3VnMnV2SUE3V1lyMHRRU3F6bTRYSVVJemp3bzJYSThuTmc0M0xUMEhQWkFQRFFQdmgzdjczelRtSWl6dkx3YUxkZXhHLWd6cWZlakR0ZEVpU0NCM29xbHhCbm5iTy1pWWItVDg4WXhLNnBOVnJEcXppdnFPUDAtbw?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Welop'ai: una estrella triple, extraña y muy cercana",
+      "summary": "Un sistema estelar a 28 años luz reúne una enana roja y dos enanas blancas. Según la información publicada, no se conoce otro similar en un radio de más de 100 años luz.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-12T12:00+01:00",
+      "url": "https://www.elmundo.es/ciencia/2026/12/12/6b1a691ce4d4d867268b4598.html"
     }
   ]
 }
