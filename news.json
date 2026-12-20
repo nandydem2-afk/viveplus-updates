@@ -1,168 +1,144 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T06:30+01:00",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
-      "section": "Cádiz",
-      "title": "El Ayuntamiento de San Fernando tiene \"comprometidas\" cinco nuevas licencias de taxi en la ciudad - Diario de Cádiz",
-      "summary": "El Ayuntamiento de San Fernando afirma que tiene comprometidas cinco nuevas licencias de taxi para la ciudad.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-19T06:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0M5bmJFUllqWHJnNERMa1FSYmRLUzdMLU9TZnlSVDN1Und3VTc0VlhkVjUxeFpnSVliaFUyVWs5MmtFNjJCRDdGOFp5eUo2bDJIdnljcFI3aHhfUnpQZzlhdFI1emctbmFGWFFaY2hYQ3hGZ2xNa0IwdmI0aEN5eVM0MXZlX2M5ekxaemFlYnVUUXVjSTFoR2tTUWdfM1JLd21sUXF6cXhKRDlRRHJKZXNsTVd1OXQtWlNZ0gHAAUFVX3lxTE5pMjBOYndaanRZeHVzNGFlU2R5amdweTZJTi0xUVJmYWphRDA2c1hMQlBlYXdNQ01tYjI0aHA5RERtaHpxdVlxbXVKTHZ6a0dIZXB3bXRpU1Jja2pLUHF5RUFtc2RJTEpYTG5UcWt0T25neHNRa1cyd1JPdng0Q3ZvU1F6RE5WVjhzZXJJSXZ6b2xxdFpoWi1jY1NPaHhiLTZwSmRrTy1HRUVLaGJpUDZTNjRRdEhmVWRPTDlCRUp2dw?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "La Fiscalía Europea investiga un contrato como asesor del diputado electo de Vox por Cádiz - Diario de Cádiz",
-      "summary": "La Fiscalía Europea investiga un contrato de asesor del diputado electo de Vox por Cádiz.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-18T22:03+01:00",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR01TV2R0b29lS0NUOHF6Q3JoTkdqLUtfb2FUZUUydFk3VDBkOUdjOEJqbVA4Y01hWF9NWTl5QUdxSW43T25jT19CRWRPdzJUalJMOHlReUZKNEpqdmJVTEJBMnphdjh4cmpfNnBCTlZ4V0lDQXJnb21LMVR0eFRsOVM2SlZUejJWdzhXbGlqRXVFMnZUaXlrTHhObGx5OS1QSW9SeVhxNjBCenJxVTBuQUFwLTHSAboBQVVfeXFMTU9XMUltVmtPVjk5QTBYdEM1akFaLUtkS0VqaEFSY1JxRzRweHF1d0VYMmdyVkFLLW5ERXE0OUVMUm5Dckwya0RCd3pjbnU5MmM3T3dRb1Z3QU1aNEJrLUlEdFFhajg5Vm5fX2tmLW1HdHB4bWhpUU5lVkVCZlh1bHRYUWxyUUpWZk1WejluVGg1ajRTSVJrcU9fa0tlWG92YVh3M0o0QnIydzFPbi1ET1g4cDNqb1ZvY2xR?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "El PSOE de Puerto Real respalda expedientar a Felipe González - Diario de Cádiz",
-      "summary": "El PSOE de Puerto Real respalda la apertura de un expediente a Felipe González.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-18T21:59+01:00",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenZOUHpZY1FwdUJEUjcxNDNXd0ExcEJEbGhaTkw5OHlydDNxQ0ZwOVp5SncwMDZCSVZSM196eFlydlhqY1VlZ1YyWjFlb2ZodEc4dm8xTnNpWktkVGJ0SUxNeGpNNHYxNWpCSlZtNXRFdVFNd2RUZzhtOHpnTEJoRGtlQVRPNWU0S1ZWNlhMZ2RtZkpKempIUUZ2NFLSAaIBQVVfeXFMTl9ncGtDT1FJaVdpWjNpYUtUdnBjTkNrVm1tMFdyRlBkSUhNVWw5MW5FZ0hkTWJxOUhpdjFzZGpUN0VqZTZkM2hRTjVaVVBPZngySTg4ajlwNUpReU9aWVRKLUxGNk5xMjRhNzg5ZzFuX0ppcG9xRExUNjVCYTAtUEQweTc3cVluWnYzeHY3MlhTVE8wTl9VRU90WkgtUDBjaXBB?oc=5"
-    },
-    {
       "section": "España",
-      "title": "Protección Civil alerta por el temporal Diane, que dejará fuertes vientos, lluvia, nieve y olas de hasta 10 metros desde el sábado - El Mundo",
-      "summary": "Protección Civil alerta de que el temporal Diane traerá desde el sábado fuertes vientos, lluvia, nieve y olas de hasta diez metros.",
+      "title": "La burla de la regla de gasto: el Ministerio de Hacienda confirma tras el 29-N que no la cumple ni él",
+      "summary": "Hacienda confirma que ni el propio ministerio ni las comunidades autónomas ni las entidades locales cumplen la regla de gasto, según el análisis que ha terminado este mes.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-18T18:19+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EdkllTi1nd0liMExvXzZVdDB0R2RRQmc0SWFka1NJUi1KZUJ4cmpzaFVDWDl5YnhRTHlBNmhNNUhkN2gtVG0yQWd3YktzdHBLWTY3ZEFZTmhtWFpmd2ZULXBpUHBEd2p4WVpISHYycFIweFhvdmdTb0pR0gF6QVVfeXFMT1kzNXFVcFF1YnlJakQtd1Axc2ZNRWZhVmFpTXVyaUF5QzQ2dnBqNGRxLUNVNmxTUkpfUjg1cWVQdm1XM1NldkZBcHJXUFBUdkZYM2xWVTN1alpDLUJDWE8yYWdybk5lSE93QmN2dUhwOW81NzJZdWplaUE?oc=5"
+      "publishedAt": "2026-12-20T00:02+01:00",
+      "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html"
     },
     {
       "section": "España",
-      "title": "Mercadona se distancia de sus rivales con una subida salarial mientras las grandes superficies plantean recortes",
-      "summary": "Mercadona destinará 1.300 millones de euros a mejorar los salarios y premiar a sus 115.000 trabajadores, mientras sigue atascado el convenio de las grandes superficies.",
+      "title": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
+      "summary": "La Constitución y las leyes europeas ponen límites a las propuestas de Vox sobre «remigración» y «prioridad nacional», por su posible discriminación entre españoles y extranjeros y entre españoles.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-19T02:07+01:00",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b257e1ae4d4d85d408b45a7.html"
+      "publishedAt": "2026-12-20T01:08+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html"
     },
     {
       "section": "España",
-      "title": "La Fiscalía se querella contra el Barça y el hermano de Messi por delito fiscal: dejaron de tributar hasta 2,7 millones en 2 años",
-      "summary": "La Fiscalía se querella contra el Barça y el hermano de Messi por un presunto delito fiscal relacionado con 2,7 millones de euros que, según la acusación, no se tributaron en dos años.",
+      "title": "Page: \"Los barones no debemos pintar nada en decidir quién es el nuevo líder\"",
+      "summary": "Emiliano García-Page sostiene que la elección del nuevo líder debe corresponder a los militantes y pide no precipitar el relevo.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-19T02:34+01:00",
-      "url": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b256f8be85ececa188b4590.html"
+      "publishedAt": "2026-12-19T22:40+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html"
     },
     {
       "section": "España",
-      "title": "¿Quiénes protagonizarán el arranque de la legislatura? Gamarra, Montero... en las quinielas de las Cortes",
-      "summary": "PP y Vox negocian el reparto de cinco puestos de la Mesa del Congreso, mientras los partidos de izquierda buscan conservar cuatro.",
+      "title": "Salvamento Marítimo localiza dos cayucos con 296 inmigrantes y los escolta hasta El Hierro - El Mundo",
+      "summary": "Salvamento Marítimo ha localizado dos cayucos con 296 personas migrantes y los ha escoltado hasta El Hierro.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-19T02:07+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/19/6b258af921efa0e52e8b457a.html"
+      "publishedAt": "2026-12-19T18:23+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXVzZ5TEtudXBVakc3TElpaWhHN1FTTE9iUUJFZ19ZSFpPWUFCMXZoTTFuSHlDY3liOWRLdlkyZTNCUjNGUkVGZlphYWJHY1BmQ0FUVkx5QUtRZGRvNF9kRF91bG0xSnNmYlJ2T0pqSzRqUWFhQWVhVEd30gF6QVVfeXFMTVZ1TjNOcHdheXVER25tYmVUakprUWFYSWRyUkdPZ3JTT01xUzY2QUdtdXhWN1RrVm0wc3hWRERNQ0tlMUYtY0p1V05FbUx5WWtHb01hUzhJRGpWcmc4blF1Q0xOdUQ0U1BWaHNySFhZQTdDUzNIbENRbGc?oc=5"
     },
     {
       "section": "España",
-      "title": "Puigdemont deja el Parlament para volcarse en rearmar el movimiento independentista",
-      "summary": "Puigdemont deja el Parlament y se propone reorganizar el movimiento independentista para recuperar protagonismo político.",
+      "title": "Mueren dos jóvenes de 18 y 19 años y tres menores resultan heridas en un accidente en Porreres",
+      "summary": "Dos jóvenes de 18 y 19 años han muerto y tres menores han resultado heridas tras chocar un vehículo contra un árbol en Porreres. La Guardia Civil investiga las causas.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-19T02:07+01:00",
-      "url": "https://www.elmundo.es/cataluna/2026/12/19/6b257b7421efa04b4f8b45ee.html"
+      "publishedAt": "2026-12-19T11:20+01:00",
+      "url": "https://www.elmundo.es/baleares/2026/12/19/6b26579021efa0482e8b4594.html"
     },
     {
       "section": "España",
-      "title": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
-      "summary": "El Banco de España ha elevado tres veces su estimación del déficit público para este año y la AIReF prevé un amplio incumplimiento de la regla de gasto.",
+      "title": "Viaje al cerebro de los primeros españoles que consiguen ralentizar el alzhéimer... con tratamientos que no financia el Gobierno",
+      "summary": "Los primeros pacientes españoles tratados con donanemab y lecanemab han logrado ralentizar el avance del alzhéimer, según la información disponible. Los tratamientos no están financiados por el Gobierno.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-18T22:53+01:00",
-      "url": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html"
+      "publishedAt": "2026-12-19T22:37+01:00",
+      "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html"
     },
     {
-      "section": "España",
-      "title": "La ola de ciberataques pilla al Gobierno en dejación de funciones: el retraso para aprobar la Ley de Ciberseguridad supera los dos años entre expedientes de Bruselas",
-      "summary": "La aprobación de la Ley de Ciberseguridad acumula más de dos años de retraso. Según la información publicada, unos atacantes entraron en el Ministerio del Interior con el objetivo de atacar la sede del Centro Nacional de Protección de Infraestructuras Críticas.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-18T22:52+01:00",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html"
+      "section": "Mundo",
+      "title": "El Gobierno de Trump da luz verde para comenzar a deportar a miles de refugiados somalíes - CNN en Español",
+      "summary": "El Gobierno de Estados Unidos ha dado luz verde para comenzar a deportar a miles de refugiados somalíes.",
+      "source": "CNN en Español",
+      "publishedAt": "2026-12-19T22:49+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQem1PU0YxRS1lbldYOFYtSnBLWHN4bDRSUU9kS2JiZjdvMUtZMkRRWVZFcWR2MUJocThLZ0lrU3FHOTdJRjk2WlFRazBIbW9lVlZHak1udXhMeTNyZnFnUVNqaG9keHp1MjFvTnNDT1ZpSkw2VUNVV2k4WktWREZIMkdTX2xZbjFqbG5pTEE5UzVia0VEUjEtamJnWFQ3UUpLU3Fr?oc=5"
     },
     {
-      "section": "España",
-      "title": "La Guardia Civil detiene a diez personas por un presunto fraude de 21 millones de euros en el IVA - RTVE.es",
-      "summary": "La Guardia Civil ha detenido a diez personas por un presunto fraude de 21 millones de euros en el IVA.",
+      "section": "Mundo",
+      "title": "Rumania acusa a Rusia de atacar tres buques de carga en aguas territoriales de ese país miembro de la OTAN - BBC",
+      "summary": "Rumanía acusa a Rusia de atacar tres buques de carga en sus aguas territoriales del mar Negro. La acusación afecta a un país miembro de la OTAN.",
+      "source": "BBC",
+      "publishedAt": "2026-12-20T00:04+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZMXV5VVpHU0hoM3pRNTlBZWQxOWp1dkVYTXBYR2tmcDJXWGtYWEpyVXVVNVB1bE85cnphR05SZ2dUcWpFaXh2dVpGbWpKZ3dJZmpNNkp4eXBmQnlI0gFiQVVfeXFMT2h1YXF2MWVkYWM1RHh6N0lrWTRhYUFmYnRmRGVPZ19WU2d6YXlrSHRidmJXUXVzWm9SYVBRZDhiUDNsN2tJT2VPQmMzMmNtLTIyS0hydnl5MFF1OVFOa3pycmc?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "EE.UU. concluye que la inteligencia rusa estuvo tras explosiones en la fábrica de Serbia que dejaron 14 muertos - RTVE.es",
+      "summary": "Estados Unidos atribuye a la inteligencia rusa las explosiones en una fábrica de Serbia que causaron 14 muertos.",
       "source": "RTVE.es",
-      "publishedAt": "2026-12-18T18:29+01:00",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWdPWEJycUdnQkR1WGNfSEdfVUxzY01IM2xXZC0wSng3LXV3SS1DNDVpUVFKN3ZXY051S1NFaGI0anlVdDlHai1kenFRWjdDNmw2bVRJejZIZTBBc2h6a09ySDZuemxic2JpeGFxYUJnUGlBN0p3QWd4TzdwUl95RjBzc25XRTFMZFVXa18tTmRNT2Y0QXVmQ3Y2bl8?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "La Policía detiene a tres empresarios vinculados a una presunta financiación irregular del partido de Alvise Pérez - El Mundo",
-      "summary": "La Policía ha detenido a tres empresarios en una investigación sobre la presunta financiación irregular del partido de Alvise Pérez.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-18T17:44+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SY0EyR3htYkF3MmZEemIydzB6UjRrMEhEUlltbEhVbFNBUm1hTFZ3RENtR212T1dndXpHMU1aSXgtaGlmNTBCX25vT3g4ckRiSDNEQkFTdWFZRjEyR3RheUpka29aWFd2MXVYRG80N1B1Tnloa2JVNUhR0gF6QVVfeXFMT21RYWc1bHFLRnlUTEJESDFQSUNFeW5SUFhMbTMzdnozSl9va095WWg5Q3daNkpuNTctLWFrbGNETDdPSnYySk9iZ3UxVUM1dTB3ZS1maGh1VXJBM3haWU1FWHJrRmJvVnhMcWpacTNsdjFUZkkwejZpUmc?oc=5"
+      "publishedAt": "2026-12-19T22:08+01:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXI0OEw4cGgxemtMczlPOVdLWUYxejNxY3JOTGFVRkZmVnFYSWpsZGlBWDc1dGFoenU1RlhqekZqUGgzSWljWlNDSFFpeTNScnI2YzNjVkNsaWNnY2QweTJsd2steFZDaUZsU1RfZkhpR19DUUt4Y1YtNHpKSTlqRzB4cG90NWp3aVBLLVlQekJ6OFliVUl4MllFUll0V1ZNamRvdmMzd3ZCY3lTRjVOcQ?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Ucrania ataca de nuevo el puente de Crimea en vísperas del alto el fuego por Navidad - La Voz de Galicia",
-      "summary": "Ucrania ha vuelto a atacar el puente de Crimea en vísperas del alto el fuego navideño. El ataque interrumpió durante unas horas el tráfico ferroviario.",
-      "source": "La Voz de Galicia",
-      "publishedAt": "2026-12-19T05:01+01:00",
-      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOTmxKdUp3QnhjSkhMTFRRc2lwZDBWYjBrQVR5N3FvXzFvVU9XOXk2RjRYTkR4Tm5nQ0FvVjlUS3ZwN3UzM09sQnM2cXRfRTBraEFBb3haQ2VSWGJmX3lQNW56WWlIN0F3S3lrUDlHMmVtRGdZUmw3RHlaenlIX3ZwdVQxQkFvR0dha3V3MWpXYVhMQVVCN0dvUHFOVktyRm9KODlUTUNYT2tucHd3NjIxVnFIekZObDZCOXRpWFVBRmVDUjhfU0paZTNSbEJlX1BqbW1USDZ5Q2tNVjBXRjRVQldyWUU2c2pRbE1lT3FNUWZJTEh6THBQVkMwRWNENGJPRUhLbzFEYllzRTVBSlNKVUgzcll4VFJIcTlXLUVvb2g3M21GRU5OTzdPTElLZ0t3MXFmM25oaWVJUUZOWDhNTkJLYzhkblk1aG00WjZvNE9EZmVmeXo1WDlycmZXU2FWVGJjaUNLQkt2bEhmNy00U1QtVTZ6UzBFQjVFMmhiVXZJeWvSAZ8DQVVfeXFMTUtYUEJMV0t4Rm85dThnYmdBdTFyam9lVGtwaldqWnlPVFhSSC15NXZrckp1MXFUQlRkeU9DVFZ6eHdzWjg5OTZBbERpMW56Nm00Yko1V21pWkQ0SGxyX2VjZ2FZdXNXZm4zMFNwS3dBa1hVZC0yY2R3OThXeEg0RHhwOU5wYkNwMnNJVkk0N1RtclA0aTd0eTJfN3pkenV1N1JZckE3d29jY0tCZUxuVE8tSk5qLWVKbXZEWXNvbWVmYkw5Y1EyOEZwVEV4QlJKUFJXTVJLY1lDMjVaTnFhRzREdkUySVlNVjYxb0ZyWFFHV1pBSlhzUU9Nb2hyUWFvaEROVDRVTm5mVWxIeDBjQWp4Qnp0X2xPNmd3YVBnOWtuVDVGcFVOaWhzREp6Zi1YMTU0emxXZDlwWk5nX2hFYWoybDBOa3oxeWg1dDcxdzVPZzRMQzY1cGVSUGtfR1hoLU5yOXNoRE5oenVkU011bVEtOEZYc1RzQTdpcmpxMVFrVW0xY1IybkZ4SVEzTGw2em9NNUZpNUJGVFFFQm5ZRQ?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Rumanía condena los ataques con drones contra tres mercantes - RTVE.es",
-      "summary": "Rumanía ha condenado los ataques con drones contra tres buques mercantes en el mar Negro y ha confirmado el impacto de uno de ellos contra un petrolero en sus aguas territoriales.",
-      "source": "RTVE.es",
-      "publishedAt": "2026-12-19T02:37+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeDNPak1UTlZMMEdBWFBvSzdPNFVwOTZ1VHBoNGFUclJqWHRLZHJIc19WOFZ3Y2JLQ2x1TUQxYjFMdXJVQm13b3YxNEhwRE5fbVlYVHZaRlVTLThmSmo1VkN6R2xfc09TUEFJM011Y21UZU9KU19aZjk3czVKR0F2Ty1pTE0tdDNHa2Q2alpYbGNKQkFmLWEwT3dLdTFFdkM1RnVmSjRzVkN1TTlzVDMyMEkwS0NCMWZXZVpCNVVvMkRqSEZFS1phemdJT00yRGNEZmlTTFhpS09ockxDcWFiaHpMVHlJbkIy?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "La encrucijada de la democracia alemana: cómo ilegalizar a AfD sin pasar por las urnas",
-      "summary": "Los estados federados alemanes piden estudiar la prohibición de AfD, formación de ultraderecha que encabeza los sondeos.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-19T02:31+01:00",
-      "url": "https://www.elmundo.es/internacional/2026/12/18/6b256f5ffc6c83d4628b458a.html"
+      "title": "La ONU aprueba las condiciones para la retirada de sus cascos azules del Líbano - DW.com",
+      "summary": "La ONU ha aprobado las condiciones para la retirada gradual de sus cascos azules del Líbano.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-19T16:20+01:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2Zyc1J5T1dvUE5ZSDN0cU9QdHU5d0xIX3NIc2tPX2xZRDVxVnF4Mm5reExqSTRNTFlmOFp1bHNzX3ZzZi05c09mdm5iTVV1a3MxczFDMTc5cklQMzRTY0lOWl9OdXFnbGZVeFMxQUZPWmowT1Zqb0JSaktqYXg1SGdxckhyMEQxNlU3Tk15SWVOeWvSAZMBQVVfeXFMTmVPc3VUSkhtRGVwMGJGVEZtRkQ3UjY2Rm94a0JYNGxBWTFVYkFaVTdGQmtZaHh1eGdLR1Y4VGM4OUhqSmcxdXdWOW9hX1Fac2d6em83aDV5Ylo0NVZ3SEhEY2pLMDdQVHVLSFZZV1ZuNjl5bTNtc2xHcTVLMGFkeUlDd2J1M1BkeVNDdVdta28zblFv?oc=5"
     },
     {
       "section": "Mundo",
       "title": "Lecornu supera cuatro mociones de censura y los presupuestos de 2027 quedan adoptados - DW.com",
-      "summary": "El primer ministro francés, Sébastien Lecornu, ha superado cuatro mociones de censura y los presupuestos de 2027 han quedado aprobados.",
+      "summary": "El Gobierno de Sébastien Lecornu ha superado cuatro mociones de censura en Francia y han quedado aprobados los presupuestos de 2027.",
       "source": "DW.com",
-      "publishedAt": "2026-12-19T00:34+01:00",
+      "publishedAt": "2026-12-19T16:01+01:00",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVV5dThOSW1UZ3JQOWVEdEFiNUVQZjZJUXBNOU1zV2Z1MVJvTkNjOC14SzFKNUFjdVlkTUo5aTFuSzJjVEpPalI0UVVqbFBEN04zenB5djFLUks0SG1IVHY1cndSWUpKQlJ1VzcwT2kwelVhQVVJSDZyWkUtN2k3QTRlS3ZNYU5WUm5MTElPQjlLTU5EUjByeFA3VkgyTW_SAZ8BQVVfeXFMTkdPQVppTndiZ3lxODZCdnlYOHR3SHMxSFhNWW14U1hPNG53MUp1VUJ6YVdWdENMWlN6M3pOYlE5MlA1dGk5bWFqaEdERVNuVG9LaTlBVElCZlB2TjBFQkNVQmY4OHR4bTlEbHFWSDJWeHdUd0dCQjNaOVJ6c2YyM0pQcXhMT3hpSXRGclBwN2dxSkJoTVdCLTZUOGJHTXkw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "La ONU aprueba retirada de cascos azules del Líbano, Dron impacta un petrolero en aguas rumanas y más - DW.com",
-      "summary": "La ONU ha aprobado la retirada de sus cascos azules del Líbano.",
+      "title": "Francia: 73.000 manifestantes en todo el país y 370 detenidos en la jornada de protestas - DW.com",
+      "summary": "Una jornada de protestas en Francia reunió a 73.000 manifestantes en todo el país y dejó 370 personas detenidas, según las cifras recogidas por DW.",
       "source": "DW.com",
-      "publishedAt": "2026-12-19T00:30+01:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU1N5WnNtdXpQNUtIMTBaeWRndi1uaVZYZTROUWdOYVcxWU1NY1ZhaE15bzlYal8yVXJYajlCOHJxVlpYVElkeFJWQ0JPdWdCMEdRU0thM0ZQOW14cnFRbkVwbS1BOURucTNtVno1UjVONzhyRHJMcGppOHV2Q2k5SzloRlBBUDJFbFJxeVZzcTdBb1XSAZMBQVVfeXFMUHZoaGl6NTNaN2lPQXkyZTlDWUxaSFhKNnF6Q3JyR21hc1NRZ19LWGhRV09FWE9lU19mTnhDUUEwSHRxb3VHeGVzalFTVEtfbHVERmhwUVFSeldEckdaemt0MnFyYzVSc0h5UElsMVp6am5NMC12VGlzMEtzUzZCcllsQ1kxZmVOdWlINlRqM2JXczJJ?oc=5"
+      "publishedAt": "2026-12-20T00:55+01:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNazVxQnE5R2N6eVdmWERHcVkyRkQwOGRHSEFZSFdyLUpya1UwVmhGbVg1cnZPRC1Fc1RHRDltcnpvNG1tM2xpRU43N0g0RDVDemJjSFc0TGtsT3NFWmpoYTRPbl9tVGJxUXdVUFpwOE9vWGRYRGV6TXZyWHJwZDBXbnQ3ZmRNY3ZGQm9HMmJPcEVCa183SWZkcDVxY3hlOTA?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "La UE abre los dos últimos bloques de negociación con Ucrania y Moldavia para su adhesión - DW.com",
-      "summary": "La Unión Europea ha abierto los dos últimos bloques de negociación con Ucrania y Moldavia para su adhesión.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-18T17:55+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd2RQVlFMR29HMTJkRDRwbmtqUk5wOS16RVJfX3pxQnhFTlVaRF84eUNJbjBJNlpCNTJpVHEzWmRHNTRDOWp6NEp2RTBCejljLXlSOUZJY0NJQlVDT2lEM0hJNkFHUDF4UjJLUlJhTF9OcFB0Vkw2WjVYUFZnMVEzSmZQbmdBN1BFQU1uazRON1dtR3ktUTBiUGJJdEEycEZoZzRWZkpTTDjSAagBQVVfeXFMUE1aeVM1UHdONDB0eVNhZ3lMV0VWMXNFOVNRaVRBTXpraGEtcjlfUWFpM05zeFROTVlOdjlKRk9NRU1DSjhHWElFTkdDN090OC1tYW94US1VRXRhY1F0VkNQeXRJZk4xeEhyTGZoWmV1ZUZkWkdkWGJONDZ1LXlqcGUtRGptWE1HdnBMUTVhS0F1dm5kTV8xOUhPV3NhcDA2X3dLVHVld1dS?oc=5"
+      "title": "Detectan tres casos de la \"gripe del camello\", un coronavirus con una letalidad del 36% - Antena 3 Noticias",
+      "summary": "China ha confirmado tres casos de MERS, el coronavirus conocido como «gripe del camello», entre ellos uno mortal.",
+      "source": "Antena 3 Noticias",
+      "publishedAt": "2026-12-19T19:50+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3pPRnlXR19nTlpxWnh5M3k0T3JrVXFsbTlBQ3dRaXdnd3gwOWVSS0VPRzJaSk8yLVhVVzZ4TGhNdXJUV3dDclo0aVAwam5tNlpzemFrRm9fcmtWWHllc1NuY2hBeENBSmxxbXlpdU5FVW55UDVBMzJRUTdRNGVhWkt4allpNmxQSkVJeWQ1TzU2ODlQcGwtNm44Y0ZaSnNCOU5La2ZZNnVVZnNyQks1aWxidmlhWWpWLWJ0R05ONEJ3Rnd1TzV3Rk9MQ1pKM2Ni0gHQAUFVX3lxTE9XRHAzODBUcFFZOTB1Y0szU3RJbmdxbFJ3b2FNUDIyWFhaQzlqanFhcWcwQUNveU9yd3VMcENLR2FIVHZGNUxsbnNuUXBkdXp6Y0lUVmhwWG1DOTl1bFplWElLdzFQOF9JVXo4RGVIQ2hYa2k0cXlYVWFkLTVqMVplMHppZW1QSXc5WDQ0X1ZhYmYtVUlhbFZQaUotMHBZYTJPU2VjWmwxbnQ5N3NJZWF1OUlqdFlxelBWOGVxOENiNEFoY1BsRkZaMkJSYlNoN00?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Foro Penal confirma la puesta en libertad de 238 personas tras el indulto anunciado por Rodríguez en Venezuela - Europa Press",
-      "summary": "La organización Foro Penal confirma la liberación de 238 personas en Venezuela tras el indulto anunciado por Rodríguez.",
-      "source": "Europa Press",
-      "publishedAt": "2026-12-18T17:33+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQW8xWE9PS3JtMWxoaGZWSGNkNWxSbV95Z2k4aG5KZGZhMzNhbDNXcWdjQVVyZWxEOWxSLVlzX3p3VHFRNHpqWE1RbHBxQW5HQXRSQVJDRktGaVZaZ0gzUE1SSHdjS0pjd253dW9McGVBSHUtOThBRUdZanI0NlRUZWZRVnhwMW1sYUxmVDRLNS14MlhLTUhseElGaWlMZ1N0ZkxoN251ZDl1ZUx6YTVpMHRtbGtrbjVnZjk2NVRHaDZLdkduQ1F6ZU1qdmtwem9MMl9RcmJCRVMyRk1iNlE?oc=5"
+      "title": "Un nuevo superconductor alcanza temperaturas cercanas a los 0 °C: el hallazgo que podría cambiar la transmisión de electricidad - National Geographic España",
+      "summary": "Un nuevo material ha alcanzado la superconductividad a una temperatura cercana a los 0 °C, un avance que podría tener aplicaciones en la transmisión de electricidad.",
+      "source": "National Geographic España",
+      "publishedAt": "2026-12-19T21:00+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUGZ0V3owOG5jbUJ0OHB6M0wwQTJhb1luRFFuaDRvM1NGX2RzcXVMbmNlNlAzSW02NTd5TWxqaF94VzhyR2ViLVRHMl85WHU0Sng5YlNHUzQtX0hZbXJKMWpmSjVMZGlnYjItSTdtS00zM3JVSms5V2x5UXljSFlNamdYR1lGVTNqNXc5aFRyZGxEWnRwWFFaV3o1TXEtMTczUjFtVmx6S29KcEE0ZFhPY0RrNXpSX3l3b3lFTUtmVk9uSmp1bnVkRUxacE5pSnY0RmdyZ2ROTjZSMFNYZ2h4THBhZWxlOWRTODFaQXU1Uk5mTzA?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024 - BBC",
-      "summary": "Siete bomberos y funcionarios forestales han sido condenados a prisión por los incendios de 2024 en Chile, que causaron más de 130 muertes.",
+      "title": "Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania - BBC",
+      "summary": "La BBC informa de la captación por Rusia de adolescentes vulnerables para envenenar a soldados en Ucrania.",
       "source": "BBC",
-      "publishedAt": "2026-12-19T02:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qQTlaWjNQblpramhjS2k3YU9TcnpiTXFDS1k1M0FHTkd5LUswYi1fNGhuZmhVQzl6VEJOdFV4bTd4cG5pdFlRVUFCMWREZERuOUhwaU9JemxneXpj0gFiQVVfeXFMT3dlaGRXOGJUOHJQMnZEcXByOUJ3cnE1RzFIMjVia1ZKTUhWRkt6QU9OMFBMeWRlaWFhNEEwQ0FJNVpHM040Q2djUURqZ1gxZ0hoZnZTbVMzaDlhTk5WVWJEVFE?oc=5"
+      "publishedAt": "2026-12-20T05:59+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SejZoZmZBcWRQMHl4Z0dqT0RMRGFiLW16SGJPRExLdUNfc0RUZ3NSUG9KNERxeUpkaG1XclRZMFJtRzUtaTJPTmJGNnd4eUJHYUUya0EycXc0YTA30gFiQVVfeXFMUFpmdFQ0ZHRzb1RjOEd0dmV5MFFkMGJaRzNSZ2FLcWJKV1otckRveEZkWFRVejdUWUN5eHBqclh6MUpMeGhsOTJ0QzNMZHByTG1HbzR6ZHlmalNlb2tWUkVackE?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "EE.UU. ataca otra supuesta \"narco-lancha\" en el Pacífico sin provocar víctimas - DW.com",
+      "summary": "Estados Unidos ha atacado en el Pacífico una embarcación que considera vinculada al narcotráfico. Según DW, el ataque no causó víctimas.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-20T04:11+01:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDRLYkg0N3Yya2MxME9fb0wzQ0VzVnpXalduRExJbmF6Q21WRndfOHFIbldrcENzVHJqYWNyM0Jnc242Z2FESXczS3ZsenQzRXF0b3ZEWFRCSVZ1V1FNVGJ5c2F2Q3dISlhvUVVrbWU2LWRVYmc4Y2dYZzR4QlEydVRMOEhjT2dRX25rMlk4V0hXTDduUUp0UlBJVXoyRHF2N2xIclp0WGJtRnBxVjVJ0gGvAUFVX3lxTFBneWt4MFdBWUM5R3UxVFozanE4M1dmV3ctSmc2SjFKV21tYjV5RVpONTI5blNWcTMwYWE3dS1GLXJTY3NhaUJfYnJTMENqRnp4YURhVTMyQ3J6OUxoNEdnY2JCUFpSVVpFZzZtNTc2RTRCM2lWTU5WdVp6VDBmTV83QXprZUtULVRpa3prLVNhREk3Yl9DQ1pCRHQ2VWJvNi1KSVBvU0xERERBNTYwNzg?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "'La bola negra' triunfa en los Premios Forqué - Diario de Cádiz",
+      "summary": "La película «La bola negra» ha sido reconocida en los Premios Forqué.",
+      "source": "Diario de Cádiz",
+      "publishedAt": "2026-12-20T03:06+01:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNckhDaDNpV3JYem9DQlItZXdHVUVLakpMVzNaSUZNZDdQMGphZXJpeW5Jcm02QnBWdzRLSDBka04td3RXaWVtZWNVUlVDbnB1RVhPM25Wdnd2cTlSbFViTnZwVlhPZ3VSeEdfN01jblREZGc5NFZtbWZQVTR3cDhtcnlNQ1VVNXNHcy1tN29mOVpPaWPSAZMBQVVfeXFMTXJIQ2gzaVdyWHpvQ0JSLWV3R1VFS2pKTFczWklGTWQ3UDBqYWVyaXluSXJtNkJwVnc0S0gwZGtOLXd0V2llbWVjVVJVQ25wdUVYTzNuVnZ3dnE5UmxVYk52cFZYT2d1UnhHXzdNY25URGRnOTRWbW1mUFU0d3A4bXJ5TUNVVTVzR3MtbTdvZjlaT2lj?oc=5"
     }
   ]
 }
