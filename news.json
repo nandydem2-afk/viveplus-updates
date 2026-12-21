@@ -1,144 +1,144 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T06:30+01:00",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
-      "section": "España",
-      "title": "La burla de la regla de gasto: el Ministerio de Hacienda confirma tras el 29-N que no la cumple ni él",
-      "summary": "Hacienda confirma que ni el propio ministerio ni las comunidades autónomas ni las entidades locales cumplen la regla de gasto, según el análisis que ha terminado este mes.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-20T00:02+01:00",
-      "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html"
-    },
-    {
-      "section": "España",
-      "title": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
-      "summary": "La Constitución y las leyes europeas ponen límites a las propuestas de Vox sobre «remigración» y «prioridad nacional», por su posible discriminación entre españoles y extranjeros y entre españoles.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-20T01:08+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html"
-    },
-    {
-      "section": "España",
-      "title": "Page: \"Los barones no debemos pintar nada en decidir quién es el nuevo líder\"",
-      "summary": "Emiliano García-Page sostiene que la elección del nuevo líder debe corresponder a los militantes y pide no precipitar el relevo.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-19T22:40+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html"
-    },
-    {
-      "section": "España",
-      "title": "Salvamento Marítimo localiza dos cayucos con 296 inmigrantes y los escolta hasta El Hierro - El Mundo",
-      "summary": "Salvamento Marítimo ha localizado dos cayucos con 296 personas migrantes y los ha escoltado hasta El Hierro.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-19T18:23+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXVzZ5TEtudXBVakc3TElpaWhHN1FTTE9iUUJFZ19ZSFpPWUFCMXZoTTFuSHlDY3liOWRLdlkyZTNCUjNGUkVGZlphYWJHY1BmQ0FUVkx5QUtRZGRvNF9kRF91bG0xSnNmYlJ2T0pqSzRqUWFhQWVhVEd30gF6QVVfeXFMTVZ1TjNOcHdheXVER25tYmVUakprUWFYSWRyUkdPZ3JTT01xUzY2QUdtdXhWN1RrVm0wc3hWRERNQ0tlMUYtY0p1V05FbUx5WWtHb01hUzhJRGpWcmc4blF1Q0xOdUQ0U1BWaHNySFhZQTdDUzNIbENRbGc?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "Mueren dos jóvenes de 18 y 19 años y tres menores resultan heridas en un accidente en Porreres",
-      "summary": "Dos jóvenes de 18 y 19 años han muerto y tres menores han resultado heridas tras chocar un vehículo contra un árbol en Porreres. La Guardia Civil investiga las causas.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-19T11:20+01:00",
-      "url": "https://www.elmundo.es/baleares/2026/12/19/6b26579021efa0482e8b4594.html"
-    },
-    {
-      "section": "España",
-      "title": "Viaje al cerebro de los primeros españoles que consiguen ralentizar el alzhéimer... con tratamientos que no financia el Gobierno",
-      "summary": "Los primeros pacientes españoles tratados con donanemab y lecanemab han logrado ralentizar el avance del alzhéimer, según la información disponible. Los tratamientos no están financiados por el Gobierno.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-19T22:37+01:00",
-      "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html"
-    },
-    {
-      "section": "Mundo",
-      "title": "El Gobierno de Trump da luz verde para comenzar a deportar a miles de refugiados somalíes - CNN en Español",
-      "summary": "El Gobierno de Estados Unidos ha dado luz verde para comenzar a deportar a miles de refugiados somalíes.",
-      "source": "CNN en Español",
-      "publishedAt": "2026-12-19T22:49+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQem1PU0YxRS1lbldYOFYtSnBLWHN4bDRSUU9kS2JiZjdvMUtZMkRRWVZFcWR2MUJocThLZ0lrU3FHOTdJRjk2WlFRazBIbW9lVlZHak1udXhMeTNyZnFnUVNqaG9keHp1MjFvTnNDT1ZpSkw2VUNVV2k4WktWREZIMkdTX2xZbjFqbG5pTEE5UzVia0VEUjEtamJnWFQ3UUpLU3Fr?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Rumania acusa a Rusia de atacar tres buques de carga en aguas territoriales de ese país miembro de la OTAN - BBC",
-      "summary": "Rumanía acusa a Rusia de atacar tres buques de carga en sus aguas territoriales del mar Negro. La acusación afecta a un país miembro de la OTAN.",
-      "source": "BBC",
-      "publishedAt": "2026-12-20T00:04+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZMXV5VVpHU0hoM3pRNTlBZWQxOWp1dkVYTXBYR2tmcDJXWGtYWEpyVXVVNVB1bE85cnphR05SZ2dUcWpFaXh2dVpGbWpKZ3dJZmpNNkp4eXBmQnlI0gFiQVVfeXFMT2h1YXF2MWVkYWM1RHh6N0lrWTRhYUFmYnRmRGVPZ19WU2d6YXlrSHRidmJXUXVzWm9SYVBRZDhiUDNsN2tJT2VPQmMzMmNtLTIyS0hydnl5MFF1OVFOa3pycmc?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "EE.UU. concluye que la inteligencia rusa estuvo tras explosiones en la fábrica de Serbia que dejaron 14 muertos - RTVE.es",
-      "summary": "Estados Unidos atribuye a la inteligencia rusa las explosiones en una fábrica de Serbia que causaron 14 muertos.",
-      "source": "RTVE.es",
-      "publishedAt": "2026-12-19T22:08+01:00",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXI0OEw4cGgxemtMczlPOVdLWUYxejNxY3JOTGFVRkZmVnFYSWpsZGlBWDc1dGFoenU1RlhqekZqUGgzSWljWlNDSFFpeTNScnI2YzNjVkNsaWNnY2QweTJsd2steFZDaUZsU1RfZkhpR19DUUt4Y1YtNHpKSTlqRzB4cG90NWp3aVBLLVlQekJ6OFliVUl4MllFUll0V1ZNamRvdmMzd3ZCY3lTRjVOcQ?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "La ONU aprueba las condiciones para la retirada de sus cascos azules del Líbano - DW.com",
-      "summary": "La ONU ha aprobado las condiciones para la retirada gradual de sus cascos azules del Líbano.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-19T16:20+01:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2Zyc1J5T1dvUE5ZSDN0cU9QdHU5d0xIX3NIc2tPX2xZRDVxVnF4Mm5reExqSTRNTFlmOFp1bHNzX3ZzZi05c09mdm5iTVV1a3MxczFDMTc5cklQMzRTY0lOWl9OdXFnbGZVeFMxQUZPWmowT1Zqb0JSaktqYXg1SGdxckhyMEQxNlU3Tk15SWVOeWvSAZMBQVVfeXFMTmVPc3VUSkhtRGVwMGJGVEZtRkQ3UjY2Rm94a0JYNGxBWTFVYkFaVTdGQmtZaHh1eGdLR1Y4VGM4OUhqSmcxdXdWOW9hX1Fac2d6em83aDV5Ylo0NVZ3SEhEY2pLMDdQVHVLSFZZV1ZuNjl5bTNtc2xHcTVLMGFkeUlDd2J1M1BkeVNDdVdta28zblFv?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Lecornu supera cuatro mociones de censura y los presupuestos de 2027 quedan adoptados - DW.com",
-      "summary": "El Gobierno de Sébastien Lecornu ha superado cuatro mociones de censura en Francia y han quedado aprobados los presupuestos de 2027.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-19T16:01+01:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVV5dThOSW1UZ3JQOWVEdEFiNUVQZjZJUXBNOU1zV2Z1MVJvTkNjOC14SzFKNUFjdVlkTUo5aTFuSzJjVEpPalI0UVVqbFBEN04zenB5djFLUks0SG1IVHY1cndSWUpKQlJ1VzcwT2kwelVhQVVJSDZyWkUtN2k3QTRlS3ZNYU5WUm5MTElPQjlLTU5EUjByeFA3VkgyTW_SAZ8BQVVfeXFMTkdPQVppTndiZ3lxODZCdnlYOHR3SHMxSFhNWW14U1hPNG53MUp1VUJ6YVdWdENMWlN6M3pOYlE5MlA1dGk5bWFqaEdERVNuVG9LaTlBVElCZlB2TjBFQkNVQmY4OHR4bTlEbHFWSDJWeHdUd0dCQjNaOVJ6c2YyM0pQcXhMT3hpSXRGclBwN2dxSkJoTVdCLTZUOGJHTXkw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Francia: 73.000 manifestantes en todo el país y 370 detenidos en la jornada de protestas - DW.com",
-      "summary": "Una jornada de protestas en Francia reunió a 73.000 manifestantes en todo el país y dejó 370 personas detenidas, según las cifras recogidas por DW.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-20T00:55+01:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNazVxQnE5R2N6eVdmWERHcVkyRkQwOGRHSEFZSFdyLUpya1UwVmhGbVg1cnZPRC1Fc1RHRDltcnpvNG1tM2xpRU43N0g0RDVDemJjSFc0TGtsT3NFWmpoYTRPbl9tVGJxUXdVUFpwOE9vWGRYRGV6TXZyWHJwZDBXbnQ3ZmRNY3ZGQm9HMmJPcEVCa183SWZkcDVxY3hlOTA?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Detectan tres casos de la \"gripe del camello\", un coronavirus con una letalidad del 36% - Antena 3 Noticias",
-      "summary": "China ha confirmado tres casos de MERS, el coronavirus conocido como «gripe del camello», entre ellos uno mortal.",
-      "source": "Antena 3 Noticias",
-      "publishedAt": "2026-12-19T19:50+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3pPRnlXR19nTlpxWnh5M3k0T3JrVXFsbTlBQ3dRaXdnd3gwOWVSS0VPRzJaSk8yLVhVVzZ4TGhNdXJUV3dDclo0aVAwam5tNlpzemFrRm9fcmtWWHllc1NuY2hBeENBSmxxbXlpdU5FVW55UDVBMzJRUTdRNGVhWkt4allpNmxQSkVJeWQ1TzU2ODlQcGwtNm44Y0ZaSnNCOU5La2ZZNnVVZnNyQks1aWxidmlhWWpWLWJ0R05ONEJ3Rnd1TzV3Rk9MQ1pKM2Ni0gHQAUFVX3lxTE9XRHAzODBUcFFZOTB1Y0szU3RJbmdxbFJ3b2FNUDIyWFhaQzlqanFhcWcwQUNveU9yd3VMcENLR2FIVHZGNUxsbnNuUXBkdXp6Y0lUVmhwWG1DOTl1bFplWElLdzFQOF9JVXo4RGVIQ2hYa2k0cXlYVWFkLTVqMVplMHppZW1QSXc5WDQ0X1ZhYmYtVUlhbFZQaUotMHBZYTJPU2VjWmwxbnQ5N3NJZWF1OUlqdFlxelBWOGVxOENiNEFoY1BsRkZaMkJSYlNoN00?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Un nuevo superconductor alcanza temperaturas cercanas a los 0 °C: el hallazgo que podría cambiar la transmisión de electricidad - National Geographic España",
-      "summary": "Un nuevo material ha alcanzado la superconductividad a una temperatura cercana a los 0 °C, un avance que podría tener aplicaciones en la transmisión de electricidad.",
-      "source": "National Geographic España",
-      "publishedAt": "2026-12-19T21:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUGZ0V3owOG5jbUJ0OHB6M0wwQTJhb1luRFFuaDRvM1NGX2RzcXVMbmNlNlAzSW02NTd5TWxqaF94VzhyR2ViLVRHMl85WHU0Sng5YlNHUzQtX0hZbXJKMWpmSjVMZGlnYjItSTdtS00zM3JVSms5V2x5UXljSFlNamdYR1lGVTNqNXc5aFRyZGxEWnRwWFFaV3o1TXEtMTczUjFtVmx6S29KcEE0ZFhPY0RrNXpSX3l3b3lFTUtmVk9uSmp1bnVkRUxacE5pSnY0RmdyZ2ROTjZSMFNYZ2h4THBhZWxlOWRTODFaQXU1Uk5mTzA?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania - BBC",
-      "summary": "La BBC informa de la captación por Rusia de adolescentes vulnerables para envenenar a soldados en Ucrania.",
-      "source": "BBC",
-      "publishedAt": "2026-12-20T05:59+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SejZoZmZBcWRQMHl4Z0dqT0RMRGFiLW16SGJPRExLdUNfc0RUZ3NSUG9KNERxeUpkaG1XclRZMFJtRzUtaTJPTmJGNnd4eUJHYUUya0EycXc0YTA30gFiQVVfeXFMUFpmdFQ0ZHRzb1RjOEd0dmV5MFFkMGJaRzNSZ2FLcWJKV1otckRveEZkWFRVejdUWUN5eHBqclh6MUpMeGhsOTJ0QzNMZHByTG1HbzR6ZHlmalNlb2tWUkVackE?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "EE.UU. ataca otra supuesta \"narco-lancha\" en el Pacífico sin provocar víctimas - DW.com",
-      "summary": "Estados Unidos ha atacado en el Pacífico una embarcación que considera vinculada al narcotráfico. Según DW, el ataque no causó víctimas.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-20T04:11+01:00",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDRLYkg0N3Yya2MxME9fb0wzQ0VzVnpXalduRExJbmF6Q21WRndfOHFIbldrcENzVHJqYWNyM0Jnc242Z2FESXczS3ZsenQzRXF0b3ZEWFRCSVZ1V1FNVGJ5c2F2Q3dISlhvUVVrbWU2LWRVYmc4Y2dYZzR4QlEydVRMOEhjT2dRX25rMlk4V0hXTDduUUp0UlBJVXoyRHF2N2xIclp0WGJtRnBxVjVJ0gGvAUFVX3lxTFBneWt4MFdBWUM5R3UxVFozanE4M1dmV3ctSmc2SjFKV21tYjV5RVpONTI5blNWcTMwYWE3dS1GLXJTY3NhaUJfYnJTMENqRnp4YURhVTMyQ3J6OUxoNEdnY2JCUFpSVVpFZzZtNTc2RTRCM2lWTU5WdVp6VDBmTV83QXprZUtULVRpa3prLVNhREk3Yl9DQ1pCRHQ2VWJvNi1KSVBvU0xERERBNTYwNzg?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "'La bola negra' triunfa en los Premios Forqué - Diario de Cádiz",
-      "summary": "La película «La bola negra» ha sido reconocida en los Premios Forqué.",
+      "section": "Cádiz",
+      "title": "El voluntariado que despierta en las aulas del IES Sancti Petri de San Fernando - Diario de Cádiz",
+      "summary": "El IES Sancti Petri de San Fernando impulsa el voluntariado entre su alumnado.",
       "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-20T03:06+01:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNckhDaDNpV3JYem9DQlItZXdHVUVLakpMVzNaSUZNZDdQMGphZXJpeW5Jcm02QnBWdzRLSDBka04td3RXaWVtZWNVUlVDbnB1RVhPM25Wdnd2cTlSbFViTnZwVlhPZ3VSeEdfN01jblREZGc5NFZtbWZQVTR3cDhtcnlNQ1VVNXNHcy1tN29mOVpPaWPSAZMBQVVfeXFMTXJIQ2gzaVdyWHpvQ0JSLWV3R1VFS2pKTFczWklGTWQ3UDBqYWVyaXluSXJtNkJwVnc0S0gwZGtOLXd0V2llbWVjVVJVQ25wdUVYTzNuVnZ3dnE5UmxVYk52cFZYT2d1UnhHXzdNY25URGRnOTRWbW1mUFU0d3A4bXJ5TUNVVTVzR3MtbTdvZjlaT2lj?oc=5"
+      "publishedAt": "2026-12-21T06:01+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVhXZWJpNmljMm5GMFo4QlplSmJ5Z2pIRHl0UmE4bEtXdGVrVFdMUWJZVzRqcUJwM3ZfM2w3WkEydmI4NmR3VklDQnlJbE9GY1BZdDFmWTVMYllnYlMyNTdHVHo2elpNOWpzVDRCdUtfX3dIZndXVVFVaVdxbTZxakFsS1o4THYwQ2gxUTE4cjdlVDJ4RGhFWVJpZFlJck5obFF6ai02TVFNSmtwak5IMTFsZ9IBuAFBVV95cUxNSlAwazRhQXhtZFRBczEtSWk3R2FPSjNCNHpGX0pWV3gwaUhySmhDVFM2eEpoMkoycFRiUm9neEhySWtOd3Z1bjZBa2RRQ2lLX1pOQWg2eGpMMzE0a0pRdXFkRTB2ODNnTEFFcGxWS2NZOEQ1U0pCOGhYRENDMXBRdi1qQnZ5RFl5YjE4YmV1UUFKYVFqaGpzSGxJQzZmcWgtQmhZNmdSekZnWkg4UkVWMjlydEU1WVUx?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "El Gobierno indulta hoy a su fiscal general como último acto de la 'era Sánchez'",
+      "summary": "El Gobierno prevé indultar a Álvaro García Ortiz como último acto de la etapa de Sánchez. Según la información publicada, la decisión busca restaurar su honorabilidad y carece de consecuencias prácticas.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-21T01:01+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html"
+    },
+    {
+      "section": "España",
+      "title": "Los inmigrantes llegados a Canarias en cayucos se disparan un 80% durante 2026: \"Ahora viene la familia al completo\"",
+      "summary": "Las llegadas de migrantes en cayuco a Canarias aumentaron un 80 % en 2026. La información también señala un incremento del 120 % de los menores que viajan solos y más travesías desde Senegal.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-21T00:58+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/21/6b2826d9e9cf4ac97e8b4583.html"
+    },
+    {
+      "section": "España",
+      "title": "De McDonald's a El Corte Inglés: la patronal lleva la batalla contra el absentismo a los convenios y condiciona las subidas salariales a recortar el pago de las bajas",
+      "summary": "La patronal plantea en la negociación de convenios vincular las subidas salariales a una reducción de los complementos durante las bajas laborales. UGT y CCOO intentan distanciarse de un acuerdo alcanzado en restauración.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-20T23:10+01:00",
+      "url": "https://www.elmundo.es/economia/2026/12/20/6b1c2530e85ecee0288b457a.html"
+    },
+    {
+      "section": "España",
+      "title": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en el norte y el sur y mantiene en alerta el litoral - El Mundo",
+      "summary": "La borrasca Diane ha causado caídas de árboles, accidentes, cortes de carreteras y desprendimientos de fachadas en distintas zonas de España. El litoral permanece en alerta.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-20T17:09+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4UC1MbC1LVzZCaWVqVEg2dVpnZTZZUm82TU1LcGE5YXViQW1OXzhjcWxkTXRKV3ppMzQzc0RLa0xSSTdXUTBwVjhka25fODlNY0NJZ1VVaG5nZlZXdUsyRmIwZlU2SHJOVkdnQzdFWE1ud0pqN20tWHRB0gF6QVVfeXFMTnJNRUczMlBjeVM4dFlfNjFuMWc2SUF0aEhRWEFodFNCSVZjb0pyMGZTZUhqX0dnVWdaRGpFVk5DVC03bDZveFRGTEswVkVjWG9keXJHVEJlaUdYemlSTEo5Y0tFYmZBdFJVdXNGY0VDeFZuQ1JGV1lCbWc?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Un incendio en el Puerto de El Musel (Gijón) daña más de 300 coches eléctricos debido al temporal Diane - El Mundo",
+      "summary": "Un incendio en el puerto gijonés de El Musel ha dañado más de 300 coches eléctricos durante el temporal Diane.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-20T16:24+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQTZpOWtjLUw4SzlUMTY2UndTN1pfTE9Ud2t3Y3liNDNoSC16eG9PZkN6UG9oVmxHblFDTXNZUjN6ckltbkMzbG90eWpjSi10TWhxMDdUeTRrRjR0MVdBakxDdUlRUUotRVl5ZFlJc08xektmb2NycnBPQ3VBRk8zanF30gGCAUFVX3lxTE00QmdnNGJkdi0wRC11QVFLNzlEcU5ZaFhRd2RfLWpGX19qQ3ZwLXJENGUtVFBGV3RaRTVtRENnUktzYWpfQWhsdlFNTTJ4RnY3NzlQSk9kYlpuMkVNUTRMQ1Y1RUpqNFlJSXBPX1RkY1pzd050amtXYUItVmxRVU5PWGc?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Una mujer de 82 años muere y su hijo resulta herido grave por un incendio en un piso de Pamplona - El Mundo",
+      "summary": "Una mujer de 82 años ha muerto y su hijo ha resultado herido grave en el incendio de una vivienda en Pamplona.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-20T17:10+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lVXhNS1FQX242X3FZTEh2SEd3ZlRnZ20xaFJfMDVyWGdadFRMNk0wMDM1Unc4aHlOSTJmdVZfVnZ3Y2YtSHRyX1pRR1I1NnR5cnVlNzNRNHNRTy1BbmRvc19EUlozOEtsU21FMkZvblNnMWp6RkQtRG530gF6QVVfeXFMTWVpRGxLaC1nQXM3cVRWYTFOay11SEttWFUxVTR4UjJUWXMyMmV1cjNhMGlCbDB6NWtpQm82UGY5N3ZIUE9TQWptQTRaak1CNmFQQ3RoQWRNY1N1WDRNaXlqbXJiNVNVREpuUnFhNjdPNGx2NVBTcWlKNXc?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Artex, el agente de IA con el que han atacado a la UE y que podría estar detrás de los últimos hackeos a España",
+      "summary": "La UE, el FBI, Google y Microsoft han alertado del uso del agente de IA Artex por parte de delincuentes. Una información apunta a que podría estar relacionado con recientes ataques informáticos en España.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-20T23:09+01:00",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/20/6b27ace321efa09c318b4577.html"
+    },
+    {
+      "section": "Mundo",
+      "title": "El doble reto de Eisenkot: pulso en las calles de Israel y cita con Trump",
+      "summary": "El nuevo primer ministro israelí, Eisenkot, ha condenado la violencia registrada tras una protesta en Tel Aviv contra su Gobierno. Prepara además una reunión con el presidente estadounidense.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-21T00:50+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/21/6b281b9de85ece341d8b458b.html"
+    },
+    {
+      "section": "Mundo",
+      "title": "La ONU sigue sin secretario general interino ni una solución clara - RTVE.es",
+      "summary": "La ONU sigue sin un secretario general interino ni un acuerdo claro para cubrir el puesto cuando termine el mandato de António Guterres.",
+      "source": "RTVE.es",
+      "publishedAt": "2026-12-20T23:03+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcEVqZmd2Mk1GOXVfMzNuNkdvQ1JBX3ZyTnZoSTVZVUlCb3h6ZHVUS240YWhsLVJteGNwSW96bEdmYjVGamgwalpEMl9MRTJUUGhiaVREd0VaZldTeUZZME1obUJ2d2VSV2JHUDFaRUpRWnF0Vy1FbklmRDgweXVvZ0xNMnJLVTZndWNOVVlGdHJwY3FfaE1HNWpTN2NYN2JiRVFqczY4dkJjRUVZOGY0VnNBbjA4SF96aXlHVVFpWjV0OHk0NGo4UV9sbEhpel9hcWlLMzFqMk5zTkctOUlYUmFjVWVPTDYzRldLMA?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Hutíes reivindican tres ataques contra puertos e instalaciones petroleras saudíes - DW.com",
+      "summary": "Los hutíes han reivindicado tres ataques contra puertos e instalaciones petroleras de Arabia Saudí.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-20T22:20+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkNWMmFRX0xWUjJVWTRuZWdYTW9DV3lSdlVoVlYwaUJYX3BLTHJWZkVOZEpLQmdrV011U050UUhSdWtsQzRvRllhLUtLU3QtTHp0RU15UEY2U2ptSkk0WWZyUzF4NEgtTGZXQkJSNlQ5cEdJcXFzRmljOGVtak1YaW5yQndtWThLMTdfdVFQbUptNnRsejFQVWpwUzB6UVlxQUxSdG94RdIBpwFBVV95cUxNYl93eDMyOHhTaWItZFBZZTVRcjBNa0hRWElybk9LWThBb2d6MGJJanJoV2J1MWY1M1lLX3dudVhiUXU1Xy1xaFNVZUkxSkNvbFFRenp3VTFYb0N4bFRNWTJ0Q2lBLWgwbnRldGtnRVo5MTJIOWNfRXF1RkowZXV6eW9qWF9vNXo4UHRNMWdKSWpWcFd0dDVZNEdPRnBOX2g0eVJQQnNqcw?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Ucrania ataca de nuevo el puente de Crimea y asegura haber inutilizado la vía férrea - elDiario.es",
+      "summary": "Ucrania ha vuelto a atacar el puente de Crimea y asegura que la vía férrea ha quedado inutilizada.",
+      "source": "elDiario.es",
+      "publishedAt": "2026-12-20T17:51+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObDJPZFRqenphRGRNdHgwOTBzNmlQQzF2VWdFVXQ1V0RBbTBRRm5sNlYzOU9kSXQ4TVd4QlQtM3ZuRmxYbDJHNDBJNnpOZGRTRmd2RlY5TjhERmY4N1NDeWRVYmxINFNlRDhMYUF5djc2ZkN6VjFuR0hjdk5ZR3o5aG5ONXgzSHpnbGZ2dzUwSjlvWkVXckZMNWFibE5YMHU4RDR6SjNobjRHZUN2czJlUFB4ejYzZ0hIT2lyWTc3SzdCUQ?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "La OMS pide treguas en el Congo para frenar el peor brote de ébola - Euronews",
+      "summary": "La OMS ha pedido treguas y corredores humanitarios en la República Democrática del Congo para combatir un brote de ébola en zonas afectadas por la violencia.",
+      "source": "Euronews",
+      "publishedAt": "2026-12-20T15:21+01:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEFiRzZvQ0RmWUl0Q2JoaWhOV1dBLTcyUlI5QlYzZ2NYZEZwYS0tQUNUS18xOG5CODhENmZzSVE0b1FrVDNZZ3diT2N1M2xXb1pJWmVzUGh6TFdpTVJTOFhhSTRGZndfYndTdHhDUkdlUkNBWVUwVENKTHQxaWdEOE5NNExtUndwR2NYN2IzZnZ4MFVfWEhKRFRzMDUtclVBSnhDc2VmSWNLM1I0?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "La ONG Foro Penal contabiliza 243 presos políticos liberados tras el indulto en Venezuela - The Objective",
+      "summary": "La ONG Foro Penal contabiliza 243 presos políticos liberados tras el indulto en Venezuela.",
+      "source": "The Objective",
+      "publishedAt": "2026-12-20T16:00+01:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGJzNkl3eU9RU1lfUW1CLWNiYzE3VENVUmNtemdOSkNpVFRfYXUzYmxrd2EtYmtveTlILUM0UWg3N0NnSTBOZFhBSXNVN040c29zSFU1SVNqTWdBWmRwaExzMFVHZXBZakpkcHV5UEFpSVJpRDBGWjlBVUMwLUhLSFBzT1lQU0ItNGYtdGFGY216TEtuMW51c1RUdHBiSEZNUFNlSjZpVGcybnVnbTI40gG0AUFVX3lxTE04bldUejgycHZtYXNlTm5JMmlrSHBiTEYxNVpYWkZSV2NRbFdhbWNSWmRWLUhFajlCSUJocVM3a1ZsVHp1UDRab1JBWlVkYUdRY0JiYjE0TllhdDRPSjh4bU1TaGdUdHctQUVBMkFoVkJ6WDYzVGVEUXRuRi1jcldnRHpMSndBcmRyVTNMUlhha2xCaWFqVjZuLVlMdzB3ODdGb245NHFlX3pHMmVQNHJYS1ZKSQ?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Senado de EEUU aprueba más restricciones a exportaciones de chips tras escándalo de Nvidia - DW.com",
+      "summary": "El Senado estadounidense ha aprobado reforzar los controles sobre la exportación de chips tras el escándalo relacionado con Nvidia.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-21T03:34+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbmRqS3haTGctSE1pMXZHaHNfV0pfRFVlenZIcDdxTjl3WkY0clp2YTBibER2aXZxSTJXRFUyV1ZJU1JvYWRLLTRfb3NremhWUkc0ZEcxRm5oMmk5czdhN00yNno1dzFOaWNXUXA0TVVHREp6UXg4WDRYZWdzWDg2QVBBS1RrMWhzZFpOR3IwYmN0Q3h5TUhxbWwtNk5oalp6RFJJLWc4WEFPX0nSAasBQVVfeXFMUERGblJYUElfZXBKa0ZuWEpmWmxUTTNpT1lNMUhacEg0a21HSC1VcXJnQjBsMER6eTRnQVNkYXpMcTRoMTA0amt0dzl1VlZqOUNtYVNSb3NGNDZ2QUJXTXRhd2pTdDNnM3BjRW5qNGxQWWd4RXVmdTBuaXU0RzE4MnBGV1BhRXpGUk9JNGQ2ZVVuSXp1SmdfM1k5cjFoR3NIUnFRWDJnNmZFSFhr?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Jordania ejecuta en la horca a 9 condenados por terrorismo y la UE condena el acto - Euronews",
+      "summary": "Jordania ha ejecutado a nueve personas condenadas por terrorismo. La Unión Europea ha condenado las ejecuciones y ha pedido recuperar la moratoria sobre la pena de muerte.",
+      "source": "Euronews",
+      "publishedAt": "2026-12-20T13:27+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjkteFJ6SWc5ZDl3SkFFZlRrUFBrN0htOTc1bTZZeUVXaHY5blg2TFI3U0lFaUN0YXFzQzQwYW1vNFRIZm5VdVlLSEY1c1d0S2NUeFJWTDVjZUdQM3dwQ3hPdDBnbXVCNVpvdmg0MmFaV0tkZDBUN1RWNlFBZjZJa3VsZ21rZThLWTE5bFhPMzZ3T3RzUTBJVDNWSUdYV2Vja1U0dHB0a0hZOHNrMm9zOHhMdnhyb0lr?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "La lucha por unas aguas tóxicas pero vitales: el pacto del río Ganges se agota y enfrenta a India y Bangladés - El Confidencial",
+      "summary": "El acuerdo sobre las aguas del río Ganges está próximo a agotarse y genera tensiones entre India y Bangladés.",
+      "source": "El Confidencial",
+      "publishedAt": "2026-12-20T13:10+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamotcHE4WjJTS0JvRFB1enpjcmEyNjZyYVhDN0laV19Hd3E5by1rN1lGeVRPN2hybFpwdmp4VjlqRF94aVVfVnB1SmJnUkoxanFYbWFSTDJKcEZUSjYzbHE5YkFBaWRNZl8zUkVGbnkwOHpSTU9kX2NpcURXY0NxcC1aRjFySjZyNzg4bnl0M2x5WGpYcEVKYUh1aVJPb3gzZktPQ1pJTFRybGExWl9iM0l1ZGN2SEVFNEFrbDdTek1acXpnLXpYSjFn?oc=5"
     }
   ]
 }
