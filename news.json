@@ -1,168 +1,152 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T06:30+01:00",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
       "section": "Cádiz",
-      "title": "Cádiz escala a la primera posición del ranking exportador andaluz en el último avance de 2026 - Diario de Cádiz",
-      "summary": "Cádiz ocupa el primer puesto de Andalucía en el último avance del ranking de exportaciones de 2026.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-26T06:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS3JUaWR0dzdVbWdqUlhCanEzMVlwLWJIOUpUOFZMWlYzcl8tV0tyaXR0dWt3dXpQWFlheW1YM0RWTm5OVzBtZW9HQWZCRVpRSnYxeElzMFZMdU03ZEE5OGdETHcwVXNPMGxyRjlfODZxZFI0c2JHZzQ2bzhDa05USjlkNHZpYUQ1eW1YUUFWLWpZSEVlZmFkVW1rV2ZzZGtVdGZVMGdvZzlESkMwZlhOa0d4NUNLSzZaSm1HZDRGSWh0T3h50gHKAUFVX3lxTE1pYkRxQ0xaUDNUeFhvWU9VUzhfb2Z0VWVmM08zWThhMGFGbTVmMXN0TkNTbWcwZURYZjR2TWVoNDZUcWY3SXhOQXE3aW1kSXhtWklJcUxlM1ZnMTFZUl9CeldiNFhuNzFjMFkzR0NkV3hRX08yUVJhWThHSldKaXdrdzFJdGk3UXVLZXNjcVNBQkpBV2VadUxwTHBaemJYYno5ZGZqeVA3X2tKdjczbExad1FlaUVyQldXUGlfY0R1U21vczFRbTJnOWc?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "El albergue de San Fernando pasará a manos de la empresa municipal en semanas - Diario de Cádiz",
-      "summary": "La gestión del albergue de San Fernando pasará a una empresa municipal en las próximas semanas.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-26T06:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDBrZXB2dEhxYUxrMktRZEtvVWd0ZG01NWVfWkYyR3VZOTUwbGNKdmZQaE14TFV0dEc3R1pKV1Fudmd6Z3ZBakpEVnFmR1N4UXdJQjNDdm1zVXFDekdISUwyRlVfQkpraXRIYjNodkNreWFtN1FSZ0FiMHBjLWdMZlp2bmhzQzR4eC12aVFEOTNYaGU2Z1FKcFVCVFBsbnPSAaQBQVVfeXFMUDBTNjVxanlXRlVHZjVRc0xIYUtzeEh4RnRUQW5NSUMzOVdJRHVpMDdoN2FDQVhuWEpUb2dGcmR0UW5ZS0RiTllaWlBPU1Vvb1lKWHFuQXVHUlBBNVY3WGwzb2RjNU9UdTVFbllUcy1kRDdJb3F6cVpKemR0NnVaWmVaV2NzMmpBa0JPNnl4d2RsVVhzNHFCSGs5MTg4Zk43Z0hiRkk?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "Una vecina de Cádiz pierde 16.000 euros en media hora y el banco deberá devolvérselos - Diario de Cádiz",
-      "summary": "Un banco deberá devolver 16.000 euros a una vecina de Cádiz que perdió esa cantidad en media hora.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-26T04:52+01:00",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRGdmanc0X2RUR3dHV3ZnN25Td0ZOYkNJODZjcFE2TUxtNENLcjNDaTVkTGN1clFrcnBoRTQ4cjU4YlpvczlQR3gzN0FTZU8wOHNsUTVuRzRLN0Q3OHE1Zmh2dE9kM0JNWHdBbGRSYnFVWG11TDM4a0NZOHN6UlpQUXQ3RWR6d9IBiwFBVV95cUxPSTVma2kxWHJ6NEFrOUJpQUZaMzVmQ2JxOHcyYlRISHI4NEN3bVRqWjVyZ2xrM0gtMl9jVFk5NmlQcGU3eFpXd3NUdFhiODlsc3U1QWRDN0wxNmxtelhiR25iQm5uQ2RKQ0N1RVE4dC1Ub01GOTZTQWhLVkxDUlNPdk5PcWtabEZzLWw0?oc=5"
+      "title": "La 23ª Regata de Año Nuevo reunirá a más de doscientos regatistas en aguas gaditanas entre los días 27 y 30 de diciembre - Ayuntamiento de El Puerto de Santa María",
+      "summary": "Más de 200 regatistas participarán en la 23.ª Regata de Año Nuevo, prevista del 27 al 30 de diciembre en aguas de la bahía de Cádiz.",
+      "source": "Ayuntamiento de El Puerto de Santa María",
+      "publishedAt": "2026-12-26T16:55+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPWFhRaHhSUTRnYUZfUWdRTnkzSDJ5aWRVZHRwNWZoZ1BQNW5ZRzQwd0FuNGdfXzJfdGRseXp4VVFTRklGWW45dW1KUWNnWWhrUGU0NkFBWkM2TGtUdmlEZXFST1hQd25BQ3JMSWhzNllObDhsUUFVOGxuR3NvZjRLTDc5MUV0d2JOMkkyRTNnTU5oVHVkbWxzaTJkenNzRWhocmhlOWI0aURXZ3dIY0hDenptMzMxWnJ4VUhpeUtCWUV3UmZHei1fS2oxS2czOTdGT210aWxESm1PNzZydDVkTTB0V3ltRDZ4dUNxVlgtNnRvcEpaMTc4bWN6THNkSkV4blJhMHhvVXNRZzg1d0NTUnBOMlZTWnRFdEdHR3ROWE1DNFE?oc=5"
     },
     {
       "section": "España",
-      "title": "Los 51 días sin AVE (otra vez) que han asfixiado negocios y han dejado una factura en Andalucía de \"al menos\" dos décimas del PIB",
-      "summary": "La interrupción del AVE durante 51 días tras el accidente de Urda ha perjudicado a negocios andaluces, especialmente los vinculados al turismo nacional. La factura se cifra en al menos dos décimas del PIB de Andalucía.",
+      "title": "El bucle infinito del caso ERE: vuelta (casi) a empezar tras el borrado del TC avalado por Europa, pero sin final a la vista",
+      "summary": "La causa de los ERE vuelve a la Audiencia de Sevilla, que deberá dictar nuevas sentencias siguiendo las indicaciones del Tribunal Constitucional. No hay un plazo definido y las resoluciones podrán recurrirse.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-26T01:16+01:00",
-      "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html"
+      "publishedAt": "2026-12-27T02:18+01:00",
+      "url": "https://www.elmundo.es/andalucia/2026/12/27/6b2bfd1bfdddff941d8b456e.html"
     },
     {
       "section": "España",
-      "title": "Las empresas españolas puentean cada vez más a la banca: el crédito privado se dispara un 7,5%",
-      "summary": "El crédito privado a empresas españolas crece un 7,5%. El Banco de España vigila este mercado por los riesgos que plantea para el sistema financiero.",
+      "title": "Lanzarote declarará la prealerta por contaminación marítima tras encallar un barco con 1.500 litros de combustible - El Mundo",
+      "summary": "Lanzarote prevé declarar la prealerta por contaminación marítima después de que encallara un barco con 1.500 litros de combustible.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-26T00:40+01:00",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html"
+      "publishedAt": "2026-12-26T16:02+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTdXBMWWlyZllTLXRRQTg3azVxVHdZbDhpX2ttTW1jcS1jZHZ0bUxvYjdPbUhwQkhNWnFsN29jd21WaVZVZjVoRElDN2toenZvdTl6d3BzNnprWC1yZ25jZjhNNkJkT0tZTDNBVDRJS2sxR2FreVJac3dR0gF6QVVfeXFMUFYxbWtRVEVSS2ZEUTNLLThFYjFSWUoxVWRTVHpzT1pjbFlEd083cERSMS1FZWdoMS1hby1idWFWOVRRY3c4dXhJTWFkdDBxVUFiSUpQRTF1WDJVRm9vXzRXQWs2X1d0aUZZR2pvY1VGLWhlbUwxN256U1E?oc=5"
     },
     {
       "section": "España",
-      "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del 'caso Begoña Gómez' - El Mundo",
-      "summary": "Un juez ha archivado la causa contra el empresario Juan Carlos Barrabés dentro del caso Begoña Gómez.",
+      "title": "2026 deja al menos tres menores asesinados por violencia vicaria y una ley que avanzó pero cayó con las elecciones - El Mundo",
+      "summary": "Al menos tres menores fueron asesinados por violencia vicaria en España en 2026. Una ley sobre esta materia avanzó durante el año, pero quedó interrumpida por las elecciones.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-25T17:27+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54azlZemM5Y2VnbVp1czhJUTNIdDNjUGI4TE1kVmxjQXlmazZUdTk0bTRHNk5QblpleXNDWWhCNTZyMXpOOHVNQjB6UHkxVlUyQUN3b2RfamV4OXNaQTJFSkR6dnV5OVNIMmJEdVJxZXFfVmZHRW5IUzdB0gF6QVVfeXFMTnpwS19WdGF2X1dvalREQkQ2OHdfbWRwV2F3Sld6aUoyWEZZODJoNWlVSTlTX2FRY01RNTVGRGtIYktXdXZFTmNJMFZMUVk3bHUxWkJRMkMzbGMzc3R2RDVkY0dfWnpSdFhBQjI4ZlVfSDFVQ29WdTlHQXc?oc=5"
+      "publishedAt": "2026-12-26T12:55+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzUnIyQlJmeWlBenRKZVVqWlQxTkpSbm5GVjdhNkp0OHB2akdabjR5eXkxRWtaZ3h3cFQ2dDJNNEtkWVJYZ3FBSE9KSmFXMGdBMjZkcXQ0dk1IYUtXQjA5enlQSTdWUUZ3MDQ0VGdyQi1MM2piTEV5emtB0gF6QVVfeXFMTklLV3d0MHhVY255UVZwaGZGakdvSGFyNzU5elQxOWdDc19PWnVmZ1BPS3RidzhOS0hCSjhwN1ZsSzBBUFBpNV9lLVhUMDNwMVNSVm1WWU5RdGl5a2tjZEJzTWxzeDJlRW9rMGhfbXlQbHNfUHFGWUFhQXc?oc=5"
     },
     {
-      "section": "Mundo",
-      "title": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
-      "summary": "Estados Unidos restringe durante 24 horas el tráfico aéreo sobre Miami por «operaciones especiales». La medida comienza a las 8.00 de la mañana del sábado, hora española.",
+      "section": "España",
+      "title": "ONG de infancia lamentan que España cierra 2026 \"líder\" en pobreza infantil y piden a 2027 una prestación por crianza - El Mundo",
+      "summary": "Organizaciones de infancia alertan de la pobreza infantil en España y reclaman para 2027 una prestación por crianza.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-26T03:00+01:00",
-      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html"
+      "publishedAt": "2026-12-26T11:54+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhRU1va2ozenZtTmlwSTF4cnJUSUZDU1lDODZEanh6WkxmcURuWURlVXRaYmJLRHFJLVhhNDhXVTBHTk9QQ1VRUDZJMk8tbG1FVzdueFJyeXFrUUFFelBxVXhGa19MUU1LTE5peFBYVWY3WllRM1F6R0JB0gF6QVVfeXFMTW0xRU8xaXFlaTQzYkthd3h6NHpFTEFoZC1WY2ZJblBuYW1XQ1A2UmRfMndMQU5DaXh0UXVIODZBR0V5S254ZWdudkRPdmluaFFRRTFScTJOYVlGTFNEWTcyYVFVMTdtaURiQzgxTTZVdm45NFd3WHY4UEE?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Detenidas 19 personas y más de 6.200 plantas de marihuana incautadas en la provincia de Toledo - El Mundo",
+      "summary": "Una operación en la provincia de Toledo se salda con 19 detenidos y la incautación de más de 6.200 plantas de marihuana.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-26T12:38+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQnRyVmNMN2NOaEttSkJDUkZzTzJEUXZaZk5HUWNOcm5ZSW5JRWRQSUxjaG1VR0FCZkVuRURrYlRET1lMZzZpN3dXYWVTdHRhTlJJUnZSeC1JcHQ2TVk5Q0F5WWF5UzA0NURtRk1VdmFnT2k2MUlLUVVDdzRjR1Nadkt30gGCAUFVX3lxTE1DdFY5Q0VVeHR4VGd6SnBfX1hTNVdCQnRidm9vVEVWZVhGTC1rR0pJbUpnOEFlbXRNazhQWmdoTU45cG14UHVBSW1BckJSMVB2UGVlS2VpU0NZeWMtS1pkNmhQNjh4ZDNPNnFLdndHUktWNG5PWjhPT1NKb1F0TjFvU2c?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
+      "summary": "Hernández de Cos será el próximo presidente del Banco Central Europeo. Según la información disponible, ha afirmado que no aceptará instrucciones.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-27T02:18+01:00",
+      "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bed9fe9cf4adc1e8b456f.html"
     },
     {
       "section": "Mundo",
-      "title": "China prevé \"caos\" en cadenas de suministro si Trump firma la ley de restricción de chips - DW.com",
-      "summary": "China advierte de posibles alteraciones en las cadenas de suministro si Trump firma una ley para restringir los chips.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-26T05:07+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTU4X2MzV0NpUFU1bEFGN3k5Qk9DSHd3WThHdk1HWHdEc09HRzNESXltZFNHSjd1ZmJiTFJJMkJUTEJQNlVZSHMzMHk3LWVrTV9wdk9scHB0MDFKZVBIZjhrenpTUlVXbERSeWhCU2JmRHh1aEJ6OUxuU2w5YjY2c0hWOHZTUlBrMk9kY3laZkRzZTFTUElFXzRDZURJQ1lEb0VNWFFzUjjSAagBQVVfeXFMUGUtSHRJZUpudXl6b2NyLUYyODQwODNZM3A4Qmxka3JuelRra2pHMzgta0JHdGZuNUVVM0FCYnNFdjlHdlU0enY3N1AwSk9ONmhJWE0zY2ZfYW1uZGZCSWJFVjJHc3hNVGJLN2d1SXRfdHFoVlQyQTlGUjVwSjVFOUw4TVdEbXhxZ0V5WUVFUmk1ZkxqQ0RsVmdIckU2c29MZFdveGxrZEdX?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Incendio en un ancianato en el sur de Brasil deja al menos 13 fallecidos y siete heridos - DW.com",
-      "summary": "Un incendio en una residencia de mayores del sur de Brasil ha causado al menos 13 muertos. Las informaciones recogidas difieren sobre el número de heridos.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-26T04:32+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzZDa3R4X1JFdHNYLVBnTXMtaXVBSWdiNnpWX0NBTTVCSWN1Y3BQZ1JmZzNnUk56V1UzckdncVhoWUo4Z2tyeDhseVJtRzlPUGp1bldBUjExazdvYTFUQ1l3RUs2QzNycU9xYUw2c04wQUgxMldybk9aYnhVOV9va1FwNTVxcm9ZUmRZa0NHamVzd2ZZMUF4OHYxbzNaSWJIV0JR0gGjAUFVX3lxTE5DVW82MmhpWlNoWEtYWHRnNXR6QXctY1MycTZYbDI0Q3d4ZzVVR01mOVZja3ZBLTVoaGtad0w0Q0hFX3hILTNPQjhfTUNIUEYwOVMzQTNLVnd3dWUyZ1R1cjdOR0g4TlNRVFFpWi1sTml0dUwwNEowaklLamhCdnFQRi00ZndLNmJTM2w0dGFZOXM1N2RSZDNHbGhyUXMtdWVDNjg?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "El Niño deja al menos 17 muertos en el norte de Ecuador por deslizamientos de tierras y lluvias torrenciales - RTVE.es",
-      "summary": "Las lluvias torrenciales y los deslizamientos de tierra asociados a El Niño han causado al menos 17 muertes en el norte de Ecuador.",
+      "title": "Serbia elige presidente este domingo en unas elecciones marcadas por la explosión en Baric - RTVE.es",
+      "summary": "Serbia celebra elecciones presidenciales este domingo, en una votación marcada por la explosión en Baric.",
       "source": "RTVE.es",
-      "publishedAt": "2026-12-26T04:01+01:00",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXRKSWlBNi1HYkNYSlR1NDl0MUJ2MTVnY0d3MkN2YWk4cTMzNlpWV05mUXNLTGxraVFOeklFUDgtaEpNUlhEdEhCcmlPdnJRRHlzbDgxa0RVQm5hY2ZyblVBVDBqQTI4QXE4emRpWS1mLXd1SFRoNUk0dXZqV0ZPeFVNbFZ5Q0pHaVdORkVpVjhrNjdMS0ZXVXM1cWlSWDVfdWhoLXhkdm5BazNDMHloSEhn?oc=5"
+      "publishedAt": "2026-12-27T00:45+01:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTTc2U21zZURJSHVIMmtEdlVCRkhDemlMRnNNLVpURzdsSUJVXzBmUnpVOTRuem13M3FlXzNiZkdaQmY1bmVVdHQ3bnBqZVRlY01hZkRtZ0FhMXdWNXZiZV96MnVGa2NudjV4S1B0RUZGWFdtb1ptWU85ZWpDNjY3Q2RGZWwzc0NjalBWMEZReWJzVy1yNzl0N0xNSWFXODNnNHZBT3NiX294T3NmQkdxR0xUbEs?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Termina la tregua por Navidad entre Ucrania y Rusia - DW.com",
-      "summary": "Ha terminado la tregua navideña entre Ucrania y Rusia. Ambos países se acusan de haber incumplido el alto el fuego.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-26T03:44+01:00",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ2tNV3pOZjBOQ2RkOHZOV3dDWDZQS2w3SjdIWEtNdy1ucVBZcFNYaFV3blBVdDJ4XzY2UFpBejNYRkFaYTJaZU9zemRPRExEWTVkOVlSWXFrZGw4RndZTDdKejVkaUtqbUZlRmR5eEFIbFNtSFFBdmdLaldoLVNzNUFwa0FjNlJSWDNQbNIBjAFBVV95cUxOeEVEckhDWUoyT09DTHcxc2lfdnBnNXZVb0steE14LTJla1F3ZXZNdkFOQU9HS25ZeDk2S25rODBSd2Vfamg3cTdreTl6dURnV2lBZlJrSTFTclczTGU5OUtFejlPZU5FemdYMVlEQV9IV3hycmUyTFl2YTZyUGtSSlhyODRacTlCby04aw?oc=5"
+      "title": "Finlandia no descarta \"ningún escenario\" ante el incidente con el misil ruso derribado - 20 Minutos",
+      "summary": "Finlandia derribó un misil ruso en su espacio aéreo y ha pedido explicaciones a Rusia. Las autoridades finlandesas no descartan ningún escenario sobre el incidente.",
+      "source": "20 Minutos",
+      "publishedAt": "2026-12-26T22:59+01:00",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbGNib3p6YjlvMFhvTURGSFlJbFBRX1ZnNVRFRm5uSkNDOUt1Q2hxTy1qbHl4Q1YwbGtJV08wNnBCTU1mNFZGUkVkOUtqVGVPMWlhdFZUTWVmcWdMZ3BQLWEzVFp1dno1RGRqeGJWNFVDRERTcHFnNWlmVHZPUHJaZWVGZlBqR0tuTDFtNThWWDA4SXE5blBSMVVfM0ZwVXk0NG1RNG1rTGQyeVNEV0lzRXVpZ2gwXzloWl9PUjQ1OXYybHFlS2M3YmxnakfSAdIBQVVfeXFMUG9WSl95Zkc2VTRQRGN6SDZyQVJZVGQ3NjVmVTdOcWxCNFdaTDVMTHZ1N3dXcXQ1X2xzRGQtYnprRkYybXJUN2pWYUliRkNtQVM0YzZuWXpXTjNZMkFLM3dPLTNvRXRmUHF0T2pyOVRFUDdXNENzdzAxM1RaS3JIaTFnbEhVektOeUJ6N3ZOUW0zaW0ya2lKOElVUU92TXlpZW8xVTJ2RndvY2pCcjhwSERwT1BONm1FbXpySHl6VlcycDVLT05ld1YyRE5RdnhlaVR3?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "El grupo armado iraquí proiraní reivindica el ataque del jueves contra Kuwait - DW.com",
-      "summary": "Un grupo armado iraquí proiraní ha reivindicado un ataque con drones contra una base estadounidense en Kuwait.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-26T02:59+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHMmFLQVNOMmJRQkdGVndoTU0wN2xMUjhVVXRJaHZ1bEtYajYxWWZ5YkYxX193MmtFNEpSQk1pNGRaZmpxazYtRklZRWRZUExJTDVQWXZ4bGhIRnRkYnNQRS1iV0xYeGo2a0FXX0lSb3l4Qk50bHpqY3h6N2Y0b0JyMFF0bXNZcllPTklONzZYTHNMLTEyYkkxQThOWTZYVWVwRER30gGmAUFVX3lxTFBVSF9OTXRvdTJESktINHR2X0hEM2N1TUJ5SmpPbjB4cXFGLWt2MmxfU0VnSDQ0cmJXNVZGTjNzMm1Sb091dWhMVEQ4ZThZRFhDNVhJMFhKZjdDWmF0cWQ5MjhfMGtEOGVSRko1aWZnb2o0N3pmVUZfYkZUanNqTmxhMDZZNUx5Rk9Wdlk0SHhRWEdvRjJFay1UMVAtRE1Fb3FxU2pTVVE?oc=5"
+      "title": "Polonia denuncia que un dron ruso ha violado su espacio aéreo - RTVE.es",
+      "summary": "Polonia denuncia que un dron ruso violó su espacio aéreo.",
+      "source": "RTVE.es",
+      "publishedAt": "2026-12-26T22:43+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX3BsRDJUYUxTclZIa0RFVU9qNkNqMU1fSmZSMmJVaGJCZXFkY0YyTUNCWnVaSVVGY1JFX3FEanpPcnJYQ2o1Ni1UXzdESzdBTEg1bkJmMzZFSzZvMzlMVWdvODVlVjdMNVJZRFV0cEwyQW1MSzNXMGN3V2R3R2NfOER2akdlZ21SMDg3QlpVenJhcVdYZEhKR0xKZkJSemY0NUlHazFlU3F1bFNRUVhpSmFZM1FNNElmVk16T2JXekw1UmFZT05ERFozdHFkTUFrZ1dKanF1TU9PS1V1ZVNTSFY5Z3FnRXhfQXc?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Perú: letal alud deja ya más de 70 muertos, otros derrumbes mantienen varados a cientos de personas - France 24",
-      "summary": "Un alud causado por fuertes lluvias en el sur de Perú ha dejado más de 70 muertos. Otros derrumbes mantienen a cientos de personas varadas.",
+      "title": "Simpatizantes de Hezbolá retoman las protestas y bloquean la vía al aeropuerto de Beirut - France 24",
+      "summary": "Simpatizantes de Hezbolá han retomado las protestas en Beirut y bloqueado la vía de acceso al aeropuerto.",
       "source": "France 24",
-      "publishedAt": "2026-12-26T01:26+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVW1hUzhZd1RoQ1lHU0x4UGpQWW5McjEyQ1l1dGJkV1lseWtFcnNuREdVQVc1OS0tdDFaVjduYlRaNXFKTmNRNnZwMy12NmZONktyd2dKYUlpNW9XbzBMbEVfM056S0ZDTUVuQ1RlRFdIZWZ0LUhDd2xtY3ZVbmstN0wxV2t5dTlLRzdYSVRsazNXZ0ZMWjFfamxua05uTFl6VEtCUjhxVWctT0FsUUg5cWJMTlZZQUVPd003S1ZjdkppYnNZdFlZVFo0QVVQYnI4Zzg2c1NXV2I2Z05SWFpMWlR4ZzlqLWg3SmtNV1pDaTREYzVnNGdj?oc=5"
+      "publishedAt": "2026-12-27T00:05+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMms3aDdKZUMwbkp6WWR2Rl9xMkM3d1BJaEw5QnFJakdUZEw3ZTEzX01idWZPSGNMMVcyVUVGVE1hOTNOUW5yWTlrOVBaSFNyYU9RaFdxWDJTSGROdVk0Y2J4NEl3VnJjVGQ0MmRSSm1NNGZOajd4S05BUFNacnhXWGZSTHlidURUamFSdWNfTlduTDRqT0VYemZ2U19vRjFxUGhnWERTNEdBN280Rml3VElkVjhUcm02YVhnSjRZVDdxeDdVNW9lQlVtYTcwa2JZd083Wmg4dldmYUdiclJuU2dIdw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Las fuerzas de paz de la ONU abandonan el Líbano tras casi medio siglo. ¿Qué sucederá ahora? - CNN en Español",
-      "summary": "Las fuerzas de paz de la ONU se preparan para abandonar el Líbano tras casi medio siglo de misión en el país.",
+      "title": "Brasil: Sao Paulo rompe récord anual de calor por tercera vez en la semana - DW.com",
+      "summary": "São Paulo ha batido por tercera vez en una semana su récord anual de calor. Río de Janeiro también ha activado la máxima alerta por altas temperaturas.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-27T04:31+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVllclY2cmpGMGF4VmJBZFMzdDlPV2VMZFFaeHlCTVpjWkMtdjlhS1lUYzhoNllMNGJ5LUZUNVpnRWZ1NkRHUm1jaENNUXl3Q0RQV084N0h5ZWJ3bkdHZGN5NjVjRmpvc0dGYW1DTGRVN0tueFI5ZG1iV0Z2TUN2M3h5WHc1Y1pyejd0bUhobkNueFJKQXk4aFpSeUxEdG5HWUtQVVVRQdIBpwFBVV95cUxORGh2cUdZaHZQVXdPM1BGcXdmNVdFOFRGQk1OX1R1emhXUjJTOXBqT3RoMklMOGtzd3JxdWxmY2ZwX3dxLXJCT3QtLUZtcW9PYU9fdFZwSHZnbkQ1eWRsZEt1Xzh4XzVMLU5qT2RuQWtWVU8wRFk2Q091MnBXQS1vR282ZF9HNEJ0SE5ia1NNcUhLaU1wTHYzVlo3bi1laHExQ1FxUnJGSQ?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Al menos 20 personas mueren en una estampida en un reparto navideño en el norte de Nigeria - DW.com",
+      "summary": "Al menos 20 personas murieron en una estampida durante un reparto navideño en el norte de Nigeria.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-26T22:20+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOakZpT2Z6UmFrTW1raGNCN1lHcEhqOVA4VVNXU1RhZlBjYXFVUWY0dzZGTTlLVmFpQkZYQ1J2NWhrQ0p0NEVQd1hMWUExTzlPZGhjZmlOM3VGWFJod2J5cmRhQU4zVU9XTFFmLTZEQ0NEZjBlQnBmUTI1YjJueWt4UGI4SlhvajZZYnR2ZXBIOFdmOC1fSGFoeGxGc0lwQVVWRUVKNC1zZ0R6Q0HSAasBQVVfeXFMTl9iUUVFclM3S0pHYS1LVUY0cFNoVTZVeFA3X001UVAzLTIzWWxtRzh2aXFtUE1VSTNFTTN0bktVRWxDbi1wU0daYUJoOV80eWdLRGMteHZBTm9TeHROZjRtdkthbFVCc1NuRVFXTUpXb1hMM0xhYmxHcXFEMWNxaGFlTU94U0tlT0tzUnhlb2p3aE53emQtU2dkcG5MZ3VxYnoxR2JWTmlvN080?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Dos muertos y 24 heridos en Riad por fragmentos de un misil lanzado por los hutíes - SWI swissinfo.ch",
+      "summary": "La caída de fragmentos de un misil lanzado por los hutíes causó dos muertos y 24 heridos en Riad.",
+      "source": "SWI swissinfo.ch",
+      "publishedAt": "2026-12-26T18:14+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQblp0eWhJa2dyZnF3UUFRZktKNlRzakVuZHJveTlvTUp0bXRyQWxkRERVdUJKTkNFWFZKa1VjOVJKeTVDbENxNW5DSkI0and0bTFxSEdMakZwdkRVdHpHa09hU1p0dzRwaEM4SjJVUC0zNE1sMi1rNmEzblVDbmEzWjU5aXZjWnhRUE9vbWMtMXJmdkVlYWFJQlVqazE1SHlLN2ZjbThHRmFDbm10dVlELTFUUTB4blhlSGtkSF93R25wMms?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Despliegue militar, la clave del decreto de catástrofe climática por El Niño en Paraguay - SWI swissinfo.ch",
+      "summary": "Paraguay ha decretado una situación de catástrofe climática por El Niño. La medida contempla un despliegue militar.",
+      "source": "SWI swissinfo.ch",
+      "publishedAt": "2026-12-26T19:39+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT2E2TmotT0o3ME9UOFZJcGF1ZVIyTktzS1FaWEVETU5Jc3hvYld2UTZ4SjJiSlBWUkdTbGZ3LUstdzY5UXU0U01YZjFDUzd1U2tybG9lUlYzVlVuVzRzdzQ1Z1NXR3VaTlk3TUx3WFhBbGxOTjZoLTI5bWVYWDZEeDRWVXdpMU1HVWFvNy1nUnJpUDdEWUhSbEhiV3NwTHVlVnBqbHVsTUdSRnBFQTYySU5UeTUyUGxidEdBSC1XYVRGei1YbWJBbnhYZFZaQU9oRGxubWFncmhOdTQ?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Zelenski advierte de un inminente \"ataque masivo\" ruso tras el fin de la tregua navideña - Europa Press",
+      "summary": "Zelenski ha advertido de un posible ataque masivo ruso tras el fin de la tregua navideña.",
+      "source": "Europa Press",
+      "publishedAt": "2026-12-26T18:21+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOGNKZzdXRXROZDQxZFNEb3BtTmxrM2V3dTVaZUxTSE5CNXB2NXo3LVhJdDMyQ09QeUFaYy1WenFNMFVLVG80bWVsZU5GT0hZbmRxVjNQQlFFSEROc0NjNHlGSU1WQ0pYdks1dG5OTTFVMTZaZVI4ejJSOEs3cFN0d01lYTdDY3d6WHVzWFIzVy00YlB5REFHNlRzaV9CSEdBblhQckJKVzQ0MlZRVDBubHhFWFBrYWRaN0JCR3NENHV5NXJ3Q2hQYTl0RjgxcEhu?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Una “nor’easter” traerá más lluvia, nieve y viento tras la reciente tormenta de Navidad - CNN en Español",
+      "summary": "Una nueva tormenta podría llevar lluvia, nieve y viento a la costa este de Estados Unidos tras el temporal de Navidad.",
       "source": "CNN en Español",
-      "publishedAt": "2026-12-26T00:09+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnd4aEVMRmpMcllyNXAwZjFWLXNuZmNKWWZncDdzdElkZ2NCeEExcEtaYXNzeDMyMUNkUlZBMHF0Zm55WnpYTGJUQ2lqcjNEYTZFWVo5Q0M0aGZRNzExM2kwS2hPRTJLTTduMmRkckswYnB6ejZZZTlFV2plY1owZkdFd0s5SlFR?oc=5"
+      "publishedAt": "2026-12-26T22:04+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFLQWhRYU02S196RmNLMjhvTWIyRTBvcU0zWlQzR2tZdTU0RXpLcXpPcXhNc1JCOTVITjhTbzhlTUIxNlZ6NUhkS2plUXR4bzZTVi1EeXBMMnRzTEpHOW9XaWRHNzNOQ0JUbS1SMF9PTzF3cFJYNWdQYTkzMHFSdkozWmgzbjlsSUF1d3g2WTNxRXZ2TV9SY1BLMHZDN0J2Um1VX3lHYw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "La mina Los Bronces frena su vertido tóxico al río Mapocho en Chile - Euronews.com",
-      "summary": "La mina Los Bronces ha detenido un vertido tóxico al río Mapocho, en Chile. El derrame ha generado preocupación entre agricultores de la zona de Santiago.",
-      "source": "Euronews.com",
-      "publishedAt": "2026-12-25T22:17+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQclVqNjdJWTA5T3Zfd25QNWZEQ2FfWUtjNy12bVBfbDNEc0EwVXc3SjZ2bFo3UmFoYXdfY2N4V2I1Mm05QnVkR3lQZzB1M3UyVWEweUowaHdQM3dDdWt4TjVjN2lUZmFBWFF3Q1JYZWdUZC1hRTM1eGFwRTExOFlBZkIxdnBZNXdOdHIyZWtTcUlzSHN3ZE1FQUtsd1ZKVF9tTEg5blRMUGNJd3ktT0YxQnUzcEh6R29oeThKbmk1RTVSX0E?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "La UA pide una respuesta sostenida contra el ébola en RDC, que causa ya casi 7.000 muertos - SWI swissinfo.ch",
-      "summary": "La Unión Africana pide mantener la respuesta frente al brote de ébola en la República Democrática del Congo, al que se atribuyen casi 7.000 muertes.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-25T14:40+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORXdndVBEMFBILXBDQXNfOWx6ZVU1cUh5YUlqTUk3NThzcDhBUHBtdkx1N1o4SjJNTFUyVGJCWkpROWlET1FTd0pNVEFVMERNekU3SnFwdVROSlI0b3dWN2l3VGRxazdISUIwYUN4cnhGQWF2RGZCcTBMTnJqQ3I0ZDZfVmVrRVpHN0lSMkRNSEFDcXBFbWoyWF9MSEltWno3SElfS2s1T0c3T1paRkF6VXZtZkthSUFHeTVRNTV0ejNBeXNMYm5PVDVLSzc3aG5O?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Japón aprueba un presupuesto récord de Defensa de 77,3 mil millones de euros - Euronews.com",
-      "summary": "Japón ha aprobado un presupuesto récord de defensa de 77.300 millones de euros.",
-      "source": "Euronews.com",
-      "publishedAt": "2026-12-25T17:52+01:00",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXBzUHpXbGV4d2JIQmIxWFBtV1phejVTYU5oa0pNSnVxVVU2bnplVWZuMWZzdm51UFRLa0dvalg2MTltYno0VkZXU3J6WGxCU0FFM0l0MkdrSTlabFZGN05FbVZBanowN0ctSklMMWpKdlV0aF81ZnEtdjFRQnpuWHdWWk05Tk15a3NFeTJFdjNFc2hQWC1vaGdoRk9Mb1BhRnltaWNyMWNFVmhLVXJZ?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Máxima alerta en Finlandia tras la entrada de un misil ruso en su espacio aéreo - ABC",
-      "summary": "Finlandia está en alerta tras detectar un misil ruso en su espacio aéreo. La OTAN prevé reforzar sus defensas tras el incidente.",
-      "source": "ABC",
-      "publishedAt": "2026-12-25T17:35+01:00",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMHVBQkVJWE5Va0ZmZDgxc2NJandIN2FEOEtvZnFkRTU1Umt5WVk3TDVUc2hQVE1TSWFCa1VUSnhyWE8wSGUyRUNWR1NPd2I4RHRjSjlwaTZBNFBIWGc4R2FOc2hlZWJQM1VFLVcydWtscUNkd3FKdHp4YktqOTZaUjhacWpwQktDSXFsMTFaVk5VMHNGQ3EtRzhtRU9uLW1YZ3hWY3NxV2dkcmt20gGyAUFVX3lxTE41dlhmVE1fWWYtd3VYVUdibmJtVmNHLXcwR2VPenZKQkJrTi1WMjAtdUNGSGVjQjdLYXZuM1M2cUFDU1dENWE3dnlzV0p6c1R4b2Y0dUgtS2VSZjhySkJQZzd0TmdMYURYbGFxMnZxNDg0NGhmdEN2OVZVV20yWnlYS216aDg1NjhRNmgzbktVMzNoMl9qUm1WdjFKNWMzMDZHdmhBbkJCZnQ4VWtKaDV3MEE?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Miles de vuelos retrasados y cancelados en EEUU por tormenta invernal en plena Navidad - SWI swissinfo.ch",
-      "summary": "Una tormenta invernal ha provocado miles de retrasos y cancelaciones de vuelos en Estados Unidos durante las fiestas navideñas.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-25T18:16+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0Q5NVBwa0tMUFI0amI3ZHdheWgya0V3OVZUdXY1cG4xRndaMkpuYnozMDk2dkRwM1BrcHZOeUEzaW05UXZYQ1d5a2dkNWN3SGN3M1loR2thYTl6b1hhUVBTSnpuTE1nLVpKNHlZRkNUTnhrRmZ2bTJJMWhLbkhUX0NSdngtNE56VHd0STNnc2hieGxYMnhlTDNFQ3lFYVkyWktJQ21QaWU5Umk1NF8xQWkwNTRTZ2xOV21QM0hGZHNmdw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "\"Túmbate en el suelo y protege tu cabeza\": Dinamarca prepara a su población contra los ataques aéreos",
-      "summary": "Dinamarca ha actualizado sus recomendaciones a la población ante posibles crisis y ataques aéreos. También está adquiriendo misiles y drones ofensivos de largo alcance.",
+      "title": "Lula gobernará con 41 ministros, récord en la era democrática brasileña",
+      "summary": "Lula gobernará Brasil con 41 ministros, una cifra récord en la etapa democrática del país que aún podría aumentar mientras concluyen las negociaciones.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-26T01:16+01:00",
-      "url": "https://www.elmundo.es/internacional/2026/12/26/6b16ca05e9cf4a2d7a8b459b.html"
+      "publishedAt": "2026-12-27T00:51+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/27/6b3052b8e9cf4abc3e8b456e.html"
     }
   ]
 }
