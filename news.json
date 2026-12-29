@@ -1,152 +1,152 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T06:30+01:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
-      "section": "Cádiz",
-      "title": "El albergue de San Fernando pasará a manos de la empresa municipal en semanas - Diario de Cádiz",
-      "summary": "El albergue de San Fernando pasará a ser gestionado por una empresa municipal en las próximas semanas.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-28T05:16+01:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDBrZXB2dEhxYUxrMktRZEtvVWd0ZG01NWVfWkYyR3VZOTUwbGNKdmZQaE14TFV0dEc3R1pKV1Fudmd6Z3ZBakpEVnFmR1N4UXdJQjNDdm1zVXFDekdISUwyRlVfQkpraXRIYjNodkNreWFtN1FSZ0FiMHBjLWdMZlp2bmhzQzR4eC12aVFEOTNYaGU2Z1FKcFVCVFBsbnPSAaQBQVVfeXFMUDBTNjVxanlXRlVHZjVRc0xIYUtzeEh4RnRUQW5NSUMzOVdJRHVpMDdoN2FDQVhuWEpUb2dGcmR0UW5ZS0RiTllaWlBPU1Vvb1lKWHFuQXVHUlBBNVY3WGwzb2RjNU9UdTVFbllUcy1kRDdJb3F6cVpKemR0NnVaWmVaV2NzMmpBa0JPNnl4d2RsVVhzNHFCSGs5MTg4Zk43Z0hiRkk?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "Morera, Lola Herrera y la ópera 'Don Giovanni' agotan ya todas las localidades en la nueva temporada del Teatro de las Cortes - Diario de Cádiz",
-      "summary": "Varias propuestas de la nueva temporada del Teatro de las Cortes, entre ellas actuaciones de Morera y Lola Herrera y una ópera, ya han agotado sus localidades.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-28T06:01+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnlrUlN3dWE0OWtyNXR2U3lodThLU0RFNWc2VmRVdGcyblR5SFZRTXI3X1loRm90MTg1V2VKUC1vWnVXQXZwdDdaY252d1VTdXZ4bkdfaVZsbVp3MUROcWtUX3gwWlZqV3JaMjNCa1lpMGhyZFhFLVlfeGpxZUNEUmp5bWlLYS1VNU9wUlpkSDZKVDVYTkZpb1gtTkJLTURzRFhoYkM0R09rTHppQzRlOUtNY2tHaFBP0gG-AUFVX3lxTFAxQUg2OEVZWG9BbDQ4VFNPS2dralZGcDNaWkRMdFdYYS1YbHI5UUFSLXlGMFREUEFhS0o4bURhQnBFdENUSVBwaFFOTDg2UzAtN0t1Z215aVBuckgzc244cEVOaExKRl9SZWxoX0c2VktnZHNzalIzTnRVZ19pVXBNZGhMMU9yWHNJX2JfR3doUkRtR2VIYVUzT3lUbm01MThSbzQydGRmV0s5anVRcU9XXzJDOWYwejVkaUItd2c?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "La ronda del Rey arranca hoy sin suspense: Feijóo será el elegido mientras Vox dilucida si se sentará en el Consejo de Ministros",
-      "summary": "Felipe VI inicia la ronda de consultas para designar un candidato a la investidura. Feijóo se perfila como elegido mientras Vox decide si entrará en el Consejo de Ministros.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-28T01:45+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/28/6b3155ee21efa0dc578b45a3.html"
-    },
-    {
-      "section": "España",
-      "title": "La fiscal Lastra denuncia ante el Supremo la 'vendetta' de Peramato: \"No se me perdona el papel que jugué en el juicio del fiscal general\"",
-      "summary": "La fiscal Lastra ha recurrido ante el Tribunal Supremo la decisión de no mantenerla al frente de la Fiscalía Superior de la Comunidad de Madrid. Atribuye la medida a su papel en el juicio del fiscal general.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-28T01:45+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/28/6b313e93fc6c83fd638b4572.html"
-    },
-    {
-      "section": "España",
-      "title": "Tijeretazo a los grupos del Congreso: la oposición pierde un tercio de sus ingresos y PP y PSOE ganan dinero",
-      "summary": "Una propuesta de PP y Vox para recortar las subvenciones a los grupos del Congreso reduciría los ingresos de los grupos más pequeños. El cambio podría aprobarse el próximo día 7.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-27T22:45+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html"
-    },
-    {
-      "section": "España",
-      "title": "Seis meses después de MiCA: grandes ausencias (Binance) y una petición de los reguladores para poder \"bloquear\" a los proveedores de criptomonedas",
-      "summary": "La Comisión Europea trabaja en una revisión de las normas sobre criptoactivos. Entre los problemas pendientes figura la captación de clientes desde fuera de la UE por operadores sin licencia.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-28T01:45+01:00",
-      "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/28/6b293029e9cf4a586a8b458f.html"
-    },
-    {
-      "section": "España",
-      "title": "La muerte de una pianista tras sufrir un tirón aviva la demanda de más vigilancia policial, las quejas por la inseguridad y la multirreincidencia",
-      "summary": "Una mujer de 93 años murió tras sufrir graves heridas en un asalto. Su muerte ha reavivado las peticiones de más vigilancia policial y el debate sobre la reincidencia.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-28T01:45+01:00",
-      "url": "https://www.elmundo.es/cataluna/2026/12/28/6b317486e85eced1298b456d.html"
-    },
-    {
-      "section": "España",
-      "title": "Un tren de alta velocidad choca contra unos jabalíes en Subirats y obliga a los pasajeros a transbordar",
-      "summary": "Un tren de alta velocidad chocó contra unos jabalíes en Subirats y sus pasajeros tuvieron que transbordar. Los operarios habilitaron el paso de otros trenes por una vía alternativa.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-28T00:59+01:00",
-      "url": "https://www.elmundo.es/economia/2026/12/28/6b31a659e9cf4a590e8b457b.html"
-    },
-    {
-      "section": "España",
-      "title": "Localizan una vía de agua en el barco encallado en Lanzarote y aplazan el reflotamiento - El Mundo",
-      "summary": "El reflotamiento de un barco encallado en Lanzarote se ha aplazado tras detectarse una vía de agua en la embarcación.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-27T20:19+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QUnJ5aDF1WFVkeFRnVkx2ZWRYZ1dCOWVfZWxkS0NxOXZ4aV9Nd050cjVfU3o1VmVtYjZGRDFHRkJSLTVkNUNtMVlDVFAtMFpfYkd1Y1hrWWhUcFpjNVd0QU1GOTU1WEMzdFVENUVVTzJQVXJ1eWxURmV30gF6QVVfeXFMUF9jcjNHMjZoRFR1c3I0ZTVLRUluOTQxU2xEUXFlMVRmdy1ueXphdmpMM2dHSTJJamNpZlNRQ1dfeG1pSjRPMFpxdkU5NnpJcDd5bGZSamVFd3FyMVVWVXF5RkZ4S2hXVkZtSkdnN2o2RjZLanlvbWV1NVE?oc=5"
-    },
-    {
       "section": "Mundo",
-      "title": "El candidato de los estudiantes arrasa en las presidenciales de Serbia con más del 80% de los votos - RTVE.es",
-      "summary": "El candidato respaldado por los estudiantes obtuvo más del 80 % de los votos en las presidenciales de Serbia, según la información disponible.",
+      "title": "Las aerolíneas suspenden sus vuelos a Cuba y evitan su espacio aéreo tras los ataques de EE.UU. - RTVE.es",
+      "summary": "Varias aerolíneas han suspendido sus vuelos a Cuba y evitan su espacio aéreo tras los ataques de Estados Unidos. Entre las compañías citadas figuran Air Europa, American Airlines y Lufthansa.",
       "source": "RTVE.es",
-      "publishedAt": "2026-12-28T04:28+01:00",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSW5IUVRiUklqaXVIOXBFemVYUGpYejd1LXdJNVhBd1paRXlKUG1jNDlyd19oMGxld0N6ZWFBbnBqbWxyOXA5eDJrcm8xbFl2bWhvbWpKUWQ0ZzMtVWtXQVBEdlpDcjVDM0NidXpEeVdvcDg5M20zX1VKcmZ2c1hscUpJSERDQzA2d1FNc20yeTQteFRBQUYwY2lXVmRxTzRGMXdjZUZwMXRhalV1RUE?oc=5"
+      "publishedAt": "2026-12-29T03:50+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUC0wdVVZX3k1RlUwN05jVDEwRHRpZXVOdUt6YVV0eWN5ME5BR29zV19PY3JtSXViR2VvQktiQUNfZ085WHJnR1VDcklxaUNmT1BRbDhPLS1SQjJVVUw0d0dOc0wzY08zX2RacTRHcGxwbHZfOGtocVlUQmpXZkI1djhuWHJ4YUo2MEMwUUtDbk5OT1h4N3R4Tml1SWlKMGxhUllJa1p3?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Trump asegura que EE.UU. tiene \"la oportunidad de liberar Cuba\" y acusa a La Habana de fabricar drones - DW.com",
-      "summary": "Trump afirmó que Estados Unidos tiene la oportunidad de «liberar Cuba» y acusó a La Habana de fabricar drones.",
+      "title": "EE.UU. destruye un dron marítimo iraní sospechoso de colocar minas en el estrecho de Ormuz - DW.com",
+      "summary": "Estados Unidos destruyó un dron marítimo iraní en el estrecho de Ormuz por la sospecha de que intentaba colocar minas.",
       "source": "DW.com",
-      "publishedAt": "2026-12-28T03:12+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdldaSlM0NDFwVjVNTUVLTWtQMU5sS056aHNsckg1c1lLRWJTYTFMWnhCZzEzc0RiclhaUWgxOUFxSzFCaDg4YWJ2RlJmUGc5WS01OXlBN1lfTGwtRG5UVGtaeXBVeHc4SmN3dmg1UkFzNzNlWC1odVRmUXJrTzkzbzZ5SDFubVQydG1DQldNdUlzYVZubTBUR2hnZUZkc3FZT0pR0gGjAUFVX3lxTE1ocG50OHdqVHdZNm9aNVo3a3I3VUdVLUx2RnhRNzF4M0NGa08xMmpNaGg5M3ZsWGNQaHotT2JJY3FxOXVWN0xkVG5CaFhiWXJOaXBwb3hTaW5feHc0ay1Nc1Nva0MySTczR1UxYUdBNUQ1SUVxVGwyZFBwdTU2Z0Z4SjZmTy1LLVF1TzlSQmZpUXkwX041ZU9ydFRfMFAzWFpCRzA?oc=5"
+      "publishedAt": "2026-12-29T03:09+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzlNS1MyUDc2ZERtdFRJekFtbGFrOUM5NjV5QkJ6YldaVVBvSmFjaUJCcDd3OXM4SlhoNmlnNWpHLTFMaXEwWmRnMS1fZUg1TDY1LTZtaEdXNDJpaTRyZE1vYzlhMm91VU40cVQweHdWQWY3bUY1NDVEbWotRm1yblcxQnFwT3doOHJFZkdkUEJ4RTlJN0xFNVVOS1pKUE5YSE13Wk01aFhYVEo2TUNxb21EUdIBswFBVV95cUxQeWJTaTc2aG44dFBSazlfTU9DcGpRenFvY0w0bEw2MFBUd1ViWnpxWUxSWGRTYW1lYU9hT3dBZlhWNlU2OFA4ZmgyTF9qeHNoUkdzbDRiRk5fcS11S05POVhtdWR3VENhbjNUTUNSQ3NmMWU1S3RYSmJEcEU4QlYxNUFNYWExVWJzdU1YV0NMYnI4ek5sWU0wOG5LMElFVVBGN243OWt2aDBURHRwTUJzOXZWUQ?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Caricom ofrece mediar entre EE. UU. y Cuba mientras 22 aviones cisterna llegan a Florida - DW.com",
-      "summary": "La Comunidad del Caribe se ha ofrecido a mediar entre Estados Unidos y Cuba en medio de la tensión entre ambos países.",
+      "title": "El balance de palestinos muertos en Gaza desde el inicio de la guerra asciende a 75.000 - DW.com",
+      "summary": "El balance de palestinos muertos en Gaza desde el inicio de la guerra ha alcanzado los 75.000, según la información recogida por DW.",
       "source": "DW.com",
-      "publishedAt": "2026-12-27T20:55+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHpwSk5VQ2dNelFsMVVGcmRUZXlBS0V6ektGNGYwa0dxX1dqLVJjcXRVcXY5TDlBSGZfampUYWRKcDMxeFFPX0ZaSFA5QW1XamY1UFJoa3lhcGxvMHBUcUdqc2I2TmVUZVlYSXpsTkl4WDZzRXI5aDFKR2tramktQ0NhQVNwZEpGWG530gGLAUFVX3lxTE04dHd1N0IxTW5OeGhMdi1lQlRGbnpBUkc5Y2hxcUQ4SWw0Uk82b0xyalNMSUFxUFRsaEFCSzdWc0l5ejBlUm1XUE1CUlFEZE9CU0lYQ29zNjQySkxuOVFWd1c2TVh1MmszMV9fZ1lTbjBHYWlSSlNTZmZyOUNvVWZFaHpaRDQ3NEdGU2c?oc=5"
+      "publishedAt": "2026-12-28T20:38+01:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGxNODR6Unh2Nm5rOHRjUWNHSTJiQ0NSeENfRm9sSnhPRUFhNDBJQnZ1SDNTdk5xSTAxWVRiUnU4cEg5UlBPVHYzQXNKT01fWTByUXNmQ3dhc2RXR3NfTlpuVWUyTEdfRXppVW5WVHdPMF9fSHpZemVXN3RDWFBYRkRJRGhGQnVlN0U2R2Z2VDZSN255OXhWODdnajljajli0gGgAUFVX3lxTFBHR0tiQkxrREJZZDBKQWhBN0VqbFhVa1NEUFpMTUk5R1hyMkFGOFQ5MXBCQTZCYXp5WDhMa0hjckFTREh4bHRqaWRYQnNfbVpGM2hfMzY3ZGxJWXJrX2xHYURJX3pjTjJMbnY1VWVPMThCUmJIX3hscnRrUGJJQ3F0OFcwV04wYmppY2swVmZoYU9BZEl1aENFYWxCVk9ocmQ?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Al menos 21 muertos y 31 heridos en una estampida en un concierto de rap en Camerún - DW.com",
-      "summary": "Una estampida en los accesos a un concierto de rap en Camerún dejó al menos 21 muertos y 31 heridos.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-27T23:40+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNE9tNmF4QzJMLXpqcXpGQUdXUWYyaUhjYnBzQmxnc0VHcGdIVF9vX2xDQlVENjMxT2lwNVZPOHV1TWNzNWJPeGJ0aXdLSEwtU21YXzZkZVVPbFg0bjhPYTJmaW5GVFNDcXNEeFZkLTJvcHZfYVZ3VEZYcGIxcy0wZjhZWmhDWTZhbllFcllZNkI3VUNBWW5rTWpReEhkM09kSXRKOFJn0gGmAUFVX3lxTFBSRFloWGpoQzNFVHMwOWQxV2RHbVljOFJTRjMzd0dvWExBYk5lcDFxeHFjNVhaVnMwc2tCZVhtX1p0REI5ZVNoZXNITlBpNzVpTzlBR2pvanJqelpNWXZ6Vl96Tnl1SGhYOWhrMlhvMGR2SWp5Uk8xMEtocW9GampqaGpuSjBkcjdWVUZMR3RRdFdqa1ZZUDR6WnF5Z3Z1WHNLNGhqcXc?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "La ONU moviliza ayuda en Ecuador ante las inundaciones por El Niño y un derrame de petróleo - UN News",
-      "summary": "La ONU está movilizando ayuda en Ecuador ante las inundaciones asociadas a El Niño y un derrame de petróleo.",
+      "title": "Sudán: Los combates en la frontera con Etiopía amenazan con extender la guerra al Cuerno de África - UN News",
+      "summary": "Los combates en la frontera entre Sudán y Etiopía amenazan con extender la guerra al Cuerno de África. Sudán ha llamado a consultas a su embajador en Adís Abeba.",
       "source": "UN News",
-      "publishedAt": "2026-12-27T17:30+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRR0YxNDdLVV82LVhlc2t5N09nX3JBZkNjU29scjJTQWN5ZDVqVF9YemszQXJYYk9ZbzVPZ3NzWEpMZmxqMFFncENwdWR3RnRmbmJaYUJyaw?oc=5"
+      "publishedAt": "2026-12-28T19:11+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nYjVvRmFrV3BIWUFOd0dkWmJDZ3dHcUU0ajdpay1WMWpMd2dNb3FwOW5hbWpVaUNuV3hJNUhQQVNoZk5DdkVxUHE2RnJ6YlYwMFRZOHBraw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "La Policía finlandesa ratifica que un misil de crucero ruso Kh-101 violó su espacio aéreo - EFE - Agencia de noticias",
-      "summary": "La Policía finlandesa confirmó que un misil de crucero ruso violó el espacio aéreo del país.",
-      "source": "EFE - Agencia de noticias",
-      "publishedAt": "2026-12-27T16:38+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUtDQXpLWUs5RHc0MG95UGYzaGhacVNZOHQyb0hJNm9RQ0NvbkNiUEVXUHdJUXI2N2dyYk9XNjN5Y3NYTmVPRDZhVG1uNGwxa3loUkllWGFwR1RVaU9Nc3ktVTMxTHJxUDZLSXhTOVlfazdXaEcyczEzUHZsVG1nNXhMaG40UEo5Y0Y0WXpyclQ5bU9oMFZWT3lUZ3I2YTZTSjVIbQ?oc=5"
+      "title": "Reportan 10 muertos y varios heridos por ataque saudita a puerto yemenita de Mocha - DW.com",
+      "summary": "Un ataque atribuido a Arabia Saudí contra el puerto yemení de Mocha ha causado muertos y heridos. Las informaciones recogidas ofrecen balances de víctimas distintos.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-29T01:51+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOazA4ZTdpWV82NnpabHhmZEVCczF4SW1HSlZybDl5SDk2UG1xOG1icjg4YTZqU0ZZV1E5b2gtVUc2aG9lVkVfRlY0ZGJuMXJhaVkwTVVHT0pCenZscFlsR3k1VVNjak00VFJkRVpEcEpPem9qdTlpZ0hjc0FiNFM2T2hUOFQ4WnRKQ0JiT2lKaVBPQWNnRmpMX05WMGhHNUlTb0lVUG5n0gGmAUFVX3lxTFBqM1RKV0p4RXItcUdDdlM0c0ZKcDRmdktUMktxVHY2aks4OEpjV0N3bHVtX3p3U2ZHUkpuRDhSNmRRcy12REI1Tk56bnc5dm81YVJkeG9idEJMMlZRUjBadmpNUkIyTFNTZGQzdlNLc1FoMzhEWlJWQTlZQUhZNXo4c1pFYlI2WGIwbVNxYVd5X21yT1lCNm0wSlBkTUREUWNHLXo4Wnc?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Ucrania ataca dentro de Rusia utilizando por primera vez su propio misil balístico, afirma Zelensky - CNN en Español",
-      "summary": "Zelenski afirmó que Ucrania atacó un objetivo dentro de Rusia con un misil balístico de fabricación propia por primera vez.",
-      "source": "CNN en Español",
-      "publishedAt": "2026-12-27T20:05+01:00",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZTJkc0RpZGV5Q1ZuYXNnd1hDeGFPa0gzU3hiNzZJS20xaENKY0pXTXhRMEtXLVE3cHR5bS1yTnNycXJrWnlmMnZmYVQ1dklHZGJvVjNsRE5VMC1EbTRGSnNZS1ZORVdkU3otMUlNNHJld0pQWlVZQTJNT3N4dmNBYnFIVnJvWV9rLTRuYzBudVA5OGw5M3c?oc=5"
+      "title": "Al menos 42 muertos en Mozambique por dos ataques terroristas en la última semana - SWI swissinfo.ch",
+      "summary": "Al menos 42 personas han muerto en dos ataques terroristas ocurridos en Mozambique durante la última semana.",
+      "source": "SWI swissinfo.ch",
+      "publishedAt": "2026-12-28T18:47+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkppaXN5THN6OGRNMGpaQjhaRTRnbXg4NlNKWWFBdzRXWFJzZlQwQ3NKV1FkSTVGdkNaclNsdGN0U3drT2hic09hYnhqaTBmdUNpRmU3WU1PbndqRzgxUHFZc2ZablFKTXFrdFdDMTZSbG94b1BDZnR0aV9TS09SYmxTMFJYb092VFAzVTNXb1pKM1ZXN1Q1QmdLUnRKb09MUmJBTERyTDNrUVMtSGpvNlpZeloyQ3RQbkp2N1daZ2x6Zw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Israel continúa sus ataques en Líbano tras matar al jefe militar de Hizbulá - RTVE.es",
-      "summary": "Israel continúa sus ataques en Líbano después de matar al jefe militar de Hizbulá.",
-      "source": "RTVE.es",
-      "publishedAt": "2026-12-27T16:18+01:00",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVQtWGdwc0pqelU4YS1QT2lnOG84LWk0SkJJRjBuUVNGTTJRRnExWEtZNUJNZ1V5MTJyWHRha0R0WXp6Ymg0NXc4dGZ5ZUJZdjJqY25neXFXU0lYVV9IVFViTV9GMVV3OEJxS0NNQVNpc0VRU3BndjJWdktHX2gydjdxMlhtVVZEYWI5R1JLRjRfWGFiMV91dF9oZnM?oc=5"
+      "title": "Putin confirma que el misil derribado en Finlandia era ruso y que se desvió por un fallo técnico - La Vanguardia",
+      "summary": "Putin ha reconocido que el misil derribado en Finlandia era ruso y ha atribuido su desvío a un fallo técnico.",
+      "source": "La Vanguardia",
+      "publishedAt": "2026-12-28T16:29+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPblhuZTZOd2xoRGdxdFpNNUZYWnlaQmdWelAyMjVOV2k4MFlleUNZVUh2dU10Y1ZSblVBWGZMYm5CaG8za0pweHR1c01KaXZ0Z3k3Nk5Cc0tGUElZUHgtb2gyVThSOWtQSHh5bG5sOUM4MC1tZUxYMlNyVnBiREpRd0J6RXp0WXFzNjVtRmQ2bHhYSlk3bm5LVHRYTjI1Tl9KVHVqcUQ1MWtVSEJoa2JqYjdiZWJCNUFyWmIyYmtGcVVLaUlSMEhUcTVNUExFNElO0gHWAUFVX3lxTE1HN1hQTG9TTlRpcDRTckY1Ri1uSnB6TTA3VTRRTEFkbmtNTWROUnZlTE9odm9JOE9NOWljY2ljWGJOQTdTejVlVGl0YjN4OEJGSWloN2V5YmFKV01XMFRmeFUzLWMxa01iZ1hQUjZsbFdheEpFRVdQbGdIN3lRaGozREIxa0pUaTNDOVJMTE4tYnZqVE9icUM0TGh3SXFIQnJpUF9ya1V1aEhpQmhOWTB4aVBCd2pjTmJHT0x4T0hKSzhKbk1oUVphWUVGSjFiSTFuZ19DS0E?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Japón ejecuta a dos condenados a muerte, uno de ellos autor de la matanza de Sagamihara - RTVE.es",
-      "summary": "Japón ejecutó a dos condenados a muerte, entre ellos al autor de la matanza de 2016 en un centro para personas con discapacidad de Sagamihara.",
-      "source": "RTVE.es",
-      "publishedAt": "2026-12-28T05:13+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN2xwQURDcG5LSWJVYlhLRU5WWnJXd2hjTVBvZFgzUXp0SENDVWgzTkdTSUZuU3J1VWx0RFpTVmttai1IVi1HelJlaEpYckZRMWRfSkNIcnFJMVhkbDlFOENqZTRPNUJablN2bTZHUDM2SlN6WFVXSTZLVzRRYU5ZSk1BY0Q4bFdrdlZxWlcxLVhTRHBvQ1U2WDRkV2xMaWFLd2FHd1R2VGZyd0hjbGNZN0E2UXMwc1R5?oc=5"
+      "title": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho - BioBioChile",
+      "summary": "Una filtración de ácido volvió a alcanzar un afluente del río Mapocho, en Chile, menos de 16 horas después de una reparación de Anglo American.",
+      "source": "BioBioChile",
+      "publishedAt": "2026-12-28T17:39+01:00",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOVBEY1lET3RZeGQtUEYzOHlOY1FnQjVxbDE0RllEeVZPSUJ4ZUM1VnUzbmEtU1BhcUgxanQxLTVXalVWV3hVSjdnMzMybEFnWnVjNEhyOFB2alRURF93c3pweFBHY2NOQWxxNEhYLWVkdUV3WXNVSnFYaEVNdFpaaG12d0FCbF9WU2JCOGJSekYta3duR1BjZ29hSzREMTAxNFBsRmJXYkpEYXFneXEwNmttRnBQZjNkYldnSWp0dV9rUWhsT3VWS3VzVlB5T0pmb3puNkpPaGdEandyTkNjc1NmbnBoclNDelE2MmZYdS1vdURlcEtJanNiTGEzN0pyenNKZmFnTVZIcGRfT0Vj?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Las exportaciones de armas terminan 2026 marcando un nivel récord en Alemania - DW.com",
+      "summary": "Alemania ha cerrado 2026 con un récord de autorizaciones de exportación de armas, por un importe que supera los 20.000 millones de euros.",
+      "source": "DW.com",
+      "publishedAt": "2026-12-28T17:43+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmo4eHoySDQzNkFIaDBCRkZ6QUQwZjFFX05iR1Fka2xBUElKeG5feWhKMEtIaHRWV2ZxSE93YW05S2lxR2YySzk4YUdVOE1CQ2tKQjRTYUxHU09JN0xia01YdGU1bzE0bnF2NE8yVEdiUVZPa2hsLUhYMkQ1aEFmX1VldEhYbGtrUkZFU253bFRHdG95TTYyNzM5dHBRMVo3ckpWUkp5bFBvQdIBqgFBVV95cUxQQ3UyTC1CbVM2QmM4Wk9RREl6VEtHSUFNX2lndWFHVlYzaGlnUGtuQWprNFdST3pqMEx5LXpEQ3VtLTNJZjRyWEVpMy1jbnZZYW9oWkNLa042b0JhYWJ0XzVYZ1RUdUpmNjBpTGpoM1FDT3BVajhjMmZFYWxRUzJFZml0STFTWmdCbkNTbGFiOWxFZ2Zrb1lBR3RHa2dXMzlqYjdwWHp3R1p2UQ?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Es falso un video de protestas en La Habana a favor de una intervención estadounidense - SWI swissinfo.ch",
+      "summary": "Un vídeo presentado como una protesta en La Habana a favor de una intervención estadounidense es falso, según una verificación difundida por SWI swissinfo.ch.",
+      "source": "SWI swissinfo.ch",
+      "publishedAt": "2026-12-28T19:05+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEcyVjVFcFhPd1ktNnhuSE9YS01iV3NuX1paQVhZRTFkZkZ6eFh0cVRlUFM5eTdRdlFvbFdOMHZtZ0paZkItVXBhV0NPbVpKYXhtMG5qaUtnR2kwOEZOX2c3T1pOakl4dVFLVVVOUkxoc2FNMWhEOWlOckJfNnBwRkVLTXNKUEF6NWIyUUdHMDZSU29GcGF5eTR4N2RRRjFqX3luT3Vnc3RCUV9ad3hMX09GX3VkRktUdkU1ZGVuc3dpTm5rZUpjbA?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "PP y Vox llegan sin pacto a la ronda con el Rey y piden \"calma y discreción\": \"El mejor acuerdo es el que no se cuenta hasta que sucede\"",
+      "summary": "PP y Vox llegan sin acuerdo a la ronda de consultas con el Rey. En la primera jornada, Feijóo solo obtuvo el apoyo de UPN.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-28T23:17+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/28/6b32b153fdddff8a098b456d.html"
+    },
+    {
+      "section": "España",
+      "title": "\"Estuve 10 años hasta que pude hacerme un seguro de vida\": las aseguradoras se enfrentan al fin de la discriminación por discapacidad",
+      "summary": "Una nueva legislación prohíbe a las aseguradoras denegar pólizas o imponer primas abusivas por motivos de discapacidad.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-29T02:49+01:00",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/28/6b2b8f7de9cf4a4a038b45a2.html"
+    },
+    {
+      "section": "España",
+      "title": "La renta de un trabajador agrario se desploma un 9,7% en 2026, hasta niveles de 1990, y expulsa a 17.900 profesionales del sector",
+      "summary": "La renta de los trabajadores agrarios cae un 9,7 % en 2026, según los datos recogidos por El Mundo. La sequía, el calor extremo y el aumento de los costes de producción figuran entre los factores señalados.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-29T01:20+01:00",
+      "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/29/6b3270f7fc6c83ba668b4574.html"
+    },
+    {
+      "section": "España",
+      "title": "Feijóo tendrá que recalcular el coste de los residuos nucleares tras detectar el Supremo una partida inflada casi al doble en el plan de Sánchez",
+      "summary": "El Tribunal Supremo ha anulado una partida del plan de residuos nucleares destinada a cargar contenedores de combustible gastado al considerar que el coste previsto casi duplicaba el real. El Gobierno tendrá que recalcularla.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-29T01:20+01:00",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/29/6b2c0811e9cf4abd7e8b457b.html"
+    },
+    {
+      "section": "España",
+      "title": "El Consejo de Estado reprende a Milagros Tolón por las nuevas ratios en 0-3 años: alerta de la \"incertidumbre\" que traerán por su coste presupuestario",
+      "summary": "El Consejo de Estado alerta de la incertidumbre presupuestaria de las nuevas ratios para aulas de 0 a 3 años: reducir el número de alumnos por clase requeriría más docentes, recursos y espacios.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-28T22:43+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/28/6b32ac26fc6c832c238b45a6.html"
+    },
+    {
+      "section": "España",
+      "title": "Las tarjetas revolving retoman las subidas y alcanzan su precio más alto desde 2020 con más comisiones por sacar efectivo",
+      "summary": "Las tarjetas revolving han alcanzado su precio más alto desde 2020 y aumentan las comisiones por retirar efectivo. Financiar 1.000 euros con cuotas de 25 euros al mes exigiría más de cinco años y 583,51 euros en intereses.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-29T01:20+01:00",
+      "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/29/6b324161e4d4d85f188b4599.html"
+    },
+    {
+      "section": "España",
+      "title": "El Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura aprobada por PP y Vox - El Mundo",
+      "summary": "El Tribunal Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura, aprobada por PP y Vox.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-28T14:56+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTN3X3JmRUhBMGlhYmxNcFJUdzVSeVdoc1B6TnhfR2R1NUYtZG0yenQ3TG5yQzZ6TDB2VktOZHR2ZFpOZi1FbEtZZ21pOUlBZVdMTk4xSlA1RWNDYnVXeUhTLW5HX21lTXRQdkJfbHFjUE1EblI2a1B5RjZTNUxaLVozbkdzSWVHbWfSAYoBQVVfeXFMTmVlcGZBSTd0SjB6Y3c4NEc3V3NmZ0pfelFwMlI4MDlra1NOeFhoU0xJZ3ZYLVI3T0c4STljaEJlbVdERGhVTS0xb1FiU2dTQTNmTnZaMjFZcHlGTFFiUnRIc0plcVdQMzVHTllNZlh5OVpJcFphSHB4bTRyNC1wamYzSTh0OWltcXl3?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "El Supremo rechaza revisar la condena a Baltasar Garzón tras decir la ONU que se vulneraron sus derechos - El Mundo",
+      "summary": "El Tribunal Supremo ha rechazado revisar la condena a Baltasar Garzón después de que la ONU señalara que se vulneraron sus derechos.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-28T17:17+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Db1YwM2E3bmtjUHIzTEVldkRmTjNuOVNzb29BdzVMbjJGUUhVa1VaVHVyZHpGRTQxb3A5VGI1LWdxZkJWdFpoUUpnZ01RcXNxODUyLU5KdjR5NXVQVjFOUjcyU0pPeUFJcWFURjlpQmh0TnRJYWhFVU1B0gF6QVVfeXFMTVdaS2VIQ003Y0RXTUNzcWRSanNjX3gtVndNNVpNbEQ0QWNiN285NVg2bVhCZ1hPY1JqcDF2RTJrU2h0NlVWRGd1cDE1bkp6RVkxaWcwaEE1OGdQSEd5RmJfWXVWdGZOVk9XNmlxU0ZLU3d1ZXRlSC1CMVE?oc=5"
     }
   ]
 }
