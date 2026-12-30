@@ -1,152 +1,152 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T06:30+01:00",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
+      "section": "Cádiz",
+      "title": "De los incendios forestales a las inundaciones en Grazalema: el cambio climático nos ha costado 27.000 millones de euros solo en 2026 - LaSexta",
+      "summary": "Un balance de 2026 cifra en 27.000 millones de euros los costes del cambio climático e incluye las inundaciones de Grazalema entre los episodios destacados.",
+      "source": "LaSexta",
+      "publishedAt": "2026-12-29T16:45+01:00",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQQk5DRXdEbUlERkNBNVk0bUdvVExDeEhtaEZNcUcyN1NPRGhkem85RlUzYmZNZjdHV3o4RW9TWGc1TTdIak9mR1ZjOGR3YmxuS3RZenFGQlVXemc3Nm5aLXBXRDAzWmo1NWNDNnNNU2NKNmx4R0ZnMzNPb3FSUkZ3Z3UzUlZjaE5yZG42ZXJ0MEFYSXV2dVNUNnIxX0tteWlOSjhvNFNOdUJJR0hsLTRhenFveHl3di11bW83RXJ1M08taDM1Q0xKTFVZNXdCQ1B5c01FMjJ6eUJLa2pWeGdNOHdsV1ZhSm1LUmcxYngtd1FULTAxYWRSaGR2clhYTFVaLUNwSDlFcWFaVHA4LXVDbNIBkAJBVV95cUxOLUJOUHJaZERJSGpSdGRwME5ieVppeE1DODRDRjh4X2ZfOWhwaldSM01hcDFkcmd3S29kRi1KVVB5Uy1yU1R2ejZ6RVVHX3Zqb3FmVW9ZM285dkpKUXBzZUFBVFc1MzVGNkRRZWhqTVV0ZTB1UzRZYUQtbmVmbjNuOGNUdEdJLS05eEZxQnQzeGxBZWU5ZWd5bXJ3RTR6OTdJNk5xZnNSbWFxYXIycXQ1cEF0VktVb1p0bVVyVFk3RkFtY09kN0x6eUQ4aFVtLTY2U1dVVUpEOVRuLUpNaXZLVVhJeEJtRnBfNjZJSjNYYkxXei1GR0pYNmNxbk1wdmdsMHhPMUtTUHNtN3lOVVlxMg?oc=5"
+    },
+    {
+      "section": "Cádiz",
+      "title": "Las obras y proyectos que aguardan a San Fernando en 2027 - Diario de Cádiz",
+      "summary": "San Fernando tiene obras y proyectos previstos para 2027, aunque el titular no detalla cuáles.",
+      "source": "Diario de Cádiz",
+      "publishedAt": "2026-12-30T06:00+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZGtZMHJnYzdxWm1GT1BIa1ZzSXNiNUY3eHFCTzlVUktaODUtRGs5VFplVElpYnRqejRhSDhOeWVZaURIeFY2bUIxZFlzVEJMdGp1cjRiZlVmczVnMncwYm9QSlZaR0IzN1RBSm5Xa19mYzRKdkowWnBkUnRLc09wbXRKMFNscS05Zy1QT0VrazVaSTAwLURPNEJScnFXR00xNC1V0gGoAUFVX3lxTE80S2ZWR3A5Z002c3pKYUZuZ0toMmJEWU9VcmtrWEpidmF4UnNFdl9SOEFyc3ZZdVFUOHdUNHQ1MUo0TjhsWGQwWU9zTWF5MVhJZU5vVHpYTDVkMzF6ZVV2YkhVU1hKbmdyeXRoMUhDWVEtZnpQTUVLZFdzNmVhcnhZcThIMmlTZjd6cGxRQ1BIMms4aTlrVkc3cWt5NkU5dFBjMHV0cmgxWQ?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "El ciberataque a la DGT deja 60.000 coches nuevos sin fecha de entrega por el bloqueo a las matriculaciones",
+      "summary": "Un ciberataque a la DGT ha bloqueado matriculaciones y dejado 60.000 coches nuevos sin fecha de entrega. Tráfico empieza a conceder permisos temporales, mientras la solución definitiva se espera en enero.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-30T02:20+01:00",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/30/6b33bbe5e4d4d801178b4571.html"
+    },
+    {
+      "section": "España",
+      "title": "Detenido en Barcelona un joven de 21 años por el hackeo a la DGT",
+      "summary": "Un joven de 21 años ha sido detenido en Barcelona por el hackeo a la DGT. La investigación la llevaron a cabo la Guardia Civil y el Centro Criptológico Nacional con la Fiscalía de Madrid.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-30T00:18+01:00",
+      "url": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html"
+    },
+    {
+      "section": "España",
+      "title": "El año más negro de la violencia machista tras una ruptura: el 56% de las víctimas mortales, asesinadas por ex parejas",
+      "summary": "La violencia de género ha causado la muerte de 52 mujeres en España en 2026. Según los datos citados, el 56 % de las víctimas mortales fueron asesinadas por exparejas.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-30T02:20+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/30/6b2d1c14e9cf4a85558b4584.html"
+    },
+    {
+      "section": "España",
+      "title": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+      "summary": "Feijóo ha dado a Vox 15 días para decidir si entra en el Gobierno. El líder del PP afrontará el debate de investidura el 12 y 13 de enero.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-29T22:47+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
+    },
+    {
+      "section": "España",
+      "title": "Feijóo afronta la cumbre presupuestaria europea con una factura récord sobre la mesa para España de 30.000 millones",
+      "summary": "Feijóo afronta la negociación presupuestaria europea con una posible contribución neta de España a la UE de 30.000 millones de euros, según cifras del Gobierno en funciones citadas en la información.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-29T22:47+01:00",
+      "url": "https://www.elmundo.es/economia/2026/12/29/6b33811121efa091028b45a2.html"
+    },
+    {
+      "section": "España",
+      "title": "El ataque de EEUU a Cuba agrava la incertidumbre del negocio español en retirada: del cese de Meliá a la suspensión de Iberia y el desplome del 39% de las exportaciones",
+      "summary": "El ataque estadounidense a Cuba aumenta la incertidumbre para las empresas españolas en la isla. La información señala el cese de actividad de Meliá, la suspensión de Iberia y una caída del 39 % en las exportaciones.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-30T02:20+01:00",
+      "url": "https://www.elmundo.es/economia/2026/12/30/6b32456fe4d4d8c71a8b4577.html"
+    },
+    {
+      "section": "España",
+      "title": "Inmunoterapia: El avance de la 'tropa' propia que combate enfermedades como el cáncer",
+      "summary": "Nuevas terapias celulares para enfermedades como el cáncer apuntan a mejorar la eficacia y reducir los costes de tratamientos de inmunoterapia como las CAR-T.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-30T02:20+01:00",
+      "url": "https://www.elmundo.es/salud/2026/12/30/6b2fdc7ffc6c83d27b8b4580.html"
+    },
+    {
       "section": "Mundo",
-      "title": "Las aerolíneas suspenden sus vuelos a Cuba y evitan su espacio aéreo tras los ataques de EE.UU. - RTVE.es",
-      "summary": "Varias aerolíneas han suspendido sus vuelos a Cuba y evitan su espacio aéreo tras los ataques de Estados Unidos. Entre las compañías citadas figuran Air Europa, American Airlines y Lufthansa.",
+      "title": "Trump defiende el ataque a Cuba ante sus aliados del Escudo de las Américas y recibe el respaldo de Milei y Bukele - RTVE.es",
+      "summary": "Trump ha defendido ante aliados latinoamericanos el ataque de Estados Unidos a Cuba y ha recibido el respaldo de Milei y Bukele.",
       "source": "RTVE.es",
-      "publishedAt": "2026-12-29T03:50+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUC0wdVVZX3k1RlUwN05jVDEwRHRpZXVOdUt6YVV0eWN5ME5BR29zV19PY3JtSXViR2VvQktiQUNfZ085WHJnR1VDcklxaUNmT1BRbDhPLS1SQjJVVUw0d0dOc0wzY08zX2RacTRHcGxwbHZfOGtocVlUQmpXZkI1djhuWHJ4YUo2MEMwUUtDbk5OT1h4N3R4Tml1SWlKMGxhUllJa1p3?oc=5"
+      "publishedAt": "2026-12-30T02:52+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUxHRjBuak5RS09qYzJVREFkMVZINlJkUmdrNE1lUlA2WjlBdGF2Uy0tR09yZ1lza3dNY05CYmRrYXdqSFlteTBZemN2eDJnWUpBaDFQMW1hMzZPUklnWlk4TlFIU3dMZnYxX1QyQy1lUlRhc2R5SG1yLWM4c25nWFdRVzAzakk5TXN5UFV6NGxjMUhqTmhMMnZfcVozLU1URnBQdEx3?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "EE.UU. destruye un dron marítimo iraní sospechoso de colocar minas en el estrecho de Ormuz - DW.com",
-      "summary": "Estados Unidos destruyó un dron marítimo iraní en el estrecho de Ormuz por la sospecha de que intentaba colocar minas.",
+      "title": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba - DW.com",
+      "summary": "El ataque de Estados Unidos contra Cuba ha recibido fuertes críticas en Naciones Unidas.",
       "source": "DW.com",
-      "publishedAt": "2026-12-29T03:09+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzlNS1MyUDc2ZERtdFRJekFtbGFrOUM5NjV5QkJ6YldaVVBvSmFjaUJCcDd3OXM4SlhoNmlnNWpHLTFMaXEwWmRnMS1fZUg1TDY1LTZtaEdXNDJpaTRyZE1vYzlhMm91VU40cVQweHdWQWY3bUY1NDVEbWotRm1yblcxQnFwT3doOHJFZkdkUEJ4RTlJN0xFNVVOS1pKUE5YSE13Wk01aFhYVEo2TUNxb21EUdIBswFBVV95cUxQeWJTaTc2aG44dFBSazlfTU9DcGpRenFvY0w0bEw2MFBUd1ViWnpxWUxSWGRTYW1lYU9hT3dBZlhWNlU2OFA4ZmgyTF9qeHNoUkdzbDRiRk5fcS11S05POVhtdWR3VENhbjNUTUNSQ3NmMWU1S3RYSmJEcEU4QlYxNUFNYWExVWJzdU1YV0NMYnI4ek5sWU0wOG5LMElFVVBGN243OWt2aDBURHRwTUJzOXZWUQ?oc=5"
+      "publishedAt": "2026-12-29T23:38+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGRFVXo4U3BHSFotVXYxVHhMMHktdVBJUkZBTVkyTk1YVXIyemJMTGRFM0plMF9FYTF1QkV6N0ktQzlSX2VEYldlYldPeDF5YmJhVUhVd2ZfZnRKbDlaSWxxVzZCOXdNWVQ3bE9jcjVKWnAxVWpyLXlCYUI4TXFCOWtKcmZ0UE96VmNWWXI2RXBFUWhjbGhLVkF3UlQxMy1LZWVobVdwSdIBpwFBVV95cUxQdVc0UUw1OHFXTHhoeGZUSHo5VS16eEJ5cXVjSGRDZlFYRFRZOF9jbUEwN3FWbkF1c1llNXQ3dTVVcm1JTnpuT2RLRld5QkNyN1V5LUJaMDAtMmNOM2hnemJYZEtmUEI2WEF2YmhBWDhvSXUzNDE0UE1ESFI4U2F0UEYtSUZOa0NkRG51dnBRTW4xY0dqTno2RnFiVUVyWmx1LTdiWGduSQ?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "El balance de palestinos muertos en Gaza desde el inicio de la guerra asciende a 75.000 - DW.com",
-      "summary": "El balance de palestinos muertos en Gaza desde el inicio de la guerra ha alcanzado los 75.000, según la información recogida por DW.",
+      "title": "Varios activistas fueron detenidos tras el ataque de EE. UU. a Cuba - The New York Times",
+      "summary": "Varios activistas fueron detenidos en Cuba después del ataque estadounidense, según la información disponible.",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-29T22:25+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkxZa3ZyS01JcUhLc1EtNmZQTzBIZVMzYnE1Tk5RTXlZdV9sT1RNYmFIUWhmaHd4SHhWQjdJcmd3YzdfdFhqbnFtTi1zaFp2d0pmM2ZEel9ucVBvNEJ2WHAya1NxOFZGam80a3F1UkNUZ1pKZTVZWkd5cV9UcDJweWdPMFppSjhhMENwWVNZNHpHT3hWMUVhejdBSGJxWlBqX0N6SXln?oc=5"
+    },
+    {
+      "section": "Mundo",
+      "title": "Rusia lanza misiles contra Kiev horas antes de la entrada en vigor de la tregua de Año Nuevo - DW.com",
+      "summary": "Rusia lanzó misiles contra Kiev horas antes de la entrada en vigor de la tregua de Año Nuevo.",
       "source": "DW.com",
-      "publishedAt": "2026-12-28T20:38+01:00",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGxNODR6Unh2Nm5rOHRjUWNHSTJiQ0NSeENfRm9sSnhPRUFhNDBJQnZ1SDNTdk5xSTAxWVRiUnU4cEg5UlBPVHYzQXNKT01fWTByUXNmQ3dhc2RXR3NfTlpuVWUyTEdfRXppVW5WVHdPMF9fSHpZemVXN3RDWFBYRkRJRGhGQnVlN0U2R2Z2VDZSN255OXhWODdnajljajli0gGgAUFVX3lxTFBHR0tiQkxrREJZZDBKQWhBN0VqbFhVa1NEUFpMTUk5R1hyMkFGOFQ5MXBCQTZCYXp5WDhMa0hjckFTREh4bHRqaWRYQnNfbVpGM2hfMzY3ZGxJWXJrX2xHYURJX3pjTjJMbnY1VWVPMThCUmJIX3hscnRrUGJJQ3F0OFcwV04wYmppY2swVmZoYU9BZEl1aENFYWxCVk9ocmQ?oc=5"
+      "publishedAt": "2026-12-30T01:06+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnVPRG9md1JDVk1KYV9sSzExdEg2alBDY0Z2QkRVbkNVelllSDVaaS1tbGh6TmZrdlZScjY5OU1JbmVuVkZIcVdsajMwMEo0bDFOd0ZkTVhqbTQ1SE9FNGtYUlVRSTRIcFczamdmV2dXUmkyS0tWZC1pcVpPSzRSS0RzMXFZY1YzbWNPWmJlcEhsa2tyU1ZtaVlBM2lYZEM0VVdTZm1sb9IBpwFBVV95cUxObzlSWEZTeUtycUdJa2RXaER1Ml9ab1BsSTVGbTd6Z2xycnVNT1Bvd3l6c1lLTFBkVjdZdXBPcVp2dVp4R1I1Q3Q2TEI1a1M5a1lXZXR5d1pyWGJIY2hib0M4MDgtWi1qSW1uV1lQUjk3bXphRnltdFIxdHFPMDFTTEpsSXZwTzFNX2RFWDBVcDlNa3BaUkpJOGV2SzJ5WENDZUVqVTU2cw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Sudán: Los combates en la frontera con Etiopía amenazan con extender la guerra al Cuerno de África - UN News",
-      "summary": "Los combates en la frontera entre Sudán y Etiopía amenazan con extender la guerra al Cuerno de África. Sudán ha llamado a consultas a su embajador en Adís Abeba.",
-      "source": "UN News",
-      "publishedAt": "2026-12-28T19:11+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nYjVvRmFrV3BIWUFOd0dkWmJDZ3dHcUU0ajdpay1WMWpMd2dNb3FwOW5hbWpVaUNuV3hJNUhQQVNoZk5DdkVxUHE2RnJ6YlYwMFRZOHBraw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Reportan 10 muertos y varios heridos por ataque saudita a puerto yemenita de Mocha - DW.com",
-      "summary": "Un ataque atribuido a Arabia Saudí contra el puerto yemení de Mocha ha causado muertos y heridos. Las informaciones recogidas ofrecen balances de víctimas distintos.",
+      "title": "Ucrania: bombardeos rusos dejan al menos cuatro muertos en la ciudad de Zaporiyia - DW.com",
+      "summary": "Bombardeos rusos sobre la ciudad ucraniana de Zaporiyia dejaron al menos cuatro muertos.",
       "source": "DW.com",
-      "publishedAt": "2026-12-29T01:51+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOazA4ZTdpWV82NnpabHhmZEVCczF4SW1HSlZybDl5SDk2UG1xOG1icjg4YTZqU0ZZV1E5b2gtVUc2aG9lVkVfRlY0ZGJuMXJhaVkwTVVHT0pCenZscFlsR3k1VVNjak00VFJkRVpEcEpPem9qdTlpZ0hjc0FiNFM2T2hUOFQ4WnRKQ0JiT2lKaVBPQWNnRmpMX05WMGhHNUlTb0lVUG5n0gGmAUFVX3lxTFBqM1RKV0p4RXItcUdDdlM0c0ZKcDRmdktUMktxVHY2aks4OEpjV0N3bHVtX3p3U2ZHUkpuRDhSNmRRcy12REI1Tk56bnc5dm81YVJkeG9idEJMMlZRUjBadmpNUkIyTFNTZGQzdlNLc1FoMzhEWlJWQTlZQUhZNXo4c1pFYlI2WGIwbVNxYVd5X21yT1lCNm0wSlBkTUREUWNHLXo4Wnc?oc=5"
+      "publishedAt": "2026-12-29T19:57+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnJBN3V0emVBQzB6ZkRPSm9RZWhza0ZwWFl4a19ISFlsMXcxbjZmek9DeC1wM0RMWFhkeGNrMm5sNzVPNll0dHlvRE4wU1JlOVJuSkgxVXM2anAxOUs3c3RyLWg4VGhaUmNLM3RaZ3YyZEk5bXVuNkdWZFZ2LXMxV2luLVhaR3F3Z3pudHA2YXdOOXdOaDlHdTVaM1RoTFU4S1HSAaIBQVVfeXFMTmlKdG5YX1ZEUElVcW91SnQ2TXVNYTBmblh3Um42MlhFWEhYOTNoSncwQVB3ekVZN0libGszMWc1M3Y5cFMtc0h4VHBLSjBpQnkzMG54UVp1NnA1NXhaTzlTa1FMUXhMcUxCeFZYekdMNGN3dWNOa0xVX0o3ZFRVMXl2eVFSLW55TmJzZFVlZDM1RU1HNnlaYTg3cWdJRklmQlJn?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Al menos 42 muertos en Mozambique por dos ataques terroristas en la última semana - SWI swissinfo.ch",
-      "summary": "Al menos 42 personas han muerto en dos ataques terroristas ocurridos en Mozambique durante la última semana.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-28T18:47+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkppaXN5THN6OGRNMGpaQjhaRTRnbXg4NlNKWWFBdzRXWFJzZlQwQ3NKV1FkSTVGdkNaclNsdGN0U3drT2hic09hYnhqaTBmdUNpRmU3WU1PbndqRzgxUHFZc2ZablFKTXFrdFdDMTZSbG94b1BDZnR0aV9TS09SYmxTMFJYb092VFAzVTNXb1pKM1ZXN1Q1QmdLUnRKb09MUmJBTERyTDNrUVMtSGpvNlpZeloyQ3RQbkp2N1daZ2x6Zw?oc=5"
+      "title": "¿Por qué Vladimir Putin ha reconocido que uno de sus misiles ha cruzado la frontera de la OTAN? - France 24",
+      "summary": "Putin ha reconocido que un misil ruso cruzó la frontera de la OTAN y entró en Finlandia.",
+      "source": "France 24",
+      "publishedAt": "2026-12-29T23:39+01:00",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdV9SUlZYZGVXc0wwVFNGRmk5R25wenliRkJyQllDQTBCdVp1SFU4b2I1aUVwUmozUkQ2SjNJdmQ5MGNjVUNTcDllTFdLTkNjX09zRjFWZFlrVmFIaG10MEJDZXRNRlVnVWVQMTdMX1ppb005UkZKVmxoY3RQRktiMU9TWG1zQjNOeXQ2dW5pYlByUUhrTDFGWlJDNmI3b3hnSV9RcjZwYzlVRlpMV0VWaGhCMU9ZSXI0ZHllNlk3MzVZenNXbTZ4bmJBcW9XRmZwZzVseFJNOEVrZw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Putin confirma que el misil derribado en Finlandia era ruso y que se desvió por un fallo técnico - La Vanguardia",
-      "summary": "Putin ha reconocido que el misil derribado en Finlandia era ruso y ha atribuido su desvío a un fallo técnico.",
-      "source": "La Vanguardia",
-      "publishedAt": "2026-12-28T16:29+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPblhuZTZOd2xoRGdxdFpNNUZYWnlaQmdWelAyMjVOV2k4MFlleUNZVUh2dU10Y1ZSblVBWGZMYm5CaG8za0pweHR1c01KaXZ0Z3k3Nk5Cc0tGUElZUHgtb2gyVThSOWtQSHh5bG5sOUM4MC1tZUxYMlNyVnBiREpRd0J6RXp0WXFzNjVtRmQ2bHhYSlk3bm5LVHRYTjI1Tl9KVHVqcUQ1MWtVSEJoa2JqYjdiZWJCNUFyWmIyYmtGcVVLaUlSMEhUcTVNUExFNElO0gHWAUFVX3lxTE1HN1hQTG9TTlRpcDRTckY1Ri1uSnB6TTA3VTRRTEFkbmtNTWROUnZlTE9odm9JOE9NOWljY2ljWGJOQTdTejVlVGl0YjN4OEJGSWloN2V5YmFKV01XMFRmeFUzLWMxa01iZ1hQUjZsbFdheEpFRVdQbGdIN3lRaGozREIxa0pUaTNDOVJMTE4tYnZqVE9icUM0TGh3SXFIQnJpUF9ya1V1aEhpQmhOWTB4aVBCd2pjTmJHT0x4T0hKSzhKbk1oUVphWUVGSjFiSTFuZ19DS0E?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho - BioBioChile",
-      "summary": "Una filtración de ácido volvió a alcanzar un afluente del río Mapocho, en Chile, menos de 16 horas después de una reparación de Anglo American.",
-      "source": "BioBioChile",
-      "publishedAt": "2026-12-28T17:39+01:00",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOVBEY1lET3RZeGQtUEYzOHlOY1FnQjVxbDE0RllEeVZPSUJ4ZUM1VnUzbmEtU1BhcUgxanQxLTVXalVWV3hVSjdnMzMybEFnWnVjNEhyOFB2alRURF93c3pweFBHY2NOQWxxNEhYLWVkdUV3WXNVSnFYaEVNdFpaaG12d0FCbF9WU2JCOGJSekYta3duR1BjZ29hSzREMTAxNFBsRmJXYkpEYXFneXEwNmttRnBQZjNkYldnSWp0dV9rUWhsT3VWS3VzVlB5T0pmb3puNkpPaGdEandyTkNjc1NmbnBoclNDelE2MmZYdS1vdURlcEtJanNiTGEzN0pyenNKZmFnTVZIcGRfT0Vj?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Las exportaciones de armas terminan 2026 marcando un nivel récord en Alemania - DW.com",
-      "summary": "Alemania ha cerrado 2026 con un récord de autorizaciones de exportación de armas, por un importe que supera los 20.000 millones de euros.",
+      "title": "Donald Trump anuncia nuevo intercambio de prisioneros en la guerra de Ucrania - DW.com",
+      "summary": "Trump ha anunciado un nuevo intercambio de prisioneros entre Rusia y Ucrania.",
       "source": "DW.com",
-      "publishedAt": "2026-12-28T17:43+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmo4eHoySDQzNkFIaDBCRkZ6QUQwZjFFX05iR1Fka2xBUElKeG5feWhKMEtIaHRWV2ZxSE93YW05S2lxR2YySzk4YUdVOE1CQ2tKQjRTYUxHU09JN0xia01YdGU1bzE0bnF2NE8yVEdiUVZPa2hsLUhYMkQ1aEFmX1VldEhYbGtrUkZFU253bFRHdG95TTYyNzM5dHBRMVo3ckpWUkp5bFBvQdIBqgFBVV95cUxQQ3UyTC1CbVM2QmM4Wk9RREl6VEtHSUFNX2lndWFHVlYzaGlnUGtuQWprNFdST3pqMEx5LXpEQ3VtLTNJZjRyWEVpMy1jbnZZYW9oWkNLa042b0JhYWJ0XzVYZ1RUdUpmNjBpTGpoM1FDT3BVajhjMmZFYWxRUzJFZml0STFTWmdCbkNTbGFiOWxFZ2Zrb1lBR3RHa2dXMzlqYjdwWHp3R1p2UQ?oc=5"
+      "publishedAt": "2026-12-29T17:38+01:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOXB5V1Y3dG5xd1htNzF1UXhnZFJhQ1JnYjZwODNsTnBBZWw5Sm5GNGYwX2F5aXliZXF5VUIwT3plZGdXTkpYejJ2YUg1U2FDV1NYeXI5blJRQzE5T2J1Q29fdW4zZHE1bEo5a25Jbi10S0VPTGhWUjAxV1plaTVib3liUlVIcEZwa3gtTy1JWnA0RFFhNDgzTXFVR1NQQdIBngFBVV95cUxOSno1Sl9TYm0wa1dvZmhpX1pZdnRXY3oyZmlGNmlwaVotVnBqcFI2SzJHdjJCN1g1ZFh4Y21mMzlMQVdMLVoxS3FUU3F2SHJNd012clYtd0xGcWd1UHdoSl8zMkVMWkNhZlNWSmFCV2pwNVd2ZUY4eUhyeE9Wc3FjU19JOTAySUduZm1uNHlzMkczY0gyWVB0SWJkUXJMQQ?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Es falso un video de protestas en La Habana a favor de una intervención estadounidense - SWI swissinfo.ch",
-      "summary": "Un vídeo presentado como una protesta en La Habana a favor de una intervención estadounidense es falso, según una verificación difundida por SWI swissinfo.ch.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-28T19:05+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEcyVjVFcFhPd1ktNnhuSE9YS01iV3NuX1paQVhZRTFkZkZ6eFh0cVRlUFM5eTdRdlFvbFdOMHZtZ0paZkItVXBhV0NPbVpKYXhtMG5qaUtnR2kwOEZOX2c3T1pOakl4dVFLVVVOUkxoc2FNMWhEOWlOckJfNnBwRkVLTXNKUEF6NWIyUUdHMDZSU29GcGF5eTR4N2RRRjFqX3luT3Vnc3RCUV9ad3hMX09GX3VkRktUdkU1ZGVuc3dpTm5rZUpjbA?oc=5"
+      "title": "Irak abre una nueva ruta para exportar petróleo sin pasar por Ormuz para continuar su estrategia de disparar las exportaciones - El Economista",
+      "summary": "Irak ha abierto una ruta para exportar petróleo sin pasar por el estrecho de Ormuz, dentro de su estrategia para aumentar las ventas al exterior.",
+      "source": "El Economista",
+      "publishedAt": "2026-12-29T19:07+01:00",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQdktWVGtuM3M0SFNxMGZjTXF4SUV3bkVnazBPdVdOQTh0ek1UQURwMWU2UmJNMFlHWVhvQldmYnpWVlR5X0Vhc3lxdnlBbzI0alRuLXFfcWtSRHZiQURIaDBLZmJNSG9wWWNvUmxnWEFNSU81Y3dWWHg4Y3laUkRwR0FELTU1U3l1ZDgwSE8takpjcktjVnREYWxfYjBDNzVhbm1FdkVOWGZOYUc5OV9QZlZlXzlIRjRJbkRhemk2dVhRZEp0VWd6VjYtSDM0MGtBWGhzR1RZYTFWT19zVWJNYXZLRzNiMWVNNWZGWG9Db3FCRFZvUlg1OVRmZGhuVzRBTXJ6OWx5X3lvVjc0UnVNYUV2VHNCaE9KU2VNNDhzanRhSmVQdDBOZ3plNHc4d9IBmAJBVV95cUxOczRpWDdKbmN5X3hKUmkyVDRDWnd6dEtQTVhpZ2FWVUpPc1dPSkp6MzliQndyeWJoc0NRSG44SlgyY0s0U3JUbElHdWVJUDVHcDNRUjVhbHNqTkF2N2JCVUNtQ19UcGw4Tl9uYTFHYWF2NDVvM0gzMkU2Z3g0MERMQVJjZkNSNHBtOWhYSDVfM1FnUy16aklDdkZVYlJ4MzdncW02VnR3Zm1hSjJNM2Y3ZVZERnVJd2llZjM1enV3OURZVDV2ZVhuSXlDMUlwZ1V1N3ZhZFVrbndndGh3MWZDcGtpQXB3QVBMUkxrTFZ4N3dQR3QtM2tFOFFfWUgzVzZBUlFKRlFlanc0VzlFSFczWC10R2ViREs5?oc=5"
     },
     {
-      "section": "España",
-      "title": "PP y Vox llegan sin pacto a la ronda con el Rey y piden \"calma y discreción\": \"El mejor acuerdo es el que no se cuenta hasta que sucede\"",
-      "summary": "PP y Vox llegan sin acuerdo a la ronda de consultas con el Rey. En la primera jornada, Feijóo solo obtuvo el apoyo de UPN.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-28T23:17+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/28/6b32b153fdddff8a098b456d.html"
-    },
-    {
-      "section": "España",
-      "title": "\"Estuve 10 años hasta que pude hacerme un seguro de vida\": las aseguradoras se enfrentan al fin de la discriminación por discapacidad",
-      "summary": "Una nueva legislación prohíbe a las aseguradoras denegar pólizas o imponer primas abusivas por motivos de discapacidad.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-29T02:49+01:00",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/28/6b2b8f7de9cf4a4a038b45a2.html"
-    },
-    {
-      "section": "España",
-      "title": "La renta de un trabajador agrario se desploma un 9,7% en 2026, hasta niveles de 1990, y expulsa a 17.900 profesionales del sector",
-      "summary": "La renta de los trabajadores agrarios cae un 9,7 % en 2026, según los datos recogidos por El Mundo. La sequía, el calor extremo y el aumento de los costes de producción figuran entre los factores señalados.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-29T01:20+01:00",
-      "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/29/6b3270f7fc6c83ba668b4574.html"
-    },
-    {
-      "section": "España",
-      "title": "Feijóo tendrá que recalcular el coste de los residuos nucleares tras detectar el Supremo una partida inflada casi al doble en el plan de Sánchez",
-      "summary": "El Tribunal Supremo ha anulado una partida del plan de residuos nucleares destinada a cargar contenedores de combustible gastado al considerar que el coste previsto casi duplicaba el real. El Gobierno tendrá que recalcularla.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-29T01:20+01:00",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/29/6b2c0811e9cf4abd7e8b457b.html"
-    },
-    {
-      "section": "España",
-      "title": "El Consejo de Estado reprende a Milagros Tolón por las nuevas ratios en 0-3 años: alerta de la \"incertidumbre\" que traerán por su coste presupuestario",
-      "summary": "El Consejo de Estado alerta de la incertidumbre presupuestaria de las nuevas ratios para aulas de 0 a 3 años: reducir el número de alumnos por clase requeriría más docentes, recursos y espacios.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-28T22:43+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/28/6b32ac26fc6c832c238b45a6.html"
-    },
-    {
-      "section": "España",
-      "title": "Las tarjetas revolving retoman las subidas y alcanzan su precio más alto desde 2020 con más comisiones por sacar efectivo",
-      "summary": "Las tarjetas revolving han alcanzado su precio más alto desde 2020 y aumentan las comisiones por retirar efectivo. Financiar 1.000 euros con cuotas de 25 euros al mes exigiría más de cinco años y 583,51 euros en intereses.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-29T01:20+01:00",
-      "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/29/6b324161e4d4d85f188b4599.html"
-    },
-    {
-      "section": "España",
-      "title": "El Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura aprobada por PP y Vox - El Mundo",
-      "summary": "El Tribunal Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura, aprobada por PP y Vox.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-28T14:56+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTN3X3JmRUhBMGlhYmxNcFJUdzVSeVdoc1B6TnhfR2R1NUYtZG0yenQ3TG5yQzZ6TDB2VktOZHR2ZFpOZi1FbEtZZ21pOUlBZVdMTk4xSlA1RWNDYnVXeUhTLW5HX21lTXRQdkJfbHFjUE1EblI2a1B5RjZTNUxaLVozbkdzSWVHbWfSAYoBQVVfeXFMTmVlcGZBSTd0SjB6Y3c4NEc3V3NmZ0pfelFwMlI4MDlra1NOeFhoU0xJZ3ZYLVI3T0c4STljaEJlbVdERGhVTS0xb1FiU2dTQTNmTnZaMjFZcHlGTFFiUnRIc0plcVdQMzVHTllNZlh5OVpJcFphSHB4bTRyNC1wamYzSTh0OWltcXl3?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "El Supremo rechaza revisar la condena a Baltasar Garzón tras decir la ONU que se vulneraron sus derechos - El Mundo",
-      "summary": "El Tribunal Supremo ha rechazado revisar la condena a Baltasar Garzón después de que la ONU señalara que se vulneraron sus derechos.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-28T17:17+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Db1YwM2E3bmtjUHIzTEVldkRmTjNuOVNzb29BdzVMbjJGUUhVa1VaVHVyZHpGRTQxb3A5VGI1LWdxZkJWdFpoUUpnZ01RcXNxODUyLU5KdjR5NXVQVjFOUjcyU0pPeUFJcWFURjlpQmh0TnRJYWhFVU1B0gF6QVVfeXFMTVdaS2VIQ003Y0RXTUNzcWRSanNjX3gtVndNNVpNbEQ0QWNiN285NVg2bVhCZ1hPY1JqcDF2RTJrU2h0NlVWRGd1cDE1bkp6RVkxaWcwaEE1OGdQSEd5RmJfWXVWdGZOVk9XNmlxU0ZLU3d1ZXRlSC1CMVE?oc=5"
+      "section": "Mundo",
+      "title": "CICR entrega suministros médicos a hospitales y centros sanitarios de la ciudad yemení de Taiz - ABC",
+      "summary": "El Comité Internacional de la Cruz Roja ha entregado suministros médicos a hospitales y centros sanitarios de Taiz, en Yemen.",
+      "source": "ABC",
+      "publishedAt": "2026-12-29T20:48+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalU5cGR4LU5QdThfdnd2aWxMWU1MS0c5YlhISF9DU05KdkUwZklaZm9TNHhSdHNOc1ZpMTgzZmlZN0N5VTJtS1RJYXpSbDUtd1RvVmswNVJBTjFYVzJCN3F0bjBKZWJZSlhfMng0V3k0bnB2MTBwdXpvdW1yMkhNMS1kNjZjU096UkpuSUVkVXpROWdzMTkzMzVVV1FEbUlNVVF6bnNDU2tMMERrMjlSWXcxZGFsN1pNNUHSAb8BQVVfeXFMT0VZVFRpOHBaYlZ5NTRzcG1kWV9wUGlsTXpMSFZuTWUtMDJNSWF4QkVUbkZMc05rUmZHVVJvODFRM2ZPSXExbGJKLWtsa3c1TXF2dTk4amtzWFFoS04xVV9FdFZxSEdnTXRfa2VucnhHUy1pbzNvS2txYTNJRUowRERsWVZpVDdQNHlUSjZsQVJ4d2EzQWxuQXlzWUpOVHk0R1JoWUk2cHhWMkRXMzUxekI5UTJWWUhNSnFjMGl0YWM?oc=5"
     }
   ]
 }
