@@ -1,168 +1,96 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T06:30+01:00",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
       "section": "Cádiz",
-      "title": "La Armada construirá una pista de atletismo y unas instalaciones deportivas en la Escuela de Suboficiales de San Fernando - Diario de Cádiz",
-      "summary": "La Armada prevé construir una pista de atletismo y otras instalaciones deportivas en la Escuela de Suboficiales de San Fernando.",
+      "title": "Ángel León revela el coste de las tres estrellas Michelin en Aponiente: \"Somos 72 trabajadores para dar de comer a 32 clientes\" - Diario de Cádiz",
+      "summary": "Ángel León explica la dimensión de la plantilla de Aponiente: 72 trabajadores para atender a 32 clientes. Lo presenta como parte del coste de mantener sus tres estrellas Michelin.",
       "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-31T06:00+01:00",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTVFTNzhSckZyQWdERk9STllvdHBadlV4dHBqTDA3UFZWMEpZR3VtZlRhVEU5UjBtYTNCSTVzNnY5MFBXMzR6VFZDeDFNODZuYlN6U2pGSHM2akppSkxucnY3Z211X1JNd010RWticzV6ZTdBbTlTNDl3dHppODNFeGdrNi1UNHdvMVZXMjY4R29qVmlaX0w1ZlE1emRVaE9sci10a1B4VUd5M0xQTXc1YVFTUEwzSU9lR0RmR0wyYm1qSTRD0gHKAUFVX3lxTE1HWnpUMlpWZ2lOQnA1dkE5dW5BVk9MQzJKZGJtcVRLeEZiZF9qQldyVlowT2IwY2E2LUNlY0lhZEhIZUdmS1E4TlBaamllc3FiWF9VNzhBUF9zM1lWZ1lOZ3IzVlR5T3QwZXV0M2c3b2xveUthTXJKS2Z5ck5zVXBxS2VsTjBIb0R6VnFRLWpEUUgwb3U4cHBkY285VTJnYk41UnNjN0dxZHVjQTVVZTNYbG9yOXYwN3h0NXE4cGprdjBBVElKdEh5RHc?oc=5"
-    },
-    {
-      "section": "Cádiz",
-      "title": "El puerto de Cádiz busca su sitio en el nuevo mapa de la defensa europea - Diario de Cádiz",
-      "summary": "El puerto de Cádiz busca un papel en el nuevo panorama de la defensa europea.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-31T05:11+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWZjRFBXdW5NWkl5YXlrV2JwMTB3cVpmdzM1Rl94ZV8yUENnNVJaaFliNVpGZmZ3QVRtQ1FSZ0NmZVhVQWtwcXowRVFMWFU5Ym5jT0RRaExHVllWdDNzNG5ZUndFNTR1OExUR05zMF9kRzdjLWk4U0lxdGdKZVVvMk9PRzdUdVFNbnlF0gGQAUFVX3lxTE9Gb2lxdURuZFRYY2dpeXFUSmtkRFZ2V3N2bExKSHA3TzdBTXVRMTFteTF4MjN5YjF4clhmQy1oS0RTYzR1VGdhUEwzSktURi1PMDl0TGVUekFTWWR4QjF4MEVJbXd0ZVJVMURlcXF6NmN5d2t0bHE3cE1obFFOc3YtbG9XZ1RZMU9MYVBWQVJfUA?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "Fracaso del almacenamiento del aceite: precios en mínimos histórico y los olivareros en pie de guerra",
-      "summary": "Los precios del aceite están en mínimos históricos pese a la orden de retirar del mercado el 12 % de la producción. Según la información disponible, algunos olivareros venden por debajo de sus costes y se plantean no recoger la aceituna.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-31T01:18+01:00",
-      "url": "https://www.elmundo.es/economia/2026/12/31/6b351dc7e9cf4a1d218b45aa.html"
-    },
-    {
-      "section": "España",
-      "title": "Consumo amplía la alerta sobre semillas tóxicas a más marcas de sazonadores con pimientas",
-      "summary": "Consumo amplía a más marcas la alerta por semillas tóxicas en sazonadores con pimienta rosa. La nueva alerta de la Aesan afecta a productos procedentes de Brasil fabricados por una empresa alicantina.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-30T16:50+01:00",
-      "url": "https://www.elmundo.es/salud/2026/12/30/6b352857e4d4d813128b4588.html"
-    },
-    {
-      "section": "España",
-      "title": "La borrasca Eric impactará en España el último día del año con un gran temporal",
-      "summary": "La borrasca Eric traerá un fuerte temporal marítimo a las costas gallegas y cántabras en el último día del año. La Aemet prevé olas de entre seis y ocho metros y pide precaución en las zonas costeras.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-30T15:02+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/30/6b350ec6e9cf4aca438b45b2.html"
-    },
-    {
-      "section": "España",
-      "title": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno - El Mundo",
-      "summary": "Feijóo ha dado a Vox un plazo de 15 días para decidir si entra en el Gobierno.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-30T13:18+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ocVNEV1dKa2Y5cFBRc3ZQdnR3bGItNzFqMTlNZGh6UmlVcXBEcmNlQjFaY0I3ME1VNnltSnVoR3hHbkRCTXlGMTd6enFTTHA1Zk9nU0t2R2FacE9nSUdCQlNaRFpqMHFldnYwQjlNeDhVRVJwLXZWTEF30gF6QVVfeXFMTU8wOEpZYThvemtHVWdBdURVUjFLWHlnY2U2X1hXZFA2bFhNbVNsVlN2Yy15a1hSVmNJdnRRbnZwQ096SlZDU2NwcDdJeV9XVVFFZ2hJWkNKT05UVVF3bGFSQVlHU1laZXFOME0wYzJuVlgxOFJjS3RtcFE?oc=5"
-    },
-    {
-      "section": "España",
-      "title": "La falsa normalidad de Ceuta cinco meses después: miles de inmigrantes escondidos en bosques, acantilados y pisos-patera",
-      "summary": "En Ceuta, unas 7.500 personas migrantes están acogidas en centros del Estado, mientras que entre 2.000 y 3.000, según las cifras recogidas, eluden los controles cinco meses después del salto masivo.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-30T22:41+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/30/6b35047bfdddff195d8b4599.html"
-    },
-    {
-      "section": "España",
-      "title": "Ruina y oportunidades en la Ceuta de la crisis: desplome de tiendas y restaurantes; 'boom' de farmacias, taxistas y loteros",
-      "summary": "Los empresarios de Ceuta estiman en 76 millones las pérdidas acumuladas durante la crisis. Las tiendas y los restaurantes registran caídas, mientras farmacias, taxis y loterías aumentan su actividad.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-30T22:41+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/30/6b34fc4521efa0d2748b459c.html"
-    },
-    {
-      "section": "España",
-      "title": "De la frontera de Ceuta a Moncloa: los sectores estratégicos que ya controla la tecnología china",
-      "summary": "Militares y responsables de inteligencia alertan sobre el uso de tecnología china en sectores estratégicos españoles, desde la frontera de Ceuta hasta Moncloa.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-30T22:41+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/30/6b35473efc6c8337308b4578.html"
-    },
-    {
-      "section": "España",
-      "title": "El detenido en Barcelona usó la IA maliciosa Artex para convertir su ordenador en \"un ejército\" de 'hackers' atacando la DGT",
-      "summary": "Un detenido en Barcelona habría utilizado una herramienta de inteligencia artificial para atacar los sistemas de la DGT. Un error al acceder a la plataforma permitió identificarlo, según la información disponible.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-30T22:41+01:00",
-      "url": "https://www.elmundo.es/economia/2026/12/30/6b351cfc21efa0fc288b45bb.html"
-    },
-    {
-      "section": "España",
-      "title": "La generación de futbolistas que crece bajo la amenaza de la ludopatía: \"Las apuestas se están convirtiendo en parte de la cultura del fútbol\"",
-      "summary": "Una investigación de tres universidades españolas advierte de un mayor riesgo de juego problemático entre adolescentes que practican fútbol federado. El estudio apunta a la influencia del vestuario, las redes sociales y la expectativa de ganar dinero con las apuestas.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-30T22:40+01:00",
-      "url": "https://www.elmundo.es/deportes/futbol/2026/12/30/6b2ed0a121efa0eb238b4579.html"
-    },
-    {
-      "section": "España",
-      "title": "Luz verde a las 5.500 viviendas de Arpo, el megabarrio de Pozuelo: las obras podrían comenzar a primeros de 2027",
-      "summary": "Un informe favorable del Ministerio de Transportes despeja un paso para el desarrollo de 5.500 viviendas en Arpo, Pozuelo. La urbanización aún requiere la aprobación municipal y las obras podrían empezar a comienzos de 2027.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-30T23:51+01:00",
-      "url": "https://www.elmundo.es/madrid/2026/12/30/6b352f51e9cf4ab8098b45ac.html"
+      "publishedAt": "2026-12-31T22:26+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRDNxLXhiX0I0LUQzR3hsYWhpT05kaTNCUWlOdThGakpkWExXejZHVFhLUE0zQnk2czRsMFVILWhzTUpJaEZJT3gwYmtaNDlZNGFITFg5aXJheFlRUVFFUDI3V1p3Rk1yamxWdVY3WTYyUWxINnZZWFhOQzZfWVNqNEdsRnp4UGdoaEM5ZzJ5T21OSzZ4NlRfZlowZUlrQ3dtTzVQRjZ5TmJCc2g1RDZqMXBJREFhMUIzcmRF0gHAAUFVX3lxTE5aZ1VpOWlKaHUwSDBjOEozSTQ2WXl6QktuN084WHctY3VaQmpGb1dpMGZoU1F4eGpTQzBVLVA1WEtVZmNlc2lDN2I5UkN1ampGaWJXejRiZjdhcDVXLXBBMFRqRmxaT0NuYWhSTEotWVo0WWxka2NxdzZkOWxYN0gyYzE3RmFHQ3AybVhJQ3NOTkRzLTZlOVh4bDh6Tl8yOVFIVGJXbDRqSEoxUG5mLUJFRGQwaVZUX1drV3VwY1FocA?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Presidente cubano promete no arrodillarse «ante el imperio» de EEUU - SWI swissinfo.ch",
-      "summary": "El presidente de Cuba afirma que no cederá ante Estados Unidos tras el ataque estadounidense al país.",
+      "title": "Los cubanos despiden el año con el temor de nuevos ataques de EEUU - SWI swissinfo.ch",
+      "summary": "Los cubanos terminan el año con temor a nuevos ataques de Estados Unidos. Cuba ha pedido firmeza a la ONU y afirma estar preparada para combatir si aumenta la escalada.",
       "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-31T05:50+01:00",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV1dYN3Jvay1wT3RobUtXOHFSUFpvSF9wZ1BZWjVUWGtJeEk1SEtqUE5vdGNfNlVHbDNBYzllaFdRczBmcW82US1aVDRwcWthV0NyejYxRUNia1NFUzFhNlFscDI0eHdmMUswQlh4emNYdWFOeUh5RUZ1WTVyU2xVakI0UWxfNDFOdG0zd25SYldFS1JMNWNaSXFBLW5Ud2NETUM0X2dRZTZhcVBTMVE?oc=5"
+      "publishedAt": "2027-01-01T05:35+01:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWJJT2ZFRGN6T3NMLWhWelYwSVFnRlM5VF9iTzMxUURmWFFKS3IzQ3VpZFZrbElseGUzVG14UG55MTJPNmhOenp1ZDAzNkVoOHVOajJhX3h0YldvVWw4V09HWkVUbHlocVJOMk4zR2NPRWQ3YWowRnlXY1AxbEVnS3BWRUJUYXlwT2t2V3UyZFZYSC11YXpOU1dLQldsM0twRDcwbWFtdkY0OWNDYmc?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\" - El Mundo",
+      "summary": "Feijóo prevé iniciar el 7 de enero una ronda de contactos con los partidos de cara a su investidura. Ha anunciado que excluirá a Bildu.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-31T09:54+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vVk9BWnN5aE10Mm12WGh0TWtyOV9faW1fOVlJbnBZMnlManh3Ri1HNExMSldxbHdwcXlYVjhTQ0ZOblBHN0Z0NmxOeDJVYk1LZEJVbmoxOWs0ZkJqNVlUdTc5X3lmaE13NVo3MkJIbU5LRFZmeGIxdUhn0gF6QVVfeXFMT3pubDlSelh2VjdwTXQ0cEwzdW0zWXl2WlQyZ2huYmRKMExkd21yaEU4N1dIbmNoWlZsVHdOZnkxME44dWVBeFhONEgxOUZIUF9kMTJ4dHVJQmpGVEwwbzh4WWNscnJEUlZsa0pMZHptV1VzM1I3azhqS2c?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "Los barones del PP cierran filas con el \"tiempo nuevo\" ante sus comicios de mayo",
+      "summary": "Los dirigentes autonómicos del PP respaldan la nueva etapa política ante un año con elecciones en diez comunidades y comicios municipales en toda España.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-31T21:48+01:00",
+      "url": "https://www.elmundo.es/espana/2026/12/31/6b369c59e4d4d86c618b4574.html"
+    },
+    {
+      "section": "España",
+      "title": "Nochevieja y Año Nuevo llegan con mucho frío, nevadas y olas de hasta 8 metros en el norte - El Mundo",
+      "summary": "El frío y las nevadas marcan la llegada del Año Nuevo. En el norte se prevén olas de hasta ocho metros.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-31T12:37+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZaGVoNTlneDhFejM4Sm5wTHpZZURFRWx3eDQxNU9la0NfMjlFWEItaEU1Z3dVMnQ0ZUVMd3BoUUZuU29IcjdLYW1BR0Zta2pUMmphczRFUTFtM09SMzZyc29IRVBtOTlacGlsSUtaZFpDZFZ4Qmxmc1dR0gF6QVVfeXFMTmFpSk5Tc3B0RzdPMHhXSmFrS3JsU0lyb2twcXpfUGFpWlBfYnZqU0NyU3RDTGpzRFBnTXMxZDFoaHYwUldBSW1nUDhKZWswN2tCbmpXdF9VQ21HUmtaalVOUDZsQkhaY2xtSjFNanJ3R1VHSTBsdUtwZ2c?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "El virus Shamonda, detectado también en ganado de nueve provincias españolas, ya ha infectado a seis personas en Francia y Alemania",
+      "summary": "El virus Shamonda se ha detectado en ganado de nueve provincias españolas y ha infectado a seis personas en Francia y Alemania. La OMS señala que aún se desconocen sus efectos en personas sanas y que no hay vacunas ni tratamientos específicos.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-31T14:58+01:00",
+      "url": "https://www.elmundo.es/salud/2026/12/31/6b365e44e85ececa458b4580.html"
+    },
+    {
+      "section": "España",
+      "title": "Prisión provisional para la joven de 24 años detenida por la muerte de Rosa Capilla, la pianista de 93 años de Vilassar de Mar",
+      "summary": "Una joven de 24 años ha ingresado en prisión provisional por la muerte de una pianista de 93 años en Vilassar de Mar. Los Mossos encontraron en su poder parte de los objetos sustraídos a la víctima.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-31T21:00+01:00",
+      "url": "https://www.elmundo.es/cataluna/2026/12/31/6b36a06de85ecec2698b45c5.html"
+    },
+    {
+      "section": "España",
+      "title": "Radiografía de los homicidios en Madrid: un 21% más de crímenes, tres de cada cuatro esclarecidos y el doble de asesinatos machistas",
+      "summary": "Madrid cerró el año con 40 muertes violentas, un 21 % más de crímenes y el doble de asesinatos machistas, según el balance recogido. Tres de cada cuatro casos quedaron esclarecidos.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-31T19:03+01:00",
+      "url": "https://www.elmundo.es/madrid/2026/12/31/6b34d3fee4d4d8000b8b4585.html"
     },
     {
       "section": "Mundo",
-      "title": "Trump defiende el ataque a Cuba ante sus aliados del Escudo de las Américas y recibe el respaldo de Milei y Bukele - RTVE.es",
-      "summary": "Trump ha defendido el ataque a Cuba ante varios aliados latinoamericanos y ha recibido el respaldo de Milei y Bukele.",
-      "source": "RTVE.es",
-      "publishedAt": "2026-12-30T02:52+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUxHRjBuak5RS09qYzJVREFkMVZINlJkUmdrNE1lUlA2WjlBdGF2Uy0tR09yZ1lza3dNY05CYmRrYXdqSFlteTBZemN2eDJnWUpBaDFQMW1hMzZPUklnWlk4TlFIU3dMZnYxX1QyQy1lUlRhc2R5SG1yLWM4c25nWFdRVzAzakk5TXN5UFV6NGxjMUhqTmhMMnZfcVozLU1URnBQdEx3?oc=5"
+      "title": "Hackers de Corea del Norte utilizaron IA estadounidense para robar rostros, archivos y criptomonedas",
+      "summary": "Agentes de Corea del Norte utilizaron chatbots estadounidenses durante una operación de robo de rostros, archivos y criptomonedas. La operación afectó a más de 1.400 víctimas y, según el FBI, sustrajo 400 millones de dólares.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-31T18:57+01:00",
+      "url": "https://www.elmundo.es/papel/futuro/2026/12/31/6b33eaaee9cf4ae66e8b456e.html"
     },
     {
       "section": "Mundo",
-      "title": "ONG denuncia 16 detenciones de opositores en Cuba tras el ataque de EEUU en La Habana - SWI swissinfo.ch",
-      "summary": "Una ONG denuncia 16 detenciones de opositores en Cuba tras el ataque de Estados Unidos en La Habana.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2026-12-30T02:14+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLW9rNjEzeWZRTkQzNmFMSmhsc24zT1FxY2o2WUk0bE9LR0JibVhrZEE5Q3NwejcxODlheXYyTktRVF9lbXdvS0FJMk41UmVRUElDbWh6aGR3YmlYR3BiMF9PUi1teVNtbzRvTTFsVHNaWFNQM25xSjVGNE4tZ3dnMEVBUWwtMGllUDBjYVJxOG10LVB0NlNqOGFxZDFFTUNid3JUbG8ydnFSTnZ4RDZzVmFnYlN0SlVFYzB0amJPVmk?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Ucrania: bombardeos rusos dejan al menos cuatro muertos en la ciudad de Zaporiyia - DW.com",
-      "summary": "Los bombardeos rusos sobre la ciudad ucraniana de Zaporiyia han causado al menos cuatro muertos, según la información recogida.",
+      "title": "Rusia lanza misiles contra Kiev horas antes de la entrada en vigor de la tregua de Año Nuevo - DW.com",
+      "summary": "Rusia lanzó misiles contra Kiev horas antes de la entrada en vigor de una tregua de Año Nuevo. Otros ataques rusos contra infraestructuras ucranianas dejaron al menos cuatro muertos.",
       "source": "DW.com",
-      "publishedAt": "2026-12-30T11:37+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnJBN3V0emVBQzB6ZkRPSm9RZWhza0ZwWFl4a19ISFlsMXcxbjZmek9DeC1wM0RMWFhkeGNrMm5sNzVPNll0dHlvRE4wU1JlOVJuSkgxVXM2anAxOUs3c3RyLWg4VGhaUmNLM3RaZ3YyZEk5bXVuNkdWZFZ2LXMxV2luLVhaR3F3Z3pudHA2YXdOOXdOaDlHdTVaM1RoTFU4S1HSAaIBQVVfeXFMTmlKdG5YX1ZEUElVcW91SnQ2TXVNYTBmblh3Um42MlhFWEhYOTNoSncwQVB3ekVZN0libGszMWc1M3Y5cFMtc0h4VHBLSjBpQnkzMG54UVp1NnA1NXhaTzlTa1FMUXhMcUxCeFZYekdMNGN3dWNOa0xVX0o3ZFRVMXl2eVFSLW55TmJzZFVlZDM1RU1HNnlaYTg3cWdJRklmQlJn?oc=5"
+      "publishedAt": "2026-12-30T20:09+01:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnVPRG9md1JDVk1KYV9sSzExdEg2alBDY0Z2QkRVbkNVelllSDVaaS1tbGh6TmZrdlZScjY5OU1JbmVuVkZIcVdsajMwMEo0bDFOd0ZkTVhqbTQ1SE9FNGtYUlVRSTRIcFczamdmV2dXUmkyS0tWZC1pcVpPSzRSS0RzMXFZY1YzbWNPWmJlcEhsa2tyU1ZtaVlBM2lYZEM0VVdTZm1sb9IBpwFBVV95cUxObzlSWEZTeUtycUdJa2RXaER1Ml9ab1BsSTVGbTd6Z2xycnVNT1Bvd3l6c1lLTFBkVjdZdXBPcVp2dVp4R1I1Q3Q2TEI1a1M5a1lXZXR5d1pyWGJIY2hib0M4MDgtWi1qSW1uV1lQUjk3bXphRnltdFIxdHFPMDFTTEpsSXZwTzFNX2RFWDBVcDlNa3BaUkpJOGV2SzJ5WENDZUVqVTU2cw?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Alemania busca a seis desaparecidos tras el derrumbe de un edificio en Leverkusen - DW.com",
-      "summary": "Los equipos de rescate buscan a seis personas desaparecidas tras el derrumbe de un edificio en Leverkusen, Alemania.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-30T08:33+01:00",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlNLbXN2UVFidl9IdkJBWWVTN1dTNWFkdnJDeFhiTzdkdmQwMlhTWEkyY1JaNm81LWJXSVFnb29jLXNYTFRSbk1XU3FzU1ZSclREWWt5UTltVHU2MnMxUWUzTzVnRFpmS3RQQUdubnAwUldjX0xmY2UzbDBwdlprYVUxdDF4a3hzSXpYQmJXNzNfV0RLVkFHb1BUZ9IBmwFBVV95cUxOQzVoMng2Z0JJaDBaOUkwcHAwRzE4dEMwSXM4MXhJNXdVbjJBdWIyeElGeDY2Qk9LcVByRHpmTHRNVnRDTVladVNqOVBhZEV1Rk40dHEtdWdCNGdCSnZnM2xYMVI3X3Y0X2M0VExGVENWUzhoOG1rbFZaRko5NzlLNGtfMWJrSWZzNFAwVmo1UVlOd05SYjlUUDdGaw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "¿Por qué Vladimir Putin ha reconocido que uno de sus misiles ha cruzado la frontera de la OTAN? - France 24",
-      "summary": "Putin ha reconocido que un misil ruso cruzó la frontera de Finlandia, país miembro de la OTAN. El incidente ha llevado a reforzar la vigilancia, según la información disponible.",
-      "source": "France 24",
-      "publishedAt": "2026-12-29T23:39+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdV9SUlZYZGVXc0wwVFNGRmk5R25wenliRkJyQllDQTBCdVp1SFU4b2I1aUVwUmozUkQ2SjNJdmQ5MGNjVUNTcDllTFdLTkNjX09zRjFWZFlrVmFIaG10MEJDZXRNRlVnVWVQMTdMX1ppb005UkZKVmxoY3RQRktiMU9TWG1zQjNOeXQ2dW5pYlByUUhrTDFGWlJDNmI3b3hnSV9RcjZwYzlVRlpMV0VWaGhCMU9ZSXI0ZHllNlk3MzVZenNXbTZ4bmJBcW9XRmZwZzVseFJNOEVrZw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Fiscal general de Israel advierte de \"peligrosa\" incitación al odio contra población árabe - Los Angeles Times",
-      "summary": "La fiscal general de Israel ha advertido de una incitación al odio contra la población árabe que considera peligrosa.",
-      "source": "Los Angeles Times",
-      "publishedAt": "2026-12-29T20:55+01:00",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMkxNSkkteVZRSnVWRU9WYk5BZldJbXFVRHB2Rm9ibmZOM3VucV9uZWZlM2ZueG84LVRRV3FNTXRxWkxzVjFEbzd2TnJYNWMwUnZmcTdQel9wajNoTDN0TWhoUFdMSjdoUnhCS25DNVdsSDFiU3drVGFzSEdadXZCQ3JKckY2NF93djFYWnBSUUdMLVJ2a1pyc1UxZDFmdWY2V1FQVGdVVWVoR3d3b0FORDFEczRnemEwNHA3NjN3eDhSNkhDT0RNUjVpT0JtYi1MYkNkdDlkWFFxandVX1h4bTVrd0xIZmk3azZrVmtJcGlBMDZp?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "CICR entrega suministros médicos a hospitales y centros sanitarios de la ciudad yemení de Taiz - ABC",
-      "summary": "El Comité Internacional de la Cruz Roja ha entregado suministros médicos a hospitales y centros sanitarios de Taiz, en Yemen, en medio de la reanudación de los combates.",
-      "source": "ABC",
-      "publishedAt": "2026-12-29T20:48+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalU5cGR4LU5QdThfdnd2aWxMWU1MS0c5YlhISF9DU05KdkUwZklaZm9TNHhSdHNOc1ZpMTgzZmlZN0N5VTJtS1RJYXpSbDUtd1RvVmswNVJBTjFYVzJCN3F0bjBKZWJZSlhfMng0V3k0bnB2MTBwdXpvdW1yMkhNMS1kNjZjU096UkpuSUVkVXpROWdzMTkzMzVVV1FEbUlNVVF6bnNDU2tMMERrMjlSWXcxZGFsN1pNNUHSAb8BQVVfeXFMT0VZVFRpOHBaYlZ5NTRzcG1kWV9wUGlsTXpMSFZuTWUtMDJNSWF4QkVUbkZMc05rUmZHVVJvODFRM2ZPSXExbGJKLWtsa3c1TXF2dTk4amtzWFFoS04xVV9FdFZxSEdnTXRfa2VucnhHUy1pbzNvS2txYTNJRUowRERsWVZpVDdQNHlUSjZsQVJ4d2EzQWxuQXlzWUpOVHk0R1JoWUk2cHhWMkRXMzUxekI5UTJWWUhNSnFjMGl0YWM?oc=5"
+      "title": "Varios muertos en un accidente de avión en Cuenca, Ecuador",
+      "summary": "Un accidente de una aeronave militar en Cuenca, Ecuador, causó dos muertos y tres heridos.",
+      "source": "El Mundo",
+      "publishedAt": "2026-12-31T12:27+01:00",
+      "url": "https://www.elmundo.es/internacional/2026/12/31/6b363c17e4d4d861128b456c-video.html"
     }
   ]
 }
