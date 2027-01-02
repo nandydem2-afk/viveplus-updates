@@ -1,96 +1,96 @@
 {
   "schema": "viveplus.news.v1",
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T06:30+01:00",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T06:30+01:00",
   "timezone": "Europe/Madrid",
   "items": [
     {
-      "section": "Cádiz",
-      "title": "Ángel León revela el coste de las tres estrellas Michelin en Aponiente: \"Somos 72 trabajadores para dar de comer a 32 clientes\" - Diario de Cádiz",
-      "summary": "Ángel León explica la dimensión de la plantilla de Aponiente: 72 trabajadores para atender a 32 clientes. Lo presenta como parte del coste de mantener sus tres estrellas Michelin.",
-      "source": "Diario de Cádiz",
-      "publishedAt": "2026-12-31T22:26+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRDNxLXhiX0I0LUQzR3hsYWhpT05kaTNCUWlOdThGakpkWExXejZHVFhLUE0zQnk2czRsMFVILWhzTUpJaEZJT3gwYmtaNDlZNGFITFg5aXJheFlRUVFFUDI3V1p3Rk1yamxWdVY3WTYyUWxINnZZWFhOQzZfWVNqNEdsRnp4UGdoaEM5ZzJ5T21OSzZ4NlRfZlowZUlrQ3dtTzVQRjZ5TmJCc2g1RDZqMXBJREFhMUIzcmRF0gHAAUFVX3lxTE5aZ1VpOWlKaHUwSDBjOEozSTQ2WXl6QktuN084WHctY3VaQmpGb1dpMGZoU1F4eGpTQzBVLVA1WEtVZmNlc2lDN2I5UkN1ampGaWJXejRiZjdhcDVXLXBBMFRqRmxaT0NuYWhSTEotWVo0WWxka2NxdzZkOWxYN0gyYzE3RmFHQ3AybVhJQ3NOTkRzLTZlOVh4bDh6Tl8yOVFIVGJXbDRqSEoxUG5mLUJFRGQwaVZUX1drV3VwY1FocA?oc=5"
+      "section": "España",
+      "title": "Una pareja y dos niños, de 1 y 5 años, muy graves tras inhalar humo en un incendio en Marbella",
+      "summary": "Una pareja y dos niños de 1 y 5 años se encuentran muy graves tras inhalar humo en un incendio en Marbella. El fuego ha causado once heridos y la Policía Nacional ha detenido a una mujer como presunta responsable.",
+      "source": "El Mundo",
+      "publishedAt": "2027-01-02T02:59+01:00",
+      "url": "https://www.elmundo.es/andalucia/2027/01/02/6b3859a2e85ece89488b456f.html"
     },
     {
       "section": "Mundo",
-      "title": "Los cubanos despiden el año con el temor de nuevos ataques de EEUU - SWI swissinfo.ch",
-      "summary": "Los cubanos terminan el año con temor a nuevos ataques de Estados Unidos. Cuba ha pedido firmeza a la ONU y afirma estar preparada para combatir si aumenta la escalada.",
-      "source": "SWI swissinfo.ch",
-      "publishedAt": "2027-01-01T05:35+01:00",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWJJT2ZFRGN6T3NMLWhWelYwSVFnRlM5VF9iTzMxUURmWFFKS3IzQ3VpZFZrbElseGUzVG14UG55MTJPNmhOenp1ZDAzNkVoOHVOajJhX3h0YldvVWw4V09HWkVUbHlocVJOMk4zR2NPRWQ3YWowRnlXY1AxbEVnS3BWRUJUYXlwT2t2V3UyZFZYSC11YXpOU1dLQldsM0twRDcwbWFtdkY0OWNDYmc?oc=5"
+      "title": "EEUU e Israel atacan de nuevo Irán que dispara misiles contra territorio israelí",
+      "summary": "Estados Unidos e Israel han vuelto a atacar Irán, que ha disparado misiles contra territorio israelí. El ejército israelí ha pedido a la población que se prepare ante posibles nuevos lanzamientos.",
+      "source": "El Mundo",
+      "publishedAt": "2027-01-02T02:49+01:00",
+      "url": "https://www.elmundo.es/internacional/2027/01/02/6b38322ce85ecee05d8b4581.html"
     },
     {
       "section": "España",
-      "title": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\" - El Mundo",
-      "summary": "Feijóo prevé iniciar el 7 de enero una ronda de contactos con los partidos de cara a su investidura. Ha anunciado que excluirá a Bildu.",
+      "title": "El mapa del ya diezmado poder territorial que el PSOE defenderá el 23-M: \"Nos jugamos la palanca con la que levantar al partido\"",
+      "summary": "El PSOE afronta la defensa de su poder territorial en tres comunidades, once capitales de provincia, otras doce ciudades de más de 100.000 habitantes y doce diputaciones provinciales.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-31T09:54+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vVk9BWnN5aE10Mm12WGh0TWtyOV9faW1fOVlJbnBZMnlManh3Ri1HNExMSldxbHdwcXlYVjhTQ0ZOblBHN0Z0NmxOeDJVYk1LZEJVbmoxOWs0ZkJqNVlUdTc5X3lmaE13NVo3MkJIbU5LRFZmeGIxdUhn0gF6QVVfeXFMT3pubDlSelh2VjdwTXQ0cEwzdW0zWXl2WlQyZ2huYmRKMExkd21yaEU4N1dIbmNoWlZsVHdOZnkxME44dWVBeFhONEgxOUZIUF9kMTJ4dHVJQmpGVEwwbzh4WWNscnJEUlZsa0pMZHptV1VzM1I3azhqS2c?oc=5"
+      "publishedAt": "2027-01-02T01:53+01:00",
+      "url": "https://www.elmundo.es/espana/2027/01/02/6b21674a21efa0c4028b459d.html"
     },
     {
       "section": "España",
-      "title": "Los barones del PP cierran filas con el \"tiempo nuevo\" ante sus comicios de mayo",
-      "summary": "Los dirigentes autonómicos del PP respaldan la nueva etapa política ante un año con elecciones en diez comunidades y comicios municipales en toda España.",
+      "title": "De los transportistas en guerra a los funcionarios precarios: los fuegos laborales que acechan a Feijóo",
+      "summary": "Los sindicatos del transporte amenazan con una huelga indefinida en la semana en que Feijóo aspira a ser investido. La protesta figura entre los conflictos laborales que afrontaría su Gobierno.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-31T21:48+01:00",
-      "url": "https://www.elmundo.es/espana/2026/12/31/6b369c59e4d4d86c618b4574.html"
+      "publishedAt": "2027-01-01T22:41+01:00",
+      "url": "https://www.elmundo.es/economia/2027/01/01/6b379b8a21efa03b0d8b45a3.html"
     },
     {
       "section": "España",
-      "title": "Nochevieja y Año Nuevo llegan con mucho frío, nevadas y olas de hasta 8 metros en el norte - El Mundo",
-      "summary": "El frío y las nevadas marcan la llegada del Año Nuevo. En el norte se prevén olas de hasta ocho metros.",
+      "title": "La ESO se devalúa con cada vez más titulados pero con peor nivel académico: \"Alumnos de 16 años tienen dificultades para comprender un texto\"",
+      "summary": "Un reportaje señala que aumenta el número de titulados en la ESO mientras empeora el nivel académico. Profesores de Secundaria denuncian dificultades de comprensión lectora entre alumnos de 16 años.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-31T12:37+01:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZaGVoNTlneDhFejM4Sm5wTHpZZURFRWx3eDQxNU9la0NfMjlFWEItaEU1Z3dVMnQ0ZUVMd3BoUUZuU29IcjdLYW1BR0Zta2pUMmphczRFUTFtM09SMzZyc29IRVBtOTlacGlsSUtaZFpDZFZ4Qmxmc1dR0gF6QVVfeXFMTmFpSk5Tc3B0RzdPMHhXSmFrS3JsU0lyb2twcXpfUGFpWlBfYnZqU0NyU3RDTGpzRFBnTXMxZDFoaHYwUldBSW1nUDhKZWswN2tCbmpXdF9VQ21HUmtaalVOUDZsQkhaY2xtSjFNanJ3R1VHSTBsdUtwZ2c?oc=5"
+      "publishedAt": "2027-01-01T22:41+01:00",
+      "url": "https://www.elmundo.es/espana/2027/01/01/6b36af42fdddff60368b4587.html"
     },
     {
       "section": "España",
-      "title": "El virus Shamonda, detectado también en ganado de nueve provincias españolas, ya ha infectado a seis personas en Francia y Alemania",
-      "summary": "El virus Shamonda se ha detectado en ganado de nueve provincias españolas y ha infectado a seis personas en Francia y Alemania. La OMS señala que aún se desconocen sus efectos en personas sanas y que no hay vacunas ni tratamientos específicos.",
+      "title": "Una media de 240 alumnos solicita cada curso desde 2020 cambiar de género en las aulas andaluzas",
+      "summary": "Desde 2020, una media de 240 alumnos solicita cada curso cambiar de género en las aulas andaluzas. Según los datos publicados, quienes transicionan hacia el género masculino duplican a quienes lo hacen hacia el femenino.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-31T14:58+01:00",
-      "url": "https://www.elmundo.es/salud/2026/12/31/6b365e44e85ececa458b4580.html"
+      "publishedAt": "2027-01-02T01:41+01:00",
+      "url": "https://www.elmundo.es/andalucia/2027/01/02/6b368bb3fc6c837e7a8b458c.html"
     },
     {
       "section": "España",
-      "title": "Prisión provisional para la joven de 24 años detenida por la muerte de Rosa Capilla, la pianista de 93 años de Vilassar de Mar",
-      "summary": "Una joven de 24 años ha ingresado en prisión provisional por la muerte de una pianista de 93 años en Vilassar de Mar. Los Mossos encontraron en su poder parte de los objetos sustraídos a la víctima.",
+      "title": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+      "summary": "Una encuesta indica que tres de cada cuatro votantes de Vox quieren que el partido entre en un Gobierno del PP; el 19,6% contempla que permanezca fuera. También señala que el 90% de los electores de derechas cree que ambos partidos se entenderán toda la legislatura.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-31T21:00+01:00",
-      "url": "https://www.elmundo.es/cataluna/2026/12/31/6b36a06de85ecec2698b45c5.html"
+      "publishedAt": "2027-01-01T22:43+01:00",
+      "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html"
     },
     {
       "section": "España",
-      "title": "Radiografía de los homicidios en Madrid: un 21% más de crímenes, tres de cada cuatro esclarecidos y el doble de asesinatos machistas",
-      "summary": "Madrid cerró el año con 40 muertes violentas, un 21 % más de crímenes y el doble de asesinatos machistas, según el balance recogido. Tres de cada cuatro casos quedaron esclarecidos.",
+      "title": "22 detenidos por violencia de género en Cataluña en una Nochevieja sin grandes incidentes en toda España - El Mundo",
+      "summary": "En Cataluña hubo 22 detenidos por violencia de género durante la Nochevieja. El balance publicado describe la celebración en el conjunto de España como una noche sin grandes incidentes.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-31T19:03+01:00",
-      "url": "https://www.elmundo.es/madrid/2026/12/31/6b34d3fee4d4d8000b8b4585.html"
+      "publishedAt": "2027-01-01T11:48+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yc0hsR2tCX2w1YVY4MUExT3lvRjVWZzI3SWxWWmVuOTRQZXpMWkR3YWlwQWFDdDBfOF8zYVU4dWF0R2ZoTk43N3g0QWp2QXNEYUZubzhiV0o2c2ttNnc3YkhMT2E4UnZDN0RNUVRPbHdPdTlCMFVwUzNB0gF6QVVfeXFMTng1VU5ZdjhrNGpJYnVqWG94ZUIxbmhZX09ZNkRVMjMtLWg1TVozdTByMGlFa0M4ZGRCY0Q4cXJ4cDRfdlhnQnBQSW5YU292RVVoVFRGblU2VURlYVZ1SU8xQU9pLS14ekt6bjhZTW16QU5KZGFscjZfeXc?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "El 2027 arranca con diez CCAA en aviso por olas, nieve y viento, con nivel naranja en el Cantábrico y Galicia - El Mundo",
+      "summary": "Diez comunidades autónomas comenzaron 2027 con avisos por olas, nieve y viento. El nivel naranja afectaba al Cantábrico y Galicia.",
+      "source": "El Mundo",
+      "publishedAt": "2027-01-01T11:15+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82Y3VRTUx6VS1fQ0pkLW8waFdKUmhmWTdYMXRMWU5GbVdNLW9WVzg0Q3pjTDhDSERFSlYwMzJhNGZ5N2N0WHhfaGQ0Y3B1QjR5THVVOGNJLU55eVVKVWpxRl9ObDFRVlFOMExrN0xJYy1memstWE5WZ2pR0gF6QVVfeXFMTTVIR0dXcnBvTFF5a3AyeE1xakFwRklib2RtYzZFM0dUSzhLeGoxNi1ZaU5mNGJVUlh5QXZvSjBuX3NjNnlPdTZlWjdCX3V5ODZwNE9PYnJtbnFaVHlLcmFFWVpXQzNfSm9pVl9OMnpjRVZET0RTZkhHanc?oc=5"
+    },
+    {
+      "section": "España",
+      "title": "El Supremo confirma una condena de 21 años de prisión para un hombre que mató a un menor, de 15, de un disparo en la cabeza - El Mundo",
+      "summary": "El Tribunal Supremo ha confirmado una condena de 21 años de prisión para un hombre que mató de un disparo en la cabeza a un menor de 15 años.",
+      "source": "El Mundo",
+      "publishedAt": "2027-01-01T09:35+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TX2lLZWsxRTY4OVpXbFh0SlRmbV9FdWE5eUJxTFV4OWNYZ3RqbWJwSURJNXJMeUVvbm45SDdvcUxtQU41SHgtOGtqdHdDaWNPYjJBM2pya2g4R3U3NVU3Qi1rQWpWcDkwb2hZc3NpQUpWSHA2R1QyNkRn0gF6QVVfeXFMTTl0Q2JDUFpVWGNYeUpfV295bTlzWHI0QlkyYkt0LVZrbFJfZHpPdklhVlFlRERlVldnZ091OHBwV0VNWllWREswMWhuWkozWG9mMWZEUXlaa2NaaDdPU0hqMVMtTWlaVVNHcVh0MHpfQWw4WnU5bnJzMFE?oc=5"
     },
     {
       "section": "Mundo",
-      "title": "Hackers de Corea del Norte utilizaron IA estadounidense para robar rostros, archivos y criptomonedas",
-      "summary": "Agentes de Corea del Norte utilizaron chatbots estadounidenses durante una operación de robo de rostros, archivos y criptomonedas. La operación afectó a más de 1.400 víctimas y, según el FBI, sustrajo 400 millones de dólares.",
+      "title": "La tormenta Eric causa grandes estragos con más de 60 departamentos en alerta naranja",
+      "summary": "La tormenta Eric ha causado graves daños y ha puesto a más de 60 departamentos en alerta naranja. Los avisos afectan sobre todo a zonas costeras; en Biarritz se registran olas de hasta siete metros.",
       "source": "El Mundo",
-      "publishedAt": "2026-12-31T18:57+01:00",
-      "url": "https://www.elmundo.es/papel/futuro/2026/12/31/6b33eaaee9cf4ae66e8b456e.html"
-    },
-    {
-      "section": "Mundo",
-      "title": "Rusia lanza misiles contra Kiev horas antes de la entrada en vigor de la tregua de Año Nuevo - DW.com",
-      "summary": "Rusia lanzó misiles contra Kiev horas antes de la entrada en vigor de una tregua de Año Nuevo. Otros ataques rusos contra infraestructuras ucranianas dejaron al menos cuatro muertos.",
-      "source": "DW.com",
-      "publishedAt": "2026-12-30T20:09+01:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnVPRG9md1JDVk1KYV9sSzExdEg2alBDY0Z2QkRVbkNVelllSDVaaS1tbGh6TmZrdlZScjY5OU1JbmVuVkZIcVdsajMwMEo0bDFOd0ZkTVhqbTQ1SE9FNGtYUlVRSTRIcFczamdmV2dXUmkyS0tWZC1pcVpPSzRSS0RzMXFZY1YzbWNPWmJlcEhsa2tyU1ZtaVlBM2lYZEM0VVdTZm1sb9IBpwFBVV95cUxObzlSWEZTeUtycUdJa2RXaER1Ml9ab1BsSTVGbTd6Z2xycnVNT1Bvd3l6c1lLTFBkVjdZdXBPcVp2dVp4R1I1Q3Q2TEI1a1M5a1lXZXR5d1pyWGJIY2hib0M4MDgtWi1qSW1uV1lQUjk3bXphRnltdFIxdHFPMDFTTEpsSXZwTzFNX2RFWDBVcDlNa3BaUkpJOGV2SzJ5WENDZUVqVTU2cw?oc=5"
-    },
-    {
-      "section": "Mundo",
-      "title": "Varios muertos en un accidente de avión en Cuenca, Ecuador",
-      "summary": "Un accidente de una aeronave militar en Cuenca, Ecuador, causó dos muertos y tres heridos.",
-      "source": "El Mundo",
-      "publishedAt": "2026-12-31T12:27+01:00",
-      "url": "https://www.elmundo.es/internacional/2026/12/31/6b363c17e4d4d861128b456c-video.html"
+      "publishedAt": "2027-01-01T13:19+01:00",
+      "url": "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html"
     }
   ]
 }
